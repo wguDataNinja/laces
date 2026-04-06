@@ -1,0 +1,16 @@
+# Video Library Index
+
+## Content Entries
+
+| Title | Speaker | Video Link | Summary | Transcript |
+|-------|---------|------------|---------|------------|
+| Laces for Directors | Rob Pollan | [YouTube](https://www.youtube.com/watch?v=-_rDSml0uqs) | [Summary](./rob-pollan-laces-for-directors/summary.md) | [Transcript](../data/rob-pollan-laces-for-directors/transcript.txt) |
+
+---
+
+## How to add new content:
+
+1. Create new directory under `/data` for raw materials
+2. Create matching directory under `/docs` for processed summary
+3. Add entry to this index table
+4. Commit files
