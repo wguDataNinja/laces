@@ -1,0 +1,202 @@
+Consolidated jargon and acronyms list
+
+⸻
+
+Compliance and reporting terminology
+
+Term	Priority	Meaning	Use in this context
+NRS	High	National Reporting System framework used for adult education reporting	Organizes reporting tables, participant counts, demographics, performance, and follow-up logic
+accountability measures	High	Formal measures used to judge adult education effectiveness	Umbrella term covering in-program and post-exit outcomes
+performance measures	High	Outcomes tracked while the student is still in the program	Distinguished from follow-up measures
+follow-up measures	High	Outcomes tracked after the student exits the program	Used in Table 5 and tied to data match/manual outcomes
+participant	High	Student with at least 12 instructional hours and an assessment on file	Core reporting status for NRS tables and performance review
+reportable individual	High	Person included in reporting logic who may not yet meet participant criteria	Appears in current-fiscal-year filtering and early reporting logic
+POP / period of participation	High	Reporting unit used in accountability logic	Important for accountability reporting and MSG calculations
+MSG / measurable skill gain	High	Core student progress outcome used in reporting	In these trainings, discussed mainly as EFL gain or HSE/GED attainment
+E&E / effective and efficient	Medium	Local/state shorthand used in training for the overall educational gain rate	Used as shorthand for MSG-related program performance targets
+challenge statement	High	Short written statement defining a program problem for analysis	Used before asking guiding or data questions
+guiding questions	High	Broad questions used after a challenge statement	Used to explore why a challenge exists
+data-focused questions	High	Narrow questions tied to reports, numbers, or sources	Used to identify what data to review and where to find it
+root cause analysis	High	Structured questioning process to identify underlying causes of a problem	Used for attendance, retention, instruction, or trend issues
+benchmark / national benchmark	High	Comparison target for performance	Used to compare local MSG rates or other measures to expected performance
+action plan	High	Specific operational response after analysis	Used to turn findings into steps, goals, and follow-up
+goals	High	Measurable targets tied to a challenge or improvement area	Used at program, teacher, or subgroup level
+targeted assistance	Medium	Focused support aimed at lower-performing students or groups	Used instead of broad one-size-fits-all intervention
+data credibility	High	Whether the data is accurate enough to support analysis and reporting	Treated as foundational before analysis
+trends / trending	Medium	Direction of performance over time	Used to identify declines or improvements
+separated from the program	High	Student status after extended inactivity	In the training, separation occurs after 90 days without activity
+90 days without activity	High	Threshold used to trigger separation status	Affects Table 4 interpretation
+still in the program	High	Student remains active and may still earn outcomes	Used for open participants without MSG
+current fiscal year	High	Default reporting-period filter in LACES student grid	Must often be cleared for historical searches across years
+quarterly report	Medium	Recurring reporting requirement	Used for missing-SSN review and comparison metrics
+data match	High	External process for matching student records to outcome data	Used for follow-up measures and outcome reporting
+manual outcomes	High	Outcomes captured outside automated match processes	Major operational focus tied to follow-up reporting quality
+manual outcome form	Medium	Form used when follow-up outcomes cannot be captured through data match	Supports manual follow-up collection
+data flow	Medium	Local-to-state-to-federal reporting chain	Explains why local data quality matters beyond the classroom
+median earnings	Low	Wage outcome metric not available at individual-student level in LACES	Reported as aggregate information only
+aggregate information	Low	Data summarized at program or state level rather than individual level	Used to explain limits in follow-up reporting
+
+
+⸻
+
+Assessment and testing terminology
+
+Term	Priority	Meaning	Use in this context
+assessment	High	Formal testing or measurement activity recorded in the system	Required for participant status and progress tracking
+assessment on file	High	Recorded assessment present in the student record	Part of participant logic and data completeness
+assessment policy	High	State policy governing approved assessments, testing rules, progress definitions, and benchmarks	State-level source for assessment requirements
+publisher guidelines	Medium	Test-vendor rules that control post-testing timing and use	Used to explain required hours before post-test
+state-approved assessments	Medium	Assessments the state allows programs to use for reporting	Referenced in assessment-policy guidance
+pretest	High	Initial assessment establishing baseline level	Used for participant status, entry level, and later comparison
+pretested before 12 hours	High	Requirement that students should be pretested before reaching 12 instructional hours	Affects participant status and post-test timing
+hours before pretest do not count	High	Instruction completed before a valid pretest does not count toward post-test eligibility hours	Important timing rule
+post-test	High	Follow-up assessment after instruction	Used as both noun and verb in the training
+post-tested	High	Student has completed a follow-up assessment	Used in Table 4B and gain review
+post-testing hours	High	Hours accumulated after the valid pretest and used toward post-test eligibility	Clarifies post-test timing logic
+instructional hours since last assessed	High	Hours accumulated since the last assessment in a subject area	Used to identify students due for post-test
+instructional hours since last assessment	High	Hours accumulated after the last test	Used in assessment diagnostic and post-test searches
+subject area	Medium	Tested content domain	Used in hours-since-last-assessment searches and gain review
+assessment diagnostic search	High	LACES search used to identify testing issues	Used to find students never assessed, overdue, or otherwise problematic
+never been assessed	High	Student with no recorded assessment in the selected year	Used to identify students with hours but missing testing
+EFL / educational functioning level	High	Instructional and reporting level assigned to a student	Used for entry level, gains, and NRS tables
+entering EFL	High	Initial educational functioning level used for reporting	Must reflect proper assessment logic
+entry level	High	Student’s starting instructional level	Used in reporting breakdowns and filters
+lowest subject area	High	Lowest scoring tested subject used for entry-level logic	Important for correct entering EFL assignment
+level gain / EFL gain	High	Advancement in functioning level after assessment	One way a student earns an MSG
+regression / regressed	Medium	Student score moved backward rather than forward	Used in score review and instructional analysis
+Level Gains report	Medium	Report showing gains for post-tested students	Used to review gains across subject areas and no-gain cases
+current year pre and post assessments	Medium	Report comparing pretest and post-test in a student’s lowest subject area	Used to review score movement
+scale score	Medium	Numeric assessment score	Used to show detailed progress, no-gain, or regression
+post-testing alerts	Medium	Alerts identifying students approaching post-test need	Program tool used alongside manual search
+rollover student	High	Student continuing from one program year into the next	Important for assessment carry-forward logic
+pushed forward assessment	High	Q4 assessment carried into the new program year and used as the new pretest	Key operational rule for rollover students
+GED	High	High school equivalency credential	In the training, GED/HSE can count toward MSG
+secondary school diploma attained	Medium	Credential-attainment outcome	Appears in Table 4 performance fields
+
+
+⸻
+
+Student intake and program operations terminology
+
+Term	Priority	Meaning	Use in this context
+intake form	High	Initial form used to collect student information	Source of barriers and other required data elements
+intake and orientation	High	Front-end student entry process	Treated as a performance factor affecting retention and student experience
+barriers to employment	High	Required intake-related barrier category	State must report at least one barrier for students
+cultural barriers	Medium	One barrier category	One of the required options named in training
+English language learner	High	Student with limited English proficiency; also used as a barrier category here	Appears as both a population and a barrier option
+low literacy levels	High	One barrier category	Included among required barrier options
+best judgment	Medium	Staff judgment used when student responses are incomplete	Used when a required barrier still must be recorded
+hours attended	High	Recorded instructional attendance hours	Used in searches, participant status, and historical retrieval
+hours type	Medium	Category of instructional hours	Used to separate types such as distance learning
+distance learning hours	Medium	Attendance hours logged for remote instruction	Example of an hours-type filter
+intake instruction	Medium	Hour type that counts toward instructional-hour totals	Mentioned in participant-hour logic
+testing instruction	Medium	Hour type used for testing-related time	Counts toward instructional hours
+orientation hours	Medium	Hours associated with orientation activities	Can count when entered as regular instruction
+enrollment	High	Student relationship to a class or program	Used in class filtering and current-status review
+enrolled students	High	Students currently active in a class	Contrasted with all historical class students
+class enrolled students	Medium	Search option returning only currently active students in a class	Used for active class rosters
+class all students	Medium	Search option returning any student ever associated with a class	Used for historical review
+staff	Medium	Assigned staff member connected to student records	Used in staff-based filtering
+shared students	Medium	Students associated with more than one staff member	Caution in staff-level review
+correctional students	Medium	Students served in correctional settings	Tracked separately in Table 10
+customer service	Medium	Quality of program interaction and responsiveness	Connected to retention and student experience
+case management system	Medium	Staff-based follow-up structure for student support	Recommended for retention and disruption response
+
+
+⸻
+
+LACES interface and workflow terms
+
+Term	Priority	Meaning	Use in this context
+LACES	High	Student information and reporting system used in adult education	Core system for records, assessments, searches, and reporting
+student grid	High	Main record grid in LACES	Central workspace for filtering, reviewing, and exporting student records
+class grid	High	Class-level workspace in LACES	Recommended place to enroll students, especially for IETs
+view	High	Saved layout defining which columns appear in the grid	Controls what data is visible on login and in searches
+default view	High	View that loads automatically when the user logs in	Used to standardize student-grid display
+View Manager	High	Tool for creating and editing views	Used to add, remove, and reorder fields
+available fields	Medium	Fields that can be added to a view	Source list for customization
+selected fields	High	Fields currently chosen for a view	Become visible grid columns
+column headers	High	Interactive headers at the top of grid columns	Used for quick filtering and searches
+filter icon	Medium	UI control for choosing search operators	Used for contains, equal to, or no value
+contains	Medium	Search operator for partial matches	Used for broader filtering
+is equal to	Medium	Search operator for exact matches	Used for precise values
+no value	High	Search operator for blank or missing values	Used to identify missing required fields
+green search bar	Medium	Visual indicator showing active searches	Signals that a filter remains active
+pencil icon	Low	Edit control for an active search	Used to modify an existing filter
+Add Search	High	Function for building searches beyond visible column fields	Used for keyword, class, staff, hours, and comment filters
+saved search	High	Stored search configuration for reuse	Avoids rebuilding recurring filters
+My Searches	High	Area where saved searches are stored	Used to reopen saved filters
+searches panel	High	Left-side search/navigation panel	Entry point for hours searches, NRS tables, and filters
+reports menu	Medium	Area containing prebuilt reports	Used for Level Gains, attendance, and assessment reports
+export as CSV	Medium	Export of the current filtered grid to a spreadsheet file	Used for working reports and output files
+training database	Low	Practice version of LACES used for demonstrations	Used when live entry is not appropriate
+role / permissions	High	Access rights determining what a user can view or do	Affects reports, searches, visibility, and data entry rights
+User News	Medium	LACES area with updates, FAQs, table guidance, and integration notes	Used to check current guidance and known issues
+education tab	Medium	Student-record section used for education-related entries	Used for credentials and postsecondary outcomes
+history tab	Medium	Student-record section used for work-history entry	Used for manual employment outcomes
+work history	High	LACES section for recording employment outcomes	Used in manual outcome entry
+postsecondary education or training	High	Student-record area where postsecondary or credential outcomes must be entered	Critical for Table 5 and credential-based MSG logic
+diplomas/credentials pane	Medium	Separate LACES area for some credential entries	Mentioned as a source of confusion
+enrollment tab	High	Student or class record section for enrollments	Used during enrollment and IET coding
+all POPs summary	Medium	View/report showing all periods of participation	Useful for follow-up and data-match work
+student keyword	Medium	Searchable marker attached to student records	Used to isolate groups such as SNAP or re-entry
+current fiscal year instructional hours	Medium	View field showing hours for the current year only	Useful for teacher monitoring
+overall status	Medium	Student status field in the grid	Used in filtering for active or left students
+left	Medium	Overall-status value indicating the student has left the program	Used in filtering and status review
+
+
+⸻
+
+NRS tables and report terms
+
+Term	Priority	Meaning	Use in this context
+NRS table	High	Standard reporting table inside LACES	Used for demographics, performance, post-testing, follow-up, and correctional reporting
+Table 1	Medium	NRS table showing participants by entering EFL, race/ethnicity, and gender	Used for demographic and level drill-down
+Table 2	Medium	NRS table showing participants by age, ethnicity, and gender	Used for subgroup review
+Table 3	Low	NRS table breaking participants down by program type and age	Used for program-composition review
+Table 4	High	Performance table	Shows attendance hours, gains, credential attainment, separation, open participants, and MSG rate
+Table 4A	Low	Mentioned but not covered in detail	Not a focus of the session
+Table 4B	High	Post-testing and gain table	Shows number post-tested and percent making gains
+Table 5	Medium	Follow-up measures table	Tied to follow-up outcomes, credentials, employment, and wages; accuracy depends on correct data entry and data match/manual outcomes
+Table 10	Medium	Correctional-student table	Used because correctional students are handled differently in follow-up reporting
+class attendance report	Medium	Report for reviewing attendance by class	Mentioned as useful by attendees
+hours after last assessment	Medium	Report/search concept for reviewing assessment timing	Used to identify students due for post-test
+
+
+⸻
+
+Program types and population labels
+
+Term	Priority	Meaning	Use in this context
+ABE	High	Adult Basic Education	Program category for levels one through four
+ASE	High	Adult Secondary Education	Program category for levels five and six
+ESL	High	English as a Second Language	Program category used in reporting and level placement
+IELCE	Medium	Integrated English Literacy and Civics Education	Specialized program category with smaller counts
+IET	Medium	Integrated Education and Training	Program-design subgroup appearing within program categories
+SNAP	Medium	Student subgroup marker used as a keyword	Used in searches to identify a service-related subgroup
+re-entry	Medium	Student subgroup marker used as a keyword	Used in keyword searches
+
+
+⸻
+
+Instruction and program quality terms
+
+Term	Priority	Meaning	Use in this context
+learning styles	Medium	Different ways students learn	Used in discussion of instruction and MSG differences
+teaching style	Medium	Instructor approach to teaching	Compared to student levels and needs in analysis
+depth of knowledge	High	Level of cognitive rigor in instruction	Treated as a key instructional issue tied to assessment success
+managed enrollment	Medium	Structured class model with defined expectations and timeframe	Mentioned as part of stronger course design
+course outline	Medium	Written instructional plan for a course	Used to show standards, timeframe, and expectations
+
+
+⸻
+
+IET and credential terminology
+
+Term	Priority	Meaning	Use in this context
+IETP	High	LACES enrollment classification for an IET that does not lead to a nationally recognized credential	Must be selected during class enrollment for proper reporting
+IETP credential	High	LACES enrollment classification for an IET leading to a nationally recognized credential	Used for programs such as CNA, welding, or CDL
+nationally recognized credential	High	Credential with recognized industry value	Used to distinguish IETP credential from IETP
+
+
+⸻

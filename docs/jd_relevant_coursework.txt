@@ -1,0 +1,482 @@
+How to map your coursework to this job
+
+Your best angle is not “I took analytics classes.”
+It is:
+	•	I learned how to maintain data quality
+	•	I learned how to structure, audit, clean, and analyze records
+	•	I learned how to turn raw data into operational reporting
+	•	I learned how to support decision-making with dashboards, summaries, and trends
+	•	I learned governance, consistency, and process control
+	•	I learned to connect data workflows to outcomes and business needs
+
+That maps well to this JD because the role is really about:
+	•	assessment tracking
+	•	data integrity
+	•	month-end reporting
+	•	WIOA/FDOE compliance support
+	•	dashboard/KPI support
+	•	cross-program consistency
+	•	staff support using data and systems
+
+⸻
+
+The main translation you need to make in the interview
+
+Your coursework likely used terms like:
+	•	data governance
+	•	data lifecycle
+	•	data quality
+	•	ETL
+	•	relational databases
+	•	data modeling
+	•	data cleaning
+	•	exploratory analysis
+	•	dashboards
+	•	visualization strategy
+	•	analytics lifecycle
+	•	statistical summaries
+
+The job uses terms like:
+	•	LACES database
+	•	registration and assessment data import
+	•	data audits
+	•	reporting readiness
+	•	month-end reporting
+	•	measurable skill gains
+	•	post-test rate
+	•	compliance
+	•	dashboard reporting
+	•	KPI tracking
+	•	corrective support to program leads
+
+The bridge is this:
+
+Course language	Job language
+data quality	accurate student records
+data governance	internal data policies / compliance procedures
+ETL / data integration	importing registration and assessment data into LACES
+data cleansing	correcting incomplete, inconsistent, or invalid student records
+relational databases	working fluently in LACES and related reporting structures
+analytics lifecycle	turning raw student/testing data into action and reports
+dashboards / visualization	monthly dashboard reporting / classroom metrics / KPI tracking
+statistical analysis	reviewing trends in testing, attendance, gains, and outcomes
+business requirements	funder reporting / FDOE requirements / program needs
+stewardship	maintaining integrity of the student database
+auditing	regular data audits and month-end review
+
+That is the core conversion.
+
+⸻
+
+What each class gave you that is relevant
+
+1. D494 — Data and Information Governance
+
+What you likely learned in practice
+
+Even without a chapter list, this clearly means you worked with ideas like:
+	•	data ownership and stewardship
+	•	policy and procedure design
+	•	quality standards
+	•	completeness and accuracy controls
+	•	access/control considerations
+	•	audit and compliance thinking
+	•	continuity and reliability of information systems
+	•	identifying gaps in current data-management practices
+
+Direct JD match
+
+This class maps very strongly to:
+	•	maintaining internal data policies aligned with FDOE compliance guidance
+	•	ensuring registration processes are coordinated and consistent
+	•	performing regular data audits
+	•	maintaining integrity of the student database
+	•	providing corrective support to program leads
+	•	supporting reporting readiness
+
+Best phrasing to use
+
+In Data and Information Governance, I learned to think about data as an operational asset that needs defined standards, ownership, controls, and audit processes. That maps directly to maintaining accurate student records, standardizing data practices across programs, and making sure reporting processes are compliant and consistent.
+
+Strong terminology bridge
+
+Use these phrases:
+	•	data stewardship
+	•	governance controls
+	•	data quality standards
+	•	completeness and consistency
+	•	audit readiness
+	•	policy-aligned procedures
+
+Those sound very natural against this JD.
+
+⸻
+
+2. D326 — Advanced Data Management
+
+What you likely learned in practice
+
+This course strongly suggests work in:
+	•	extracting data from source systems
+	•	transforming data into usable structure
+	•	automating recurring data workflows
+	•	integrating multiple sources
+	•	building logic at the database layer
+	•	summarizing data for reporting
+	•	designing storage/reporting structures for analysis
+
+Direct JD match
+
+This maps to:
+	•	import registration and assessment data accurately and regularly into LACES
+	•	produce data reports for funders
+	•	maintain monthly dashboard reporting
+	•	collaborate on KPI tracking
+	•	support month-end reporting
+	•	create reliable recurring reporting workflows
+
+Best phrasing to use
+
+Advanced Data Management gave me experience with data extraction, transformation, integration, and automation. In this role, that translates well to importing assessment and registration data, validating that it lands correctly, and building repeatable reporting processes for dashboards, month-end review, and funder reporting.
+
+Strong terminology bridge
+
+Translate ETL this way:
+	•	“import and integration workflow”
+	•	“repeatable data pipeline”
+	•	“structured data flow from intake/testing into reporting”
+
+That will sound less corporate-tech and more relevant to their environment.
+
+⸻
+
+3. D426 — Data Management - Foundations
+
+What you likely learned in practice
+
+Likely covered:
+	•	how databases are structured
+	•	tables, records, fields
+	•	relationships between tables
+	•	keys and normalization
+	•	how bad structure creates duplicates/inconsistencies
+	•	basic data creation and manipulation logic
+
+Direct JD match
+
+This maps to:
+	•	strong fluency with databases
+	•	maintaining accurate student digital files
+	•	understanding how different data elements relate
+	•	troubleshooting reporting discrepancies
+	•	understanding why one field may affect another downstream report
+
+Best phrasing to use
+
+Data Management Foundations gave me a solid understanding of how records, tables, and relationships work in a database environment. That matters in a role like this because assessment data, registration data, and reporting fields all need to connect cleanly for accurate tracking and reporting.
+
+Strong terminology bridge
+
+Use:
+	•	record structure
+	•	field relationships
+	•	normalized data
+	•	consistent record design
+	•	downstream reporting impact
+
+⸻
+
+4. D427 — Data Management - Applications
+
+What you likely learned in practice
+
+This likely involved:
+	•	querying real datasets
+	•	filtering
+	•	joining related tables
+	•	aggregating counts/summaries
+	•	updating records
+	•	using views
+	•	modifying structures when reporting needs change
+
+Direct JD match
+
+This maps well to:
+	•	data audits
+	•	reviewing incomplete or inconsistent records
+	•	creating reports and summaries
+	•	working with class/program-level metrics
+	•	supporting staff with access to student assessments and reports
+	•	troubleshooting what is missing or mis-entered
+
+Best phrasing to use
+
+In Data Management Applications, I worked with querying, filtering, joins, aggregates, and views. That background supports the kind of work this role requires when pulling lists, checking for missing data, validating records, and producing usable summaries for staff and leadership.
+
+Strong terminology bridge
+
+Translate joins and aggregates into job language like:
+	•	combining related student data for review
+	•	summarizing records by class, program, or status
+	•	validating counts across related datasets
+
+⸻
+
+5. D491 — Introduction to Analytics
+
+What you likely learned in practice
+
+This looks like the course that taught:
+	•	analytics lifecycle
+	•	framing the business problem
+	•	identifying stakeholders
+	•	moving from question to analysis
+	•	connecting analysis to action
+	•	understanding value and decisions, not just numbers
+
+Direct JD match
+
+This is useful for:
+	•	collaborate with leadership to establish and track KPIs
+	•	maintain monthly dashboard reporting
+	•	support data-driven decision-making
+	•	produce reports for grants/funders
+	•	translate data into follow-up priorities
+
+Best phrasing to use
+
+Introduction to Analytics taught me to frame data work around operational questions and decision-making, not just around producing numbers. That is very relevant here because the coordinator role needs to turn student and assessment data into something leadership, instructors, and program staff can act on.
+
+Strong terminology bridge
+
+Use:
+	•	data-to-action workflow
+	•	analytics lifecycle
+	•	operational decision support
+	•	stakeholder-focused reporting
+	•	translating data into next steps
+
+⸻
+
+6. D492 — Data Analytics - Applications
+
+What you likely learned in practice
+
+This probably pulled together:
+	•	data acquisition
+	•	cleaning/manipulation
+	•	analysis
+	•	visualization
+	•	governance
+	•	selecting methods based on the problem
+	•	communicating findings clearly
+
+Direct JD match
+
+This is one of your strongest overall matches. It maps to:
+	•	data audits
+	•	dashboard reporting
+	•	funder reports
+	•	KPI tracking
+	•	ensuring data accuracy and quality
+	•	turning assessment and registration data into operational reporting
+
+Best phrasing to use
+
+Data Analytics Applications is probably the closest academic match to this role because it required moving through the full cycle: acquiring data, cleaning it, analyzing it, selecting the right reporting approach, and communicating results clearly while maintaining data quality. That is very similar to how this role supports audits, dashboards, month-end reporting, and leadership decision-making.
+
+Strong terminology bridge
+
+Use:
+	•	end-to-end data workflow
+	•	analysis aligned to business need
+	•	data accuracy and quality controls
+	•	reporting for decision support
+	•	fit-for-purpose analysis
+
+⸻
+
+7. D497 — Data Wrangling
+
+What you likely learned in practice
+
+Very likely:
+	•	handling messy datasets
+	•	identifying invalid, missing, duplicate, or inconsistent values
+	•	transforming data into usable form
+	•	standardizing formats
+	•	creating repeatable cleaning processes
+	•	validating outputs before downstream use
+
+Direct JD match
+
+This maps directly to:
+	•	perform regular data audits
+	•	ensure student digital files are accurate and up to date
+	•	coordinate consistent registration processes
+	•	month-end reporting readiness
+	•	corrective support when data-entry practices vary
+	•	importing clean data into LACES
+
+Best phrasing to use
+
+Data Wrangling trained me to assess data quality, clean inconsistent records, standardize inputs, and prepare datasets for reliable downstream analysis. In this role, that translates directly to reviewing student records for completeness and consistency before they affect reports, dashboards, or compliance submissions.
+
+Strong terminology bridge
+
+This is where you can naturally use:
+	•	data cleaning
+	•	validation
+	•	standardization
+	•	exception review
+	•	downstream reporting integrity
+
+Very strong for this JD.
+
+⸻
+
+8. D498 — Data Analysis with R
+
+What you likely learned in practice
+
+Likely:
+	•	exploratory data analysis
+	•	summary statistics
+	•	pattern detection
+	•	trend review
+	•	using visuals to communicate findings
+	•	finding relationships, outliers, and directionality in data
+
+Direct JD match
+
+This maps to:
+	•	monthly dashboard reporting
+	•	data outcomes tracking
+	•	classroom metrics
+	•	GED tracking
+	•	KPI monitoring
+	•	spotting trends in testing, gains, attendance, or student outcomes
+
+Best phrasing to use
+
+Data Analysis with R strengthened my ability to examine datasets for trends, patterns, and relationships and then communicate those findings clearly. That would support this role in reviewing assessment activity, tracking outcomes over time, and helping staff and leadership understand what the data is showing.
+
+Strong terminology bridge
+
+Use:
+	•	trend analysis
+	•	exploratory review
+	•	pattern identification
+	•	visual communication of findings
+	•	data-informed follow-up
+
+⸻
+
+9. D500 — Data Visualization
+
+What you likely learned in practice
+
+Likely included:
+	•	choosing the right chart for the question
+	•	avoiding misleading visuals
+	•	building dashboards
+	•	making reports readable for nontechnical audiences
+	•	using narrative and visual hierarchy to guide decisions
+
+Direct JD match
+
+This maps very directly to:
+	•	maintain monthly dashboard reporting
+	•	collaborate with leadership to establish and track KPIs
+	•	provide instructional staff with classroom metrics and GED tracking
+	•	produce data reports for funders
+	•	communicate findings clearly across different audiences
+
+Best phrasing to use
+
+Data Visualization taught me not only how to produce charts and dashboards, but how to choose formats that make operational information clear for the audience. That is especially relevant for monthly dashboards, classroom metrics, and leadership reporting, where the goal is to make trends and priorities easy to understand and act on.
+
+Strong terminology bridge
+
+Use:
+	•	dashboard design
+	•	audience-centered reporting
+	•	clear visual communication
+	•	KPI visualization
+	•	decision-support reporting
+
+⸻
+
+10. D388 — Fundamentals of Spreadsheets and Data Presentations
+
+What you likely learned in practice
+
+Likely:
+	•	formulas and functions
+	•	sorting/filtering
+	•	cleaning tabular data
+	•	organizing datasets for review
+	•	creating charts/tables in spreadsheets
+	•	presenting analysis from spreadsheet data
+
+Direct JD match
+
+This maps directly to:
+	•	strong fluency with spreadsheets
+	•	monthly reporting
+	•	ad hoc report prep
+	•	export review from LACES
+	•	cleaning and organizing data outside the database
+	•	supporting funder/grant reporting
+
+Best phrasing to use
+
+This course gave me hands-on practice with the spreadsheet side of data work: organizing records, applying formulas and functions, preparing data for analysis, and turning tabular information into usable summaries or presentations. That is very relevant for exported reports, dashboard support, and month-end reporting workflows.
+
+Strong terminology bridge
+
+Use:
+	•	spreadsheet-based audit support
+	•	exported data review
+	•	formula-based validation
+	•	ad hoc reporting support
+
+⸻
+
+11. C955 — Applied Probability and Statistics
+
+What you likely learned in practice
+
+Likely:
+	•	descriptive statistics
+	•	comparing groups
+	•	trends and distributions
+	•	correlation/regression
+	•	interpreting relationships
+	•	probability-based reasoning
+	•	communicating what a pattern does or does not imply
+
+Direct JD match
+
+This supports:
+	•	data-driven KPI tracking
+	•	dashboard interpretation
+	•	reviewing class/program trends
+	•	monitoring outcomes
+	•	making sense of variation instead of only reporting counts
+	•	identifying whether changes are meaningful enough to investigate
+
+Best phrasing to use
+
+Applied Probability and Statistics gave me a foundation for interpreting patterns in data rather than just listing totals. That matters in a role like this because trends in assessment activity, attendance, gains, or outcomes need to be interpreted carefully so that staff can tell whether a change reflects a real issue, a subgroup pattern, or a process problem that needs follow-up.
+
+Strong terminology bridge
+
+Use:
+	•	descriptive analysis
+	•	trend interpretation
+	•	relationship analysis
+	•	evidence-based decision support
+	•	quantitative review of program performance
+
+⸻
