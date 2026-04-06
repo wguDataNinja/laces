@@ -1,0 +1,908 @@
+================================================================================
+Video: LACES 101 Part 2
+Speaker: Rob Pollan
+Source: https://www.youtube.com/watch?v=_IFW-37xOrY&t=5724s
+================================================================================
+
+hey good morning everybody hopefully you all can hear me um it is 8 58 so it is very very close
+uh to our starting time um however i know that we still have quite a few people who need to join us
+so we're probably going to get started around 9.05 uh but if you haven't already please put your name and the program that you are
+with in the chat box that way when we are filling out the sign in sheets later we can make sure that you guys are
+getting credit for attending um i will make this reminder again right before we get started
+thank you
+hello
+alrighty everybody uh it is 905 so we are gonna go ahead and get started uh thank you all for
+attending today uh this is lacis 101 part two um so hopefully
+um there's not too many people that this is this is their first uh
+session um hopefully you know you you were in part one um and
+and i'm thinking um quite a few of the people who were in part one were also in the data entry
+webinar from yesterday um as well so because we'd kind of planned them out to be
+a series like that it was kind of a i won't say last minute change but we we had kind of changed
+a few things up a little bit and we will be offering it in that format in the future as well uh because we want
+we want all of the laces trainings to really act as building blocks
+[Music]
+so that will be the format moving forward okay
+give me one second here okay so what we're gonna do real quick uh this training uh part two
+is oh and before i do get started i just want to send out the reminder for those uh people who have joined the session
+uh in the last few minutes or so if you haven't already please do put your name and the program that you are with in the chat box uh it does help us make
+sure that you receive credit for attending when we are filling out the sign-in sheets after the training so please make sure
+to do that okay so this training is going to be uh quite different from the one yesterday part one of laces 101 was very
+heavy on uh powerpoint slides uh part two uh is not so much uh most of part two is
+going to be spent in lysis so we're going to be doing um quite a bit of hands-on but before we do
+that i did want to um kind of do a little review of uh part
+one uh just to see if you guys had any questions on certain things that were covered during part one of the
+training i just kind of highlighted a few things here but if you have questions about anything else then please make sure to either put
+those in the chat box or you can unmute yourself and ask your question that way so
+a few of the things that i just wanted to make sure to check to see if you guys had any questions on or if you needed some clarification
+um on certain things that were discussed yesterday so the accountability measures those
+those are what we use to measure the effectiveness of of adult education so we have
+so within those accountability measures we have the performance measures that we track and that we measure while
+a student is in our adult ed programs and then we also have have our follow-up
+measures uh that we track once a student leaves the program and so uh once again just let us know if
+you do have any questions um and things like periods of participation
+or otherwise known as a pop i know that those can be kind of confusing so this is your time to ask any
+questions on any of those elements that we covered
+from lexis 101 um
+um on the intake form uh for the barriers to employment does something have to be selected for
+our students um are you asking if if we are required to report
+at least one barrier is that kind of okay yes uh yes we are required
+to report at least one barrier for our students
+[Music]
+and we have several barriers off the top of my head i want to say
+11 or 12 that might or might not be wrong but there are um we do have to have at least
+one barrier selected out of these three so there are three barriers um
+one is uh cultural barriers the other one is english language learner
+and then the third one is going to be low literacy levels so out of those three
+we are required to select at least one of those barriers um now there might be a situation
+where even if you are asking these questions and you are having a conversation um with the new student
+regarding these barriers you might not necessarily get a definitive yes or they might not answer you at all
+um in that case we do still need to report um at least one of those three barriers that based
+on the conversation that you have had with the student what would be
+your best judgment um in that situation and so uh it's not a perfect scenario um but that's yeah
+um not a problem deborah um we mentioned yesterday that there that there are a bunch of uh resources out
+there to help programs kind of navigate the barriers to employment when they are talking to students um and we can
+we can send those out to you matter of fact i i did create a course on canvas uh that has
+all those barriers on it so um what would probably just be best
+honestly since since that would be i mean that's part of lace's training if you ask me
+would be to include that as as a new as an additional
+module in the lysis canvas course is to include all those resources
+so i'm going to make a note to do that because um
+those resources can only help you because again it's a it's kind of a tricky situation asking about the barriers and then asking about the social security number uh
+those you know those can kind of fall hand in hand
+okay that's a really good question any other questions regarding
+any of these topics uh on screen or anything else that we talked about yesterday uh for laces 101 anything that you need
+clarification on
+uh we did have a question um as far as the laces training the uh the actually hands-on part that
+we're gonna be doing today um if uh if we're gonna be using the training database and what i would say to that
+is i i am going to be using the training database
+on my end and you can certainly do that yourself as well if you just want to follow along with exactly what i'm doing
+but if you feel more comfortable and if it makes more sense and it gives you more context
+to use your actual program data then i then that's uh that would be up to you that's totally up to you
+but i would say that that's fine though
+okay any other questions
+um if there are not any other questions right now and you guys think you might have some questions later or something else pops
+up um you can always contact us and uh please let us know if you do not have access to the
+laces canvas course that canvas course has a whole bunch of information and resources and guides and
+instructions um on it for you guys to reference including these powerpoints
+okay okay good deal okay deborah flag access to the canvas course
+i got you deborah
+and then yeah okay yeah and um what i'll do
+is uh for everybody who signed up for this training because i sent the i sent the canvas course
+link out to everybody who signed up for data entry and part one uh but i'll do the same
+um for for everybody who signed up for part two as well just in case um i miss somebody
+okay and we and we do receive recordings of these trainings uh so once
+we kind of clean them up a little bit and uh you know we can uh we can also upload those
+to the canvas course as well so you guys have a actual recording
+to reference back to along with all the other resources so i'll make sure that that gets out to you all
+okay so with that being said uh we will move right along with our part two
+uh with our hands on demonstration in lysis so if you guys have not already done so
+and once again i apologize for the format i know it's not ideal to have
+my screen when i am doing the hands-on portion and then you guys also being logged in um
+to your own account to try and follow along um so i know it's not the most ideal situation
+in the world and hopefully we will be getting back to in person very soon um it really just
+depends on the number of uh participants that we have
+if we if we are thinking about um going back to in person soon hopefully with the vaccine and all that
+um it'll be sooner rather than later uh but we you know we might just have to break the trainings up even
+more so it's just a smaller number of people in person who are attending but that's neither here nor there so
+uh let's go ahead um uh log into your license account and as i was saying earlier you can choose the ar laces training
+database when you are logging into laces or if you are more comfortable with your own program you
+can do that as well okay that's just some references for nrs
+and i am now give me one second i'm gonna
+switch over to i'm gonna log into my own lysis
+and then
+let me share my screen with you all
+okay all right so i'm going to sign in and
+as i said earlier i am going to use ar laces training
+mainly because and this might surprise you but mainly because we at the state office or some of us
+uh don't actually have the permissions to enter data um
+into programs uh only a select few of us at the state office have that kind of power um so so that's another reason why i am
+using the training database so i can actually enter data
+oh thank you for the tip josh uh uh josh was saying that the split these these split screen
+functions help with seeing both windows at the same time thank you for that little tip josh
+okay so i am logged into laces hopefully you are as well and so i really just
+uh especially for those who have already been in atlases 101 they might have been here yesterday
+i'm just going to do a very brief overview of the student grid um and i do want just like as a little
+tidbit if if you all um remember when we created our view yesterday
+through the view manager and we set it up as our default view look which uh look what
+showed up as our d as as our view when we uh when we first logged in it's it's the view that we created yesterday and set and
+set as our default view so just always remember if you want to see the same thing when you log in set that view as your
+default and so just a little overview here of the student grid to go through a few menus here
+we have our main student grid here with our columns uh which are created
+by our view whatever we see in our columns that is what we set in our view manager
+and so we also have our column headers here like last name first name overall status the cool thing about these column headers
+is that they are interactive you can type into the column headers
+to be able to filter any searches that you want to run and we're going to get into that a little bit later
+okay but just kind of as a as a review does anybody have any questions or need
+any clarifications or anything to kind of be covered again as it pertains to anything that we
+covered yesterday or i should say yesterday during data entry as it pertains to the view
+manager um or or anything of that nature because through um
+through my hands-on portion of the agenda for part two we're kind of going to be covering some of that information again already so just wanted to make sure
+before i jumped into a few new things
+okay so we are in our student grid as i've said um and so i mentioned columns and the
+column headers and so what and so what i really want to do is i just want to show you how you can perform
+simple searches in the column headers by filtering okay
+so and one of the things that i want to start with is last name and first name okay
+so something as simple as if if you have a lot of students in your student grid
+and you want to isolate that one or more students
+that have a particular first name in your student grid you can simply do
+that again these are these column headers are interactive so you can type into them uh so if i want to find um i actually
+don't know if there's anybody in here named john but we're going to try it uh um if i want to find a student named john
+i'm just going to type that name in and i'm going to click on the filter icon here
+in the column header and and it's going to give me filter options and so most of the time
+using contains for something like this will be fine but if you want to be real specific
+about what you're searching for then you would want to use is equal to okay
+for my purposes i'm just going to hit contains and i can already tell laces is moving
+pretty slow this morning
+there we go okay so i hit contains on the name john for uh first name
+and as you can see because i hit contains and not is equal to it gave me
+uh one result of johnny right because john is you know because johnny contains the word john
+um but that is that's one simple way that that if you are trying to filter for a name you can do that for first and last name
+okay and then if you needed to edit that search the easiest way to do that is to go up
+to the search and just a reminder from what i said yesterday morning any searches that you run any searches that you run
+they're going to show up in lysis in this area of the screen as this green bar okay so the easiest way to do that
+is just to hit the pencil icon if you want to edit the search i'm saying um is just to hit that pencil icon
+and then you can change anything about that search that you did so for example if i did want to change
+the filter option i could click on that drop down and instead of contains i could i could
+say equal i could hit apply
+and then eventually this is going to be a long training places is this slow all morning eventually
+my search is going to update to include just those things that say john just those names that are john
+okay and again this this is um this is something that you could do for any of
+the column headers that you have um in um
+in your student grid or your class grid if you are in the class grid you could also do searches
+uh just like this in your column headers okay so i'm going to close that search
+out i'm going to go up to this green search bar here and i'm just going to x out of that which is going to take me back to my
+original student grid and speaking of exiting out of things up here i do want to make note
+of this current fiscal year that is up here that every time you log into lysis
+it will always default to the current fiscal year and so it is only going to show you students in your student grid
+who who are either reportable individuals for that current fiscal year or who are participants
+for that current fiscal year if you would like to see any and all students that have ever been entered into lasis
+all you need to do is just x out of that okay and then
+your student grid will be populated with with all students and not just those who are in the
+current fiscal year okay and so this was uh i'm gonna do one more column search
+and this was one that that i actually did yesterday because i was talking about uh social security numbers and the importance of
+having them and one of the ways that you can that you can isolate those students who who are missing a social security number
+is one you need to make sure that you have a social security number in your
+student grid and how do we make sure that that social security number column
+is in our student grid pop quiz time
+oh that is a great question um m wells i wish i knew what your first name was but that is a great question which i will answer here in
+just a second i need somebody to answer this pop quiz question though
+so what needs to happen first to make sure that i have this social security number column in my student grid because if you
+log into lysis and it goes to your default view this is not going to be in your student grid so what do you need to do to make
+sure that that is in your student grid view manager all right you all win the prize of being
+correct congratulations um unfortunately i can't hand out uh virtual prizes i can just i can just
+clap for you um yes but that is correct you you need to add that info you need to add that field um
+in your view manager so there you go nicole just said good job northwest
+[Laughter]
+um okay yes so once we have that information in our student grid once we've added it to our view manager
+and again if you have any confusion about how to do that please let me know i can run through that again
+but once you do that then you can filter that column
+so i am looking for those students and only those students who are missing a social security number
+so in this case i could just go to the social security number column and i don't even need to type anything
+in the column header i just need to hit the filter button because i just want to see those students who who are missing a social
+and you can already see here we can see some blank fields right here okay so we already see a few students who don't have a social
+but to see all the students who don't have a social we just need to hit the filter icon go down to no value
+and click on that and then our student grid is going to be updated with just those students who
+don't have a social in that in that column
+okay yes uh yes and that was one of the
+things that um that if you weren't able to attend uh yesterday morning that that yes i wanted to make sure to cover that
+information again so um just to give a little uh know-how to add this
+uh column and make sure that any columns that you want to add to your view and to your student grid
+are there i'm going to go through that just real quick uh one more time
+okay so um this is a view that we created uh yesterday during our data entry webinar
+and so to create your own view you can either hit the blue view button
+right here or you can hit your drop down right here and then you can go
+down to open view manager okay and now this might look different
+if you're doing this for the first time this is going to look different than what you're seeing on your screen because if you're doing this
+for the first time what you are probably seeing is student list
+okay and so you are probably seeing and i'm pointing at the screen like you guys can see but you are probably seeing the
+available fields and the selected fields being grayed out okay
+to change that you need to either hit new or copy
+okay so if you hit new it is going to allow you to create a view from scratch it's going to be a blank slate
+and then all these available fields are going to be at your disposal and you can choose whatever you need to choose
+as i said yesterday i would always encourage you to select copy because that is going
+to let you work from the foundation of the view that's already there okay so you don't have to start from scratch
+you can just add or delete from the view that you already have so we're gonna rename this once you hit new or copy it's going to
+ask you to name your view so we're going to say uh you can name it whatever you want to honestly whatever you want to uh so i
+will say training part 2 i'm going to hit save and that is going to open up our available fields and you'll see over
+here on the far right we have our selected fields that that we already have in our view
+and you'll notice that what we have in our selected fields is what is going to show up in the
+student grid okay these fields are basically just another way to say that these are your columns in your
+student grid okay um so for the example that that i'm using right now
+uh we want to add and as you can see you have a ton of available fields that you want to add that you can add
+i should say so for our purposes here we want to add a social security number
+we want to add that column to our student grids so we just need to scroll down find
+ssn select that and then just click add and you can do that for any field that
+you think is necessary for you in your role in the program to be able to see
+in your student grid okay so once we've done that we might want to reorder
+our fields like if if if i want the social security number column to be closer to the top then i can move
+that you have these options to move up and move down so i'm going to do that once i do that
+i'm going to hit save and my student grid is going to be updated with
+that information that i saved in my view manager okay sorry for the sniffles
+okay and then as i mentioned um yesterday and then earlier this morning
+you can save you can set the view that you save as your default view so it's the same thing that you see
+every single time that you log on to laces and and to do that we can just go back to our drop down menu here we click on that
+and we have the option to set this view as our default and if you do that that's what you'll see every time you
+log in so i'll go ahead and do that okay and now you notice
+that even when we changed our view our search for social security numbers still stayed there
+it didn't reset it didn't delete or anything like that it was still there so we are still only showing students
+in our student grid who do not have a social security number okay and this was a particularly important search that i wanted to show
+again just because on the new quarterly report which i promise is coming out sometime
+soon um uh we will be asking for that information so one of the questions that we are going to be asking about
+is how many students in your program are missing a social security number and then what pers
+um what percentage of students in your program are missing a social so this
+search is going to allow you um whoever is going to be doing the quarterly report in your program
+is going to allow you to answer that question okay
+any questions about doing searches through the column headers any questions
+about filtering or anything of that nature once again you can
+what you search or what you want to search um and filter
+via the column headers is entirely dependent on what you set up in the view manager
+okay so just always remember that if if there is uh if there's not some information in your student grid that you feel like
+needs to be there just always remember that you um you know that you can go to your view manager um and you can add any uh any additional
+columns that you feel like are important for you to be able to see
+and then search and and edit yes um okay yes
+i am glad that you sent me that reminder okay so there is a question is there a last
+fiscal year option so there is not technically um in that wording
+a a option to select a previous fiscal year there is however
+a way that you can isolate um students from a particular
+time period um who had hours for a particular time period for example a previous fiscal year
+so i will show you how to do that uh but first i'm going to close out this social security search that i ran
+and again it's it's as easy as just hitting x on that search so i'm back to my
+normal student grid okay so you can do a a hours
+search to find students who had hours attended for a particular time period
+to do that you have this little blue searches button over here that you want to click on
+now i understand uh depending on your role in laces uh this might look a little bit different for you than it does
+me um if that's the case and you feel like you need access to more information
+that is a discussion to have uh um with your director because they would set your role
+in laces um and then and then if they need assistance with that literacy pro is is always very hopeful
+when it comes to setting roles so anyway get off track so the hour
+search specifically if if you just want to see students from the previous fiscal year so we hit our little blue searches
+button then if we go down here we have this hours drop down option okay we can click on that
+and then we want to select hours attended okay so just click on hours attended
+and that is going to show us another box okay where we have a few options so
+we can set a few parameters for this for our search right so what
+what what i always do if i am looking for for students from a previous fiscal year
+i am always going to put in zero hours in this box because i because i am searching for students who have at least
+zero hours that is going to include any and all students that had possibly
+been entered into lasis in the previous fiscal year okay so even ones that had you know
+they might have only shown up for intake uh you put those hours in and then for whatever reason they never came back even those students
+will show up as long as you do at least zero hours and so now we want to set our date parameters
+so so if we're looking for the previous fiscal year we'll just do those dates so uh between the dates of
+january not january july 1st 2019 and june
+30th of 2020 you don't really have to worry about these
+two drop downs right here
+[Music]
+the only thing that you might want to consider is this second one when it's asking about your hours type
+so for example if you wanted to run that same search for students in the previous fiscal year and you
+only wanted to see students who for example had distance learning
+hours then you would select that option otherwise if you don't select anything
+it's going to show all students all hours types it's going to cover everything okay
+once we set our parameters for this search we're going to hit apply and i'm in the training database so my numbers are
+going to be kind of weird here but your student grid is going to be updated with just those students for that time period
+and as you might imagine you can set you can set those date parameters for whatever you want to um if you just want to set it for a particular quarter
+for last year you can do that matter of fact that's that's one of the things that you do when you fill out the court of the report you know
+you know we ask you guys um for a number of participants for this quarter compared to last quarter um you know to
+the same quarter um for last year so um yeah you can you can set those date parameters for
+any date range that you like i i i hope that answers the question
+yeah that's what i was just doing for the yeah yeah yeah oh you're good no no no you're good yeah okay good deal okay yeah and again
+that that can be that could be for the for the entire fiscal year once again any date range that you uh that you need to do a search for um
+that would be your best bet for doing that okay
+and so one of the things um this is kind of part of my agenda too here
+so you can drill down on searches or kind of what i like to say you could stack searches
+okay so for example um if you wanted to
+so like i just did an hour's attended search right i just did hours attended for all the students
+from the previous fiscal year okay if you want to keep that search you can add on
+to that search as much times as you like honestly it just depends on how much you want to drill down in that search
+okay so for example for students from the previous fiscal year if i want to find out
+how many of those students and again this is this is my numbers are going to be really weird in the training database so
+just kind of bear with me there um but for example for last year if if you wanted to run a search
+for for entry level for example on top of that hour search that we already did
+you could go to your entry level column and then if you wanted to be real specific you could just type in
+a b e l one i think we have a l one somewhere
+in there i i at least want to show one that's gonna show up uh let's actually do let's do esl
+l1 but you could do this for any level obviously um so from my report from my students from the previous
+fiscal year how many had an entry level of esl level one so since i'm being really specific about
+this search i need to choose the filter option is equal to okay and then that's going to update
+my student grid to just that student who had that a specific entry level
+but you'll notice here we have these two searches going on at the same time okay we have our hours attended search
+that we ran for students in the previous fiscal year and now we have our entry level search that we ran here okay
+you could stack that even more if you wanted to our options are going to be a little bit limited at this point because we just have this
+one student in the training database but hopefully you get the idea that depending on what you have
+in your student grid um you could filter for something else as well
+okay so so if i wanted to just for example check their overall status and i want to have my caps locks on the cap
+lock on and i wanted to accidentally did a search there didn't mean to
+and if you ever do an accidental search you can just easily close it out and start over but if i just wanted to do a search for
+you know a student who was enrolled i would just type that into their overall status and either hit is is equal to or contains
+and it would be the same thing um let's close out of this search because it's kind of limiting us a little bit i'm going to close this entry level
+search because i want to show you another way that you can search
+okay apparently none of these students in the training database except for one student well two i have two um
+had been assessed okay so another way that you can do a
+search on top of another search for example if you don't you know if you kind of want to broaden your
+search um outside of just what you have in your student grid you can always use the add search button up here
+okay and i'm going to close out of this hours attended search because i want to do a few searches in
+particular okay okay so i close out of that search and now i'm back
+to my original student grid that that we started with okay so i'm going to click on the add
+search button okay now you have a drop down box over here and it's going to give you a whole
+bunch of options that can honestly be kind of overwhelming um a whole bunch of options here
+uh so it so it'll be helpful to know what you're searching for beforehand because otherwise you can get kind of lost in all of these options
+okay so what i want to search for is i want to
+search for student keyword okay so so a good way to shorten your search options
+is is just type what you are wanting to search for up in this box and it will shorten your options almost immediately
+so i want to search by student keyword so i'm going to i'm going to select student keyword
+and i am going to you also have your box for your filter options right here
+okay so it's so it defaults to equal but you can change that to whatever you want your filter options to be either
+contains i'm going to change mine to contains because i want to see if if this
+training database has has any students with a keyword of snap so i'm just going to simply type in the
+word snap i'm going to click into my white space here so the apply button shows up just always remember to do that
+if you don't see the apply button click into the white space so click apply and there you go
+our student grid was updated uh and it is showing me 32 students who have
+a student keyword of snap okay
+you can edit that as well just as we were talking about earlier you don't have to do a new search you could go up to the search that you
+already have in this green bar and click on your pencil there
+and i might want to see if i have any students who have a keyword of
+re-entry okay i'll click apply and i do i have my student grid has been updated to show
+me 10 students who have a student keyword of reentry okay now
+something else you can do just like we were able to stack searches with our columns you can also do that
+here okay so i'm gonna go back to my green bar here i'm gonna click on the
+edit tab and you'll notice this little plus sign over here okay if you click on that
+that's gonna allow you to to add another search field to your search that you already have
+okay so we are quite literally stacking searches on top of one another okay
+so once again i might want to i might want to see i might want to do
+a hours search okay so i'm going to type in hours
+and i might just want to see out of out of students who have a
+keyword of re-entry
+[Music]
+how many have either greater than or
+equal to actually you know what i'm going to do less than or equal to 40 hours since this is the training database i actually want
+some data to show up so i'm going to choose my filter option of less than or equal to
+okay um that's a good question let's find out
+uh give me one second um i'm going to i'm actually kind of curious
+if in if in the training database how many hours these re-entry students have so
+so on top of my re-entry student keyword search i'm going to do out of those who have less than or equal to 40 hours
+i'm gonna hit apply and actually that search didn't make any sense guys because of course it's gonna show all of them
+less than or equal to you know you know if they have zero hours uh so let me change my search real quick that's the that's the good thing that
+you can do with these searches you can easily edit them so i'm going to change it to greater than or equal to
+12 hours let's see if anybody shows up for that and i don't have anybody who showed up for that search
+because they probably didn't have any hours because this is the training database but hopefully you get the idea of how to stack those
+searches so now i think we had a question regarding student keyword two
+um let's see here
+so in our search now are you talking about um the customized uh
+keyword that uh custom string okay thank you for that clarification oh
+i'm gonna got too many drop downs going on here okay if you need to close out a search in this box you could just hit this x
+out which which i'm going to do right now to close that search that i just did so what we can do
+is why does it keep doing that there we go is i'm going to type in custom
+and depending on the custom string that you used and please be
+note note that you do have certain headers i guess you could call
+them or certain umbrellas that these are falling under so if you are looking for a custom
+string in regards to students then if you're looking for a keyword too then
+that is probably what you would want to select so
+you might need to go this route by using custom whether it's custom
+string one two or three two um two filing information just however you set it up in your program
+um i hope that helps that's uh that's actually that's a really good question
+yes i would just what i would do is is since lasis is you know very intuitive
+very customizable and they make it pretty easy for you to pull information out that you put in i would just kind of
+play around with these searches especially in that situation where where it is a custom string or something
+that you created like that um you might just kind of have to play around with your search a little
+bit
+okay yeah yeah because you have multiple keywords because yeah because it might be a snap client but but they're also
+yeah yeah but they also fall under a different uh category as well yeah that makes
+sense okay i'm gonna close out that search uh let's take a i just realized what
+time it was let's take a quick uh break i need a coffee break myself i don't know about you guys um but we're
+gonna come back uh we're gonna continue on with just one or two more searches and then i'm gonna get into the nrs tables okay uh so so let's come back at 10 10.
+and then we will continue on with the
+hands-on
+all right everybody uh it is 10 10 so we are coming back from our break
+and i am going to switch back
+uh to our laces screen here
+okay so um just kind of picking up where we left off we were we were performing searches
+uh using the the ad search uh button and um a couple more searches
+uh before we move on to nrs tables that i wanted to highlight um were
+now before i do this search i know i know that programs get their post-testing alerts um
+as well but another way that you can view students who
+um who might have more than 40 hours since their last assessment
+uh is by doing a search and so we have hit our ad search button
+and we are going to and this is the way that i found this search i just typed in the word
+um sense and then that is going to show me instructional hours
+since last assessed in subject area okay so i'm going to select
+that option i'm going to change my filter option to greater than or
+equal to and then i'm going to type in 40. okay
+always remember to click in the white space so that apply button will show up so i've set my search i'm going to click apply
+and of course in the training database and maybe it's maybe it's this few students in your program as well
+but we do show one student who their current fiscal year instructional hours is at 50
+and it and it tells me that they've only been assessed once so they only have that pre-test but they have 50 instructional hours so
+so it's time for them to post-test so that is uh that is also a search that you can do as well that might come
+in handy okay um another search that i wanted to
+highlight uh from my end since since it has been brought up the covid19 comment types
+we were showing how to enter comment types specifically those covid19 ones into a student record
+and so i'm going to show you how to search for those students who do have a covid19 comment type
+and so i am going to i'm going to open up this search box
+again and i'm just so in in order to shorten my search options and get there quicker i'm just going to
+type in the word comment and then i'm going to go down to comment type
+and then since we do have um multiple coveted uh comment type
+options i don't want to be super specific with um with my filter or
+you know or at least i don't want to be unless you are trying to find a very specific uh coveted comment type
+but for this search i'm just going to use the contains filter option and then i'm just going to type in the word
+covid and i think we might have a couple in the training database but i'm going to go ahead and hit apply
+and we we actually have more than a couple okay um now to verify this
+if you want to actually go into the student record to see what the comment type is and to actually see what the comment is
+then you can open up a student record i'm just going to open up this student's record
+and then in the student data tab i'm going to scroll down to comments
+i'm going to open up
+[Music]
+that comment panel and then as you can see here they have the coven 19 comment type of
+on unable to post tests with a comment being program closed and testing closed and so just to reiterate what i was
+saying yesterday this is a really good way that you as a local program can can keep track of of the impact that covid
+uh might be having on your program and then us at the state level we can also perform these searches we can go into
+into a program's database and i could do this same exact um search for comment types and i can see
+how many students that that program has that has this comment type and then that'll give me a good idea
+you know especially if that program's numbers are lower than usual then doing this search is going to give me a good idea
+as to why that might be you know um so that's that's the main purpose behind the coveted comment type is just
+to measure the impact uh that it's having on our programs and our students
+okay all right um any questions regarding searches
+uh whether they be in the column headers or whether they be
+from doing ad search any questions
+okay all righty so with that i am going to close out this search that i did for comment types i'm going
+to take me back to my original student grid and now we're going to look at some nrs tables we're not going to look at all of the
+nrs tables because honestly there's a lot and there's really only about a handful that you honestly need to need to really
+be aware of and so to get there i'm actually going to kind of back out of this just to show you how to get there um
+so to get there we um need to go to our blue searches button
+again not a problem rebecca um
+we uh we need to go to our blue searches again which is going to open up that left panel and the very first option that we see
+here is called nrs okay and we want to click on that drop down and as i was saying that's going to show
+us a whole bunch of nrs tables that's also going to show us a few other options
+for example one that
+[Music]
+i would tell you about here is the current fiscal year earlier in the session we closed out those current fiscal year
+parameters but if you need to add them back on then you would simply
+find it here under nrs and then just click add and then that's going to add those parameters back to your student grid to just show
+you that those students in your current fiscal year okay so some of the tables that i want
+to focus on um are mainly uh the nrs tables one through four and i i also want to do
+a few searches from those tables because as you'll find out the tables are interactive um like the participant
+numbers on the tables you can actually click on those and your student grid is going to be updated with just those students that you click
+on and then from there as you can probably guess you can run all kinds of searches similar to the
+ones that we ran before so for example um i'm just gonna start with our nrs
+table one which is a good place to start which our nrs table one is is really a table that shows our
+participants and just a quick little pop quiz uh what makes up a participant
+i wish i had music
+all right there you go if they have more than 12 hours and they also have to have an assessment on file as well
+so those 12 hours and a pretest because as you'll see on this table that i'm about to show you right now
+this table is has our students set by their entering um efl
+okay and and um it also shows them by their uh ethnicity and their gender as well so i'm just going to click on
+well actually i'm going to close this out because being the training database we have a lot more information i think in the 18
+19 uh fiscal year so when you first click on these tables you're going to see a drop down box here
+that that is going to ask you uh the fiscal year that you want to choose okay so for our purposes here
+i'm going to choose fiscal year 1819 of course being in 2021 most of you all
+would be selecting uh 2021 if you are looking at current fiscal year data
+okay but just for the purpose of the training i am going to select 1819 because we have a few more students
+not a lot but as you can see on table one it is sorting our students
+by their entering efl as well as their race and ethnicity and their gender okay so there's a lot of different ways that
+you can use this table if you just want to simply look at your students who
+are in abe level 2 you look at abe level 2 and then just go all the way over
+to your total column over here and again these numbers are interactive so i can click
+on that number 7 and my student grid is going to be updated with just those seven students okay
+and so again you might want to run some searches or drill down further on this particular
+subset of students so for example i might want to know how these students are performing
+how my level 2 students are performing right so so i have selected my level 2
+students from table 1 and so now what i want to do is i want to select
+table 4 because table 4 is our performance table and that is going to break our students down
+by attendance hours by efl gains earned
+by a secondary school diploma earned as well as additional information so i want to see how my level 2
+students are performing i'm going to add a table 4.
+make a note here that that you need to be consistent with the fiscal years that you are choosing
+um if you are stacking tables uh you know just to make sure that the data is
+is actually correct okay so i chose a fiscal year 1819 for my table 1 students
+and now i also need to choose fiscal year 1819 when i am running a table 4 on those students
+okay so i selected table four and again this is this is a table four for just
+those seven students um that i selected from table one and then
+as you can see that that is verified here it's just going to show me those uh seven students so as i was saying uh this is going to show
+you um total attendance hours for those students how many have earned at least one efl
+gain so so out of those seven students this is showing me that one has an efl gain out of those seven
+students how many have attained a secondary school diploma also one
+and then we have some other information here as well that we'd like you guys to you know you know just be aware of especially columns g
+and columns h on table four so column g that is your number of
+participants who were separated from the program meaning they went 90 days without any
+activity they were separated from the program before they ever achieved a msg
+and just as a reminder a student can achieve a msg by either earning a
+efl gain or getting that ged either one of those is going to get that student a
+msg okay and then column h this is this is telling you about your number of
+students who are still in the program who haven't been separated yet but they've yet to earn an msg
+okay so that's an important column to pay attention to because because that is letting you know that you still have people
+in your program that could impact your funding um that you still might be able to reach
+to earn that msg okay and then uh we always talk about ene effective and efficient
+that's not just the name of uh the podcast that me and dan do but we we always talk about ene right
+and so usually when we talk about e and e we are mostly referring to this column m
+okay so out of all of the periods of participations that
+a program has how many of those have earned a a msg
+and that is going to be your e and e so for example for just our level two students
+remember this is just a table four on those level two students we selected from table one they have
+a e e right now of 28.6 okay so still some room for improvement
+for those level two students
+okay any questions about that
+over time of doing these trainings i have tried to speak slower because because it is really easy to um
+once you kind of get going with this hands-on portion it can be really easy to just start going and talking and completely
+forget that people are trying to listen and follow along so uh just let me know if you have any questions
+about any of these steps that we're going through okay
+so that was um that was table one i'm gonna close out my table one search
+and we're from the south very good point um so i'm going to close out my table
+one search here which once again is going to take me back to my original
+student grid and now i'm going to open up table 2.
+and this is another demographic table it kind of changes the demographics a little bit though
+this time i'm gonna say you know what i'm gonna do real quick i need to make this very important point
+so you will notice that before i even ran my table one search i set my current
+fiscal year parameters back onto my student grid you want to be careful about doing this
+because if you are running a nrs table search for a previous
+fiscal year your data is going to be really skewed if you have that current
+fiscal year set okay and skewed in a bad way
+your numbers are going to be very limited because that yeah so if you are
+doing searches from a previous fiscal year uh make sure that this search is that the current fiscal year
+search is always closed first that's probably why my numbers were so low on that table
+so i'm going to close that before i do any other searches on previous fiscal years
+okay so just an important point to remember there
+okay so i am going to open up my nrs table 2 and that's going to sort our participants by age
+ethnicity and gender okay so i am once again i'm going to select fiscal year 1819
+and and as you can see it is sorting our participants by age group okay and so just as we did
+on table 1 you can select any demographic group that you want to select
+on this table and you can you can stack searches on top of that group
+so for example uh let's pick
+i want to do i want to isolate my hispanic latino males who are
+in the 25 to 44 age group okay so i'm gonna click on
+this number here so i have five hispanic latino males who are in the 25 to 44 age group
+i'm going to click on that five my student grid is going to be updated with those numbers and just as we've
+been doing this whole time we can then perform searches on
+on those students right so once again we might want to be really really specific
+and from that very specific demographic group how many of those students
+are snap ent clients right so in that case we would want to go back to our student keyword
+type into our column header just the word snap use our filter icon here and choose the
+filter option contains and there you go it is so these two students fall into
+the very specific groups of hispanic latino male who who are in the age group of 25
+to 44 who are also snap clients so we've done a whole lot of breaking down
+um of our participants just with a couple searches right
+okay so let's see i'm going to close out
+these searches that i did because i want to continue showing you guys a couple more of the nrs tables so nrs
+table three this is one that is good to be aware of because
+it breaks our participants down by the program type that they are enrolled in as well as their age
+so i am once again going to select fiscal year 1819 and as you can see uh this is going to
+break it down um either our abe students and just fyi our abe students
+are those students who are in levels one through four are
+ase students adult secondary education those are some of our higher level students so they are levels
+five and six and then we also have our esl students as well as our ielce
+students as well only about a handful of programs have ielce so these numbers are
+usually pretty low and then
+[Music]
+those programs are further broken down if there are any iet students
+within those program groups okay and again this might not be a table that you use all that often
+but it's just good to be aware of especially if you need to know um how many students are are in
+a certain program and just like all the other tables these are numbers that you can click on which will update your student grid
+and you can run searches on okay
+so i'm gonna close out of that table so um we've already spent some time on table four
+uh once again that's that's basically our performance table you can click on the participant numbers there as well
+but table 4 is is not necessarily a starting point if you are looking to
+[Music]
+really drill down on participants that's where um tables one and two
+are really going to come into play and then you would use table four to search
+just those students as we were doing earlier um you know to look up things um like their performance
+and so on and so forth a couple other tables that i want to show you we're going to skip table 4a
+we're going to talk about table 4b though because that is another really important table
+this is a table where we can find out which of our students are being post-tested
+and what percentage of them are making gains okay so
+out of the participants that we have we want to look in this column b okay
+and this is going to tell us that out of all of our participants this is how many who have post-tested okay so in this instance it'd be 12.
+if we go all the way over to column g that is what is going to tell us out of
+our students who have been post-tested what percentage of them
+made a game and in this case which is which is pretty good uh 75 percent of those 12 students who
+were post-tested made a game made at least one game okay and just as we did earlier
+i'm going to close out this table real quick just as we did earlier we can we can run a table 4b
+on a very specific group of students right so if i wanted to look at my
+i want to choose a different group here if i wanted to look at my
+trying to find a decent number here uh let's just do our three white females in the 25 to 44
+age range let's click on those three i now want to run a table 4b
+on those students i don't think any of these students have actually been post-tested in in the training database uh
+but you get the idea hopefully and then just on that small group of students you can find out how many have been post-tested and what
+percentage of them have made a gain okay all right
+any questions so far um in regards to
+our nrs tables
+um another table that i do want to mention but don't want to spend a whole lot of time on is nrs table five you might recall
+me kind of harping on um our follow-up measures uh yesterday and nrs table five
+is where you will see those follow-up measures being listed
+okay all of those measures that i mentioned yesterday you will find on table five now there is
+uh the reason i don't want to spend too much time on this is because for the past few years basically since we've had lysis
+table 5 has not necessarily been accurate
+[Music]
+just real quick we do have a question uh did you say column b tells the number of uh participants post-tested yes
+uh that would be column b on table four b yes
+okay um so table five uh once again that is going to show our
+follow-up measures but it's been because of a few different reasons we have not been able to get
+accurate data to show up on table five um it has to do with certain
+confidentiality issues as it pertains to the information that we as a state can report
+and the biggest issue is that we do not have access to
+to um median earnings for individuals we can get that
+as aggregate information um for a entire program or for the state
+but we cannot get this information
+[Music]
+through data match for individual students and so that has caused a bit of an issue when it comes to being able to
+upload the data back into laces so um long story short uh
+table five is good to be aware of but we are still working on trying to get it to show
+accurate follow-up measure information as it is right now we just we send that information out
+to programs as we get it through data match and manual outcomes and then that's how we are reporting it
+to programs okay just checking the chat for questions
+can you show one more time the table in a table search i sure can
+okay um so so yeah to stack searches um within a table
+uh so for example if you wanted to run a table 4 on a certain demographic group
+you would first want to
+[Music]
+select either table 1 or table two it really depends on the demographics that you want to run a search on
+but uh we will uh we're gonna run it on certain age groups so i'm going to wow our 1718
+uh training database has a whole lot more data than 1819 so i'll just use that um
+so for example uh if i wanted to i want to isolate our black or african american
+i'm going to choose a different age group this time actually i'm going to choose our 16 to 18 age group for our female
+black or african american students so so i've opened up table two i know which group
+i want to run a search on so i'm going to click on that specific number
+within the table and that number is going to be updated in our student grid and so once that happens
+we can now uh as i was saying earlier stack another table on top of that table
+which is basically just an you know just another way of saying that we're going to stack a new search on top of um a old search
+so i want to run a table 4 on those particular students so i'm just going to click on table 4
+i'm going to select my corresponding fiscal year once again make sure those fiscal years
+match so i'm going to select 1718 and it is going to show me those
+students table 4 numbers or the performance of those particular students
+okay okay good deal all right
+okay so am going to close out that search take me back to our student grid
+could you reverse the order of the search okay so like if you're asking um
+yes uh yeah so if i ran a table four first
+so i'm going to select table 4 i'm going to go back to i'm going to select my fiscal year
+17-18 okay
+and now just remember your nrs tables especially table four is only gonna show
+your participants okay so that total number at the bottom of table four is going to be
+less than the number that you were seeing in your student grid okay
+so what we can do is we can click on that total number of participants in table 4
+that's going to update our student grid to just those numbers and now what we can do is
+we can run a table 2 for the same fiscal year on top of table four
+and it's going to show us that breakdown that we were seeing earlier
+however i will say since um since uh table two
+is is only showing uh your participants it is still going to show the same number of students as you were seeing on table 4.
+i hope that's what you meant hope that answers your question
+all right okay
+let me go back to my agenda here
+okay so any questions um about uh the nrs tables or
+running searches um from your nrs tables and really drilling down on that information
+one other table that i just simply want to make you aware of is your nrs table 10
+and that is strictly for correctional students because correctional students are not
+going to show up on table five they're not going to show up in your follow-up measures because if they're incarcerated uh it
+you know we can't really attract them for things like employment and um uh entering uh post-secondary education
+so but just fyi if they are uh if you do have correctional students in your program
+you can look at just those correctional students with nrs table 10. okay
+the good thing about this is while it doesn't have quite the breakdown that you might see on a table four
+this will show you um their uh their msg attainment as well
+so right here is going to be your number of participants
+on table 10 and then column g is going to be your
+msg attainment for those particular students but just like anything else you can
+click on this number of correctional students and then what might be interesting to do
+is to run demographics on those students so you might want to see the breakdown and demographics of
+your correctional students so in that case once you have isolated those correctional students you can then
+run a table two and then that'll show you a breakdown for age and race and gender
+for your correctional students which i which i always think is interesting um
+okay all right any any questions
+when it comes to the nrs tables drilling down on the nrs tables running
+searches from the nrs tables um this is not one of those things that is necessarily intended to be
+all-encompassing but but my goal is to at least kind of get you on the path
+to um start to run your own searches and just kind of play around more um in laces
+uh just to kind of dive a little bit deeper into your data
+okay all righty how we doing i'll be doing time-wise
+how's everybody out there out there doing because we're about to about to be pretty close um to being done with kind of what i
+wanted to cover with you all um i did want to cover reports real quick just to kind of show you where they were
+as well as covering a couple different reports that you might be interested in
+okay i'm going to close out my table 10 search always remember these searches unless you close them out are not going to go
+away so you might run into a situation where you have a search open that you forgot was open and then
+you go to run some data or or a report or something of that nature
+um or do some other search and your data looks weird so uh just always remember that uh if you don't want that search to be open
+uh go ahead and close that search out
+ah a good question somebody was asking about the current fiscal year how do you get back to that
+so in our searches panel here that we've had open all you need to do to get back to your current fiscal year
+is just click on current fiscal year up here that's going to be underneath your nrs
+drop down and then just click on current fiscal year and it'll add those parameters back to
+your student grid okay
+so what i want to do now okay we have some reports
+uh that i just want to show you guys so um if you are looking for reports they are going to be
+over here where it says reports um you're going to click on that and that is actually going to open up
+a new box and it's going to show you a whole slew of reports some of them that you might want to pay
+attention to more than others and so first and foremost i want to ask you all especially for the ones who have
+been in lysis for a little bit longer than others what are some reports that you guys that you all use and have found
+to be helpful
+okay all righty and what's the what's the
+name of that um specific report uh that you use uh susan
+just scrolling down here
+okay yes
+anybody else class attendance reports okay thank you susan
+hours after last assessment is a good one um has anybody ever looked at the level gains report
+does anybody check the level gains report
+i bring up the level gains report because it is actually a very helpful report it is going to show you for for all of your students who have
+post-tested and i'm going to try to open up this report but i'm going to have to
+um share my screen okay somebody's saying that they don't
+see it on their list it's kind of um hopefully it's there for you if you scroll down
+a little bit i think all of these are actually alphabetized if i'm not mistaken um if you scroll down a little bit
+kind of towards the middle it should be there uh but if it's not then
+need to see what we can do to get that to you because the level gains is actually very helpful because it
+it allows you to see any and all gains that a
+student who has post-tested has made um and even if a student didn't actually make any gains you'll see a zero
+um next to their name uh just because they post-tested and so that is why it is going to show you that information
+um it is not just going to show you um if there has been a gain made so if a student has post-tested
+it's going to show you any and all gains that have been made uh what is helpful about this as as well
+is you can kind of compare this um well actually i was going to say compare it to table 4 but that might not
+be the best thing to do uh which i'm going to tell you why once i go back to table 4. but let me go ahead and
+print this level gains report off and then i'm gonna have to switch my screen and uh
+i'll show you what it looks like
+okay sorry if things are looking weird on your screen right now
+okay i'm going to stop my share real quick i'm going to show you guys this report
+okay and this isn't the greatest example because of the training database um but
+it's going to have the name of the agency over here which if it's which is if if it's just your program then it's just going to be
+your program name it's going to have the last and first name of the student it's going to have their pre-test
+efl student id assess date which assessment they actually post tested in
+and then it's going to show you their gains over here okay so it might be one
+two um you know they might have made a gain in all three subjects or they might not have made a gain and
+it will let you know there uh but this is a report um that i would become familiar with if you have access to it
+um i did not know that certain access levels didn't have access to this report so if that's the case
+um you might need to speak to your director about that
+okay i'm going to go back to lysis real quick okay uh some other reports
+that hopefully you have access to scroll down real quick
+and i always get kind of lost in this list because there are so many uh one that is also helpful is the
+current year pre and post assessments so that is helpful because it will actually
+and and i believe it's just for the lowest subject area it's not going to show you all subject areas
+but for a student's lowest subject area it's going to show you their pre-test score and their post test
+score and then it's going to show you that range so so so if there was a gain it's going to show you
+how much progress that student made on their scale score if there was not a gain or if there was perhaps
+some regression it's going to show you the same thing it's going to show you the number um
+associated with that and so that could be a helpful report uh particularly for teachers
+to look at you know to maybe kind of target their instruction a little bit better to see you know you know to see
+not just what a student is struggling with but how much they might be struggling with it so that current
+year pre and post assessments i would become familiar with that as well okay
+your own custom reports not that i know of um i don't believe that you can actually make your own reports what you can do
+and that's actually a good question i appreciate that um i'm going to get out of this real quick to show you what you could do
+as far as making your own reports because actually yeah you kind of can um i'm going to close out of this real quick
+so what you could do is um depending on the types of searches that you want to run
+depending on you know if you want to um have a report on let's see
+let's think of here's what we can do i'm going to close out my current uh fiscal year
+just to give me some more options for the number of students i can pull from my training database so i'm going
+to open up table 4. this is just going to be an example of a report that i could run
+i'm going to open up my table 4 i'm going to choose a fiscal year
+and i'm going to select my lowest uh performing efl group
+okay so for example i'm gonna select so for my abe levels my lowest performing
+level is abe level 2 so i'm going to select those students
+okay now you could do another um
+search as well so for my lowest performing abe group uh maybe i want to know
+how many of those students are you know 25 to 44 year old this is just
+kind of an example you can kind of form whatever you want to so i'm going to click so out of that a
+group of students out of those 40 students 15 of them are in the age group of
+25 to 44. okay now this is where your view manager
+really comes into play okay depending on what you want to see in your report you're going to have to select those
+fields in your view manager because what shows up in your student grid you can then export that okay we have
+this export option as a csv okay once i do that that's going to download
+as a csv down here i can open that up i know you guys might not be able to see this so i'm going to
+share my screen for that you can then open that up and
+and then you'll probably need to you know kind of format this a little bit better because you know because a csv it's just gonna
+it's just gonna throw the information on a screen um pretty much as an excel so so you might have to format this a
+little bit but this is kind of a way that you can make your own reports so using that export option
+did that answer your question terry
+okay good deal okay
+so yeah that export option and i've i've become very familiar with that especially with the data match process that i've gone through recently i have
+had i've had to export a lot of student grids and send them off as files to be data
+matched so that can be very handy okay i'm gonna go back to
+[Music]
+lysis there we go
+yes thank you josh for the saved uh searches tip that is a very good point uh let me show you real quick how to
+save searches okay uh one second
+yeah so this search that i just did from table four then to table two as josh was saying
+this is a search that you can save um and you can save any search that you've done we've done a lot of searches uh over
+this training and any of those searches you just go up here to save search you can name your search
+whatever you want to so i'm just gonna say training if i can spell training correctly we're gonna say training and once you
+save a search you're going to have a option when you pull out this search panel you're going to have
+something called my searches and any searches that you save like the training one that we just saved
+even when you first log into lysis like for example i'm going to close these searches out
+that i just did so i'm back to my normal student grid but if i want to pull up that search i
+just need to click on it and bam we're back at that information that we just did so uh once again thank you josh for that
+um you don't have to keep doing these um convoluted and stacked uh searches over and over again
+if you know that it's a search that you're gonna have to need in the future for whatever your purpose might be
+okay we did have a question how could i get information on
+my students only so are you so just a class of yours
+i just want to be sure that um okay yes okay that is another good question i'm going to close out the searches
+uh the search that i just made okay so we are staying
+in our searches panel right here okay uh if you can if you haven't noticed this is a very important
+uh section of the of the site okay so if you want to run a search on just your students on just a class of your
+students we need to go down to enrollments okay we're going to do the drop down
+there and we have a couple options for classes we have class all students which is going to be
+any and all students that have ever been in a class of yours they don't even have to be enrolled anymore they can have a status of left
+of enrolled or what have you that this is literally all of your students
+if you want to run a search on students who are who are active in your class who are actually enrolled then you would use the enrolled students
+option uh whichever one you choose once you click on that you're going to have a new box that's going to pop up
+and depending on your permissions and lysis you might see a whole bunch of classes or you might just see yours
+[Music]
+but whichever the case is you would select the appropriate class and
+for here in the training database you'll see that it shows just every single class that has ever been uh set up in lysis
+um sometimes when you run this search it is only going to show your active classes
+if that is the case if it if it is only going to show your active classes you can um for some reason here
+i'm not seeing that option but you do have a way to clear
+that active classes filter okay for the purpose of the training i
+just want to look at classes
+that might just start with let's just say ged so i'm going to
+filter for that and then i can select one of my classes here i'm just going to select this one i
+don't even know if this class has any students we're about to find out but i'm going to select that class i'm going to click apply
+and i want to select another class because i want an example that has some students um
+so let's just let's select this class right here the teacher is going to be uh superman so hopefully he's a pretty good teacher
+there we go okay so once you select your class and click apply the student grid
+is going to show just those students in your class and then from there we can just run the searches that
+that we've been talking about this whole time any search that you want to run if if you want to run a table 4 on just this class
+um you can do so matter of fact i'm curious about how superman's class is doing
+so i'm going to run a table four on his class uh let me make sure
+what's the fiscal y what's the uh i don't even know what the fiscal year the class was so we're gonna okay there we go
+so i am running a table four on this particular class and those students
+who who who are participants are doing pretty well they have a msg
+attainment rate of 67 so but that is uh that is a way that you
+could see just your students you can also
+if you're so inclined can also do a search on a particular staff member now it might you might just have access
+to yourself uh but there is another way that uh there is a way that you can do that
+so uh so if we go back down to enrollments just like we did to search for a class
+uh you will see staff okay you can add that
+a box is going to pop up with all the staff members that are in that program once again
+what you see is gonna is gonna be entirely dependent on your role in lysis and your access
+um but you can also run a table four or or a table 4b
+or whatever type of search um on a particular staff member as well
+okay so i'm going to choose one i'm going to click apply so the thing about this which can be
+kind of tricky is that we understand at the state level that staff members sometimes share students and so
+[Music]
+just by simply clicking on a staff member because this is going to show any and all students that are
+that have been assigned to that teacher instructor or staff member what have you
+and so running a table four on a staff member might or might not be
+um the most accurate way to gauge that teacher's effectiveness if that was your purpose
+simply because again teachers might share students so if you wanted to be a little bit more accurate about how
+you are doing as a teacher or if somebody else was running this search
+doing it by class might be the more effective way but this is uh this is a way that you
+can run searches on a particular staff member as well okay
+any other questions
+those are some really good questions some tough questions uh
+um any uh so pretty much what what i wanted to make sure to cover for the purpose of
+this training um i have already covered um so if you guys have any other questions um
+please let me know i do i do want to reiterate what i said yesterday that this will not be the first time or the only time
+that we um offer these trainings so if there is anything in particular
+um that is kind of stumping you or you're not really sure what to ask then fear not you will have
+future opportunities and also to reiterate this information is in the canvas course as well
+there are specific instructions on how to do a whole bunch of things in lysis located
+in that canvas course and i do understand that there are a few people who still need access to that so i will send that out
+to everybody who registered for this training but yeah that's pretty much uh
+as far as laces 101 part 2 is concerned uh for my agenda that's pretty much all i have so once again just going to open up the
+floor
+to see if you have any questions
+uh got a question about the recording uh yes this is gonna be recorded and um as well as
+the two trainings from yesterday and so once we are able to get those recordings we're going to need to um need to clean them up a little bit
+because you know there's a lot of background noise at the beginning especially so once we kind of clean those up a little bit a little bit uh then we will get those
+posted to the canvas course so each training is going to be
+in its respective module
+okay anything else
+good deal i'm glad to hear it uh thank you bj all right um well if there aren't any
+other questions uh at this time um congratulations we finished a little bit early uh but we are going to stick
+around for just a few minutes after if you do have a question that you want to throw in the chat
+um and then we will we will get to you on that um and as always
+don't forget to email us nicole loves emails she loves people to email her caller
+she loves it um so uh but anyways yeah yeah please don't hesitate to uh reach out to us
+uh to your pas uh we're here to help there will be future laces trainings we just need to figure out some dates the next two that are on deck um are
+going to be laces for teachers uh janet jenkins is going to help me out with that one and then also laces for directors that's
+going to be kind of early to mid february but anyways uh thank you guys have a great rest of your day have a great weekend
+and uh just let us know if you need anything else
+this
+you
