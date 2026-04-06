@@ -4,4 +4,1858 @@ Speaker: Rob Pollan
 Source: https://www.youtube.com/watch?v=-_rDSml0uqs
 ================================================================================
 
-Transcript will be pasted here...
+okay everybody good morning it is 903 a few more people have uh have joined us so we're going to go ahead and get started
+uh welcome to laces for directors this is the final lasis training
+uh for this program year that is at least on the calendar um you know this that's not to account for any pop-up trainings that could
+happen uh but this is the final one i hope you guys if you have been with me through this entire journey that started
+in the fall it feels like there there have been 75 laces trainings throughout the program year so
+uh if you are attending this one and have been with me the whole way uh i appreciate it um
+so we're gonna go ahead and get started um and to kind of piggyback off of that note this is gonna be a little bit different
+i think a lot of you might have attended the laces for directors that was offered in the fall but this is going to be a little bit different
+there's not going to be a whole lot you're not really going to see much of anything really that was in the data entry or the laces 101
+or really even the laces for teachers uh training this is going to be heavily emphasis on data analysis
+and the big thing that you want to keep in mind the main purpose of this training is not gonna is
+not gonna necessarily to answer all of your questions although i will try um not necessarily answer all the
+questions or the concerns or issues that you might have with your program but just to kind of hopefully get you to think about those
+issues that you might be having in a different way um when it comes to analyzing the data so
+we're going to be just kind of you know and i'm going to hit the next slide uh the next slide here
+so we're going to be talking about those challenges that you might be having um as well as you know the good things that um that are helping uh that are happening
+in your program we are going to hopefully come up with some different ways to ask those questions um
+regarding those challenges that you might be having so if you were with me the last fall when we had this training we had a session um a section
+on uh challenge statements and so we're gonna be talking about that again okay um and
+you might go a little bit crazy uh during that part because it's gonna feel a little bit redundant when it comes to all the different types of
+questions that we're talking about asking okay and then from those questions hopefully then you can kind of start to develop a plan to address those
+challenges so that's what we're going to be talking about please if you have any questions throughout the way put those in the chat
+we do have it's not just me in the room we've got the whole pa team here with us this morning um
+and then also i'm not the only one that you're going to be hearing from you will also be hearing from janet jenkins
+she is also going to be presenting during this as well because i'm going to kind of be laying the foundations
+with the data piece and the data challenges and asking those questions and then janet is going to come in and she's going to help you to hopefully try to
+solve those solve those issues that you're having so that being said there will also be a
+hands-on piece um and there's a few things during the hands-on piece that that i'm going to cover that i don't
+think have really been covered in the past and if they have it might have been kind of in a different context so i'm hoping to give you guys uh some new
+information during the hands-on piece as well okay and once again please ask those questions in the tra in the chat we will
+try to answer those okay so why is data important um that kind of seems like a trick question
+especially for the training that we're in but it's really not okay so when you are thinking about your data and the role that it plays in your
+program when it comes to funding your performance your planning how are you using that data to improve
+um not just internally okay but also how are you using that data to pull in some potential partners as well
+okay and how are you also using it to sell the big picture of um adult education because as directors i mean even for us
+at the state level we can kind of get into the weeds a little bit and maybe kind of overthink things a little bit but we always need to kind of pull
+back and think about the big picture of what the goal of adult education is and that is to better the lives of our students okay
+and so how are you using your data to sell that big picture okay um and these are just some things
+these are all the types of different um you know uh data elements that do
+play a role you know in your funding in your program performance and so
+when you're looking at some of these you know you're looking at some of these items like your assessments like educational progress
+okay that that's it's kind of a broad level um term you know educational progress so if you were to kind of take that item
+and break it down how would you do that okay that is a question that that i'm throwing out there for the chat
+um you know and not just not just educational progress but uh
+some of these other data elements how would you break them down
+okay does anybody want to have a go with that
+okay uh month-to-month analysis i got that as
+a um as a way to break that information down okay
+ah that's a really good one uh per nrs level disaggregation that's a good word i like that word disaggregation no but
+that that's actually a really good segue into something that that uh i'm going to be talking about a little bit later we can review attendance hours and see
+if they correlate to gains very good onsite and offsite okay very good very very good so leveraging
+that data okay thank you for the feedback um by the way
+so we're talking about things like ensuring that data is accurate and reliable okay that is something that we were talking about in lexis 101
+but if we look at that further how how are we actually making sure that that is happening right and it's and this is also going
+back to some stuff in laces 101 but what are your processes and procedures when it comes
+to data entry and data collection okay we're going all the way back to that we're not going to spend a whole lot of time on that because again the purpose of this is going to be data analysis
+but before you can analyze the data and i'm going to switch between data and data my brain can never make up which one is correct
+but before you can analyze the data you have to make sure that it is accurate right okay so just
+reviewing those processes that's what you want to be thinking about um also determine your area of focus okay this is going to kind of tie into
+the challenge uh statements that we're going to be talking about later on but you might have one particular issue
+and you probably have more than one but you might have one particular issue that could be hindering the progress
+of several things in your program okay so what is that one area that you want to focus on and then we're talking about questions again
+develop those questions that that is going to guide that analysis okay
+and then once you've done that um determining what your goals need to be
+okay um and it is also important to understand the roles that your staff are also plain
+in this whole process it is not just up to you as the director to make sure that you're analyzing your data making sure that your data is
+correct it is a whole team effort everybody needs to be looking at the data you as the director are going to be ultimately responsible for how that data looks and
+how it is analyzed for program improvement but everybody needs to be involved in those processes and procedures
+okay and this is a little bit of a review um you've probably seen this um you've probably seen this maybe five
+times if you've been to any of the you know any of the latest trainings but just kind of a review of how those different roles work
+in a program um and how you know not just somebody having a role but also knowing what their
+responsibility is within the bigger picture okay so just making sure that those expectations are clear up front when you're talking about the
+data process within your own program okay i say it all the time you guys are not out there on an island um when it comes to working with the
+data you know and analyzing the data it's all one big o cycle
+you guys as a local program you have a stake in the data we at the state office level we see what
+you're doing and your success and this is something that that i'm going to try to say more more
+often but your success at the local level is is our success as a state and and it's
+it's adult ed's success overall as well because because this is information that we have to report up to the federal level
+okay so again it's um everybody is working together with all of this information
+okay we were kind of talking about expectations um as far as
+you know each role in each staff um that they have within the program and just making sure
+and this is information you know that we are hoping that you as a director or whether it's the director or whether it's
+you know kind of the lead data person or whatnot that you guys are going to be taking this information
+and turning it into a straining um a training at a staff meeting right so you might have a monthly staff
+meeting you could dedicate an entire staff meeting to data and making sure that everybody understands what their roles and responsibilities
+are and that there's cross-training as well because if you have a staff member leave and they were the main person who is
+responsible for entering the data or you know or you have somebody leave and they were the one who is mainly looking at the data
+you need to be able to cross train so you know somebody else can step into their role we certainly have to do that here at the state office
+trust me okay so and again i want to remind you guys
+that this is not all about your challenges uh that you might be having it is you know data is is is also there to reaffirm
+the good things that you're doing as well okay and maybe ask yourself these questions because you might not know and you know something good might just
+happen and you might not really be sure how it happened so you want to be able to duplicate
+those uh things that have been successful as right so it's not just the challenges that you're focusing on
+but also the good things as well
+[Music]
+okay all right um
+and also so this is kind of going to be tying in into a slide that that i'm going to be talking about uh later on
+we're you know when we're looking at data we can kind of look at it two ways we can look at the qualitative information and the quantitative information right
+so you want to use actual data to either back up you know some things
+that you feel like might be happening in the program you might be seeing with your eyes things that are happening in the hallways you know like actually in your
+classrooms that look good but then you look at the numbers um that are coming behind those things and they
+might tell a different story okay so you can kind of use data to replace those hunches
+that you might be having with um with actual facts right identify um
+uh root causes of problems and root causes is in red because that is that's one analysis
+strategy that we're going to be talking about a little bit later okay and also you want to be able to
+inform your stakeholders you need to have a good idea of what your data is telling you because you need to be able to talk about your program with confidence
+right if somebody has a question for you about how your program is doing how many gains your students are having
+how many geds have your students earned are your students getting jobs after they leave your program you need to be able to be familiar
+enough with your data to be able to talk about that information with confidence because that is ultimately going to be the way that you
+sell adult education okay
+all right so once we realize how um how the data can help us
+what are some areas that we need to focus on okay so what are some particular areas that you as a director
+or you as kind of you know you know kind of the director's right-hand person what are some areas that you
+feel like you really need to focus on when it comes to students your demographics your instructors
+and your classes okay i always forget that there are i have to
+click several times to get to certain things okay um so first and foremost like i was
+saying earlier we have to make sure that the data is credible right that has to be our foundation so once we know that and we start to
+look at some averages okay what do we notice about the averages one big average that we always talk about that we always think about that we always look at
+is that big average that's on table four right your msg average okay but
+this was brought up earlier what about the variations in those averages
+within those individual levels right because those individual levels ultimately work towards making that average on
+table four okay so don't forget about those individual levels so what about the variations within those levels
+right so how do they vary and then how can we use them
+to ask the bigger questions about our program improvement why for example are level four students
+doing they might have an average of a 52 percent msg attainment rate while our while
+while our level two students might be at you know like 31 or something like that right that can lead us to asking the question
+okay so what you know we understand that that that there are different learning styles within the different
+levels we we all know that there are all kinds of adult education students that walk into our program they have different learning styles but we also
+have different types of teachers with different teaching styles so is their teaching style lining up with these different levels right that
+are walking into our classrooms so that could just be um one potential question that you can ask yourself
+right okay um and then finally we're talking about the trends right so
+over the time of a program year how are those numbers trending so sometimes this is just an example of
+something you might see so sometimes at the beginning of a program year our numbers are going to be trending really high they're going to be going in
+the right direction however at some point around the middle of the year it's usually after the holidays
+numbers might start to trend in the opposite direction right so we need to ask ourselves and
+this is kind of a broad level question this is going to be a guiding question that you're going to hear about later on what can we do to combat that trend
+okay what are some things that we as a program could possibly do to kind of stop the bleeding so to say
+you know because sometimes it's retention that is really going down as the program year goes on right so
+just some things that you might want to be asking yourself um as far as the areas that you are focusing on okay
+all right and so again if you are consistently monitoring your data and that word consistently is key
+okay because it's not something that you can just kind of look at you know at some point in august and then it's november and then you decide to look at
+your data again you have to consistently monitor the data especially early on and if we are doing
+that we can start to notice there are certain aspects of our program that are trending downward okay so so
+again just go back to that keyword consistent and make sure this is something that you can't do passively okay and then if you have strengths
+again i don't want to make it um all about those challenges uh but if you had you know um if you have strengths and
+this includes your staff right build on that okay and make sure that
+that once you identify those lowest performers um in your program and you know
+we can show you how to do that in lysis that you are using targeted assistance okay it's not just broad level one size fits all assistance
+you are actually focusing on those lower performing students
+okay okay any questions uh before we move on
+to go a little bit further into analyzing the data data data
+this year thank you becky um john i want to say something i like the way that you put that you can tell
+what's going on in the classroom by just looking at your data i mean that's an excellent point because we have there's four of us here at fort
+smith that it tells a lot more than what i ever expected it to be able to tell and i
+really encourage any director to look at their data versus what's going on with their measurable skills gains their functioning
+educational levels and their geds that you're getting out of there because it's going to tell more to you than anything else so
+good good analysis and statement for sure yeah no for sure no and and and to kind of piggyback off of that because
+i know that you have a teacher and we know this from the training that we did you have a teacher that is very involved in looking at the data
+and and asking a lot of questions and that's not a bad thing i don't see it to be a bad thing and so i would encourage every program
+to have at least one teacher on staff who who is that invested in looking at the data
+and asking questions um and she's in the training today okay
+okay good um yes because because that is what is ultimately going to lead to
+um uh to improvement yes so uh yes i you know highly encourage you
+um to do that um and i do want to because i didn't mention this early on this is kind of uh this is kind of off topic just a
+little bit uh you guys will have access to this powerpoint um we have kind of done a little bit of
+tweaking so the most updated version is not in the canvas course but that will be updated
+later today yes please jana will also put it in the chat
+for you guys to have access to janna's always reminding me of the technology we can take advantage of
+all right so moving on with analyzing the data uh
+some of this like i said is going to be kind of repetitive i'm just kind of revisiting some ideas that we've already talked about um
+just to kind of get it ingrained um okay all right so this is what i was
+referencing earlier when i was talking about the quantitative versus qualitative okay so some things that you may want to
+target this these are just some examples of some areas that you may want to target when you are looking at your data again whether you are actually reviewing it
+through laces or you you are actually seeing with your own eyes what the environment looks like for
+example when you're in lysis you can be reviewing this information such as the number of contact hours what's your retention rate
+how many educational gains do you have what's your pre and post-test rate right just as a reminder
+the intended target for pre-test is 100 of all students that we have
+that are walking through our doors 100 of them need to be pre-tested okay that's not anything that we're actually
+measuring you guys on as far as it being a finding or anything of that nature but that's the goal just like the goal for post-testing is
+at least 65 percent we at the state we realize that sometimes that is very difficult uh
+that's why we are no longer you know kind of holding it against you on a site visit but that is still
+a goal that we want to shoot for right and so some of the qualitative elements that you might want to check out so what
+does the classroom environment look like is it inviting is the teacher engaging are the students themselves
+engaged in what is going on okay if the answer is no to all of those questions then that might correlate with some
+lower numbers right um what's your intake and orientation process looking like right you know the intake and orientation that is oftentimes going to
+be the first thing that your students are going to be experiencing with your program okay so that has to be on point
+in tech and orientation if if that is not full of great customer service
+and good information and consistent information about what the student's experience is going
+to be like then that could also affect your performance as well okay so i'm not going to go through all of these but
+these are just some things that you can target when you are looking at your data in laces but also when you are looking um
+[Music]
+at your actual program okay when you're there i saw a little bit of activity in the chat
+oh there we go okay good deal all right so these are just some questions that i'm actually going to ask
+you guys you probably have already seen this before and answered this question before but
+but when actually asking you the question what what increases attendance what would be
+some of your answers to that
+okay class availability that's a really good one uh checking in with students who haven't been in class last week communication in all caps yes
+uh that is a really good one yes um
+uh somebody mentioned the public school calendar which is very interesting and which is also a very good point when it comes to something like
+child care that's that's that's actually a really good point um
+knowing barriers and a welcoming environment finding out why the student wants to be there
+knowing what their expectations are that's really good um providing a supportive learning
+environment these are all really really good um one of the ones that i do
+want to go back to and this kind of this kind of includes what was already said
+um but knowing barriers right this is this is really important um
+one of the big reasons that we collect the barriers to employment at the very beginning i know you guys are probably sick of me saying this
+but we need to know what our students barriers are because really that's the only way that we can best
+help them right so if we know that their barrier um is that they
+they have this very strict schedule you know if they're working um or
+if they don't have transportation those are just two very small examples of a number of barriers that our students
+can have but if we know um what those barriers are then we can adjust to those barriers because at the end of the day like i always say
+it is about serving our students right so when it comes to things like
+classroom availability or knowing what our resources are not just within our center but also out in the community
+if we know how to address those barriers on the front end that's only going to help us in the long run because what we don't want to do
+is we don't want to collect that information on the front end and then be scrambling to try to get that student
+back in our good graces right because if we don't know what their barriers are if we don't know how to help them on the front end
+then once they leave it can sometimes be really difficult to get them back
+okay so but those are all really good answers
+okay these are just some examples here um
+as it relates to attendance um just some sample questions and then some
+some further digging that you can do um right so i'm not going to go through all
+of these um you know but something to the effect of when it comes to the data quality or the data collection and data quality
+so who is actually entering the attendance data at each site and then how often is it entered
+and then just kind of a follow-up to that question is then who checks the data how often
+um but again i'm not going to go through all of these i just kind of want to give you guys some sample questions you know to
+to maybe kind of trigger some questions of your own in your situation at your program
+okay so we do have a next question here uh because um
+we're all about those msgs here in adult education so in your mind what increases a measurable
+skill gain what increases measurable skill gains
+i should say
+okay
+uh let's see seeing instruction seeing attendance a couple of times quality instruction the word quality is
+very important um easy target or early targeting sorry i can't read early targeting of uh potential fast
+track students so basically those students who score higher than the 535 so being aware of those students so you
+could possibly move through quicker so that's good that's really good adapting instruction to student needs
+really love that one that key word adapting i feel like that's what we do a lot of the times in adult education we do that all the time at the state office
+uh please believe me um post tests regularly yes knowing students learning styles
+that is a big one that is something that um yeah that is something that we check for
+and i'm you know if you guys have ever had a site visit a program review well you've all had your site visits um that is that is not just something that
+we ask about to you know you know just to check off a box um because as i said earlier all kinds of students walk through our
+doors and we need to be aware of what their learning styles are because i guarantee you they're they are all going to learn very
+differently i mean there's four of us in this room right now we all learn very differently okay
+so that's a good one um seeing a lot of quality instruction length of time between assessments
+and making sure that attendance is regular those are really those are really good things to be aware of those are things that you can be aware of
+in laces and so those are good ones use of technology and not just with the students but also with the teachers right
+that's a really good one okay very good feedback appreciate you guys
+look at janet chiming in teaching the standards and depth of knowledge i think depth of knowledge
+might be one of janna's favorite phrases because it is very important and she'll and she'll she'll talk more about that later
+um but yes and again these are some areas to focus on as it relates to msg attainment
+um oh come on come on okay got everybody in the room
+uh appreciating that answer nick um making sure you higher quality and not band-aids
+man that's a really good one that is yeah
+quality staff um it's can sometimes be very difficult to come by and um and it's not anything personal i
+mean you know janet is going to be talking about this later it's not it's not a personal thing but adult education
+is such a unique field i mean because i mean we have multi-level classes for a reason
+because there are literally multiple levels within one class and so it can be very challenging and so
+again yeah you know making sure that there's quality and that you are also developing those teachers
+um as jana said in all caps but again these are some these are some areas
+um you know again that you might want to focus on that might get you thinking about uh certain things that you
+as a team at your local program can talk about in a staff meeting about
+how to get um more msgs within your program okay all right
+um i'm actually surprised at how well this has been timed uh so we're about 40 minutes in
+um i don't really like going over 45 minutes uh without a break in a virtual setting so i'm going to go ahead
+uh let's let's go ahead and take a 10 minute break i say 10 but it's really going to be 12 because i don't want to say come back at 9 48
+that's just kind of a weird time so uh we're gonna come back at 9 50
+to give you guys some time to possibly get some coffee do what you need to do and then we will come back
+and dig into data challenges and creating challenge statements so see you guys in about 10 minutes and
+really appreciate it
+all righty guys we're gonna go ahead and get started uh back with digging deeper into data challenges
+okay so last time i did this um well let me back up even further than that this is something
+when it comes to challenge statements and digging into data challenges that we we learned about this
+at nrs training and um at the time of doing it
+it was it seemed just like a really like cumbersome and almost convoluted process
+uh because there we we were always our team that was going through the training we were always
+skipping steps to basically get to the end we would we would come up with our challenge statement and then
+we were wanting you know to get to the solution right away and so we were skipping steps
+which is what i imagine most people do because this takes a little bit of patience because there's because
+everything involves just asking more questions but it's how you ask those questions and the content of those questions
+is what makes this important and ultimately helpful for helping you trying to figure out
+how to solve any challenges that you might be having and i just want to reiterate the purpose of this whole
+exercise or this whole section is to not come up with an answer
+right now it's just to help you analyze the situation ask some relevant questions
+ask the right questions that is going to ultimately lead to an answer okay so just keep that in mind
+behind all of this okay so solving data challenges okay so while you're looking at your
+data um more than likely there's going to be one or more or more than a few
+uh challenges that you have in your program and so a really good way to identify that is to actually write out a challenge
+statement okay get it on paper okay so the challenge statement this is really
+just a starting point and i kind of want to back up again just real quick this is just one way that you can analyze things this
+is not an end-all be-all we're actually going to talk about in you know like an alternative way to analyze data but this is just one way so you want to talk about this one way
+uh so the challenge statement this is really the this is really just a starting point okay your challenge statement it really doesn't need to be
+anything super complex it needs to be brief it needs to be easy to remember and but it needs to convey the issue
+that you want to address okay so and this is a statement that shows that you understand the issue
+that you have but it's not necessarily describing it okay
+so what are some things that make a great challenge statement okay so even though it is short okay
+we're saying it needs to be brief and it also needs to be to the point but it also needs to open up the possibility
+for further exploration okay so it needs to be a little bit open-ended it's it's a statement it's not a question but but it needs to
+lead to two questions right so once you actually define the challenge that you're having within your program
+you can act on it right so part of that comes with actually identifying the issue
+that you're having okay so while you are trying to develop your challenge statement it'll probably be helpful for you to you
+know to really um drill down to the core of the issue by asking
+for example is this an issue that happens consistently and if so why okay now that's not your
+challenge statement obviously but that is a question that can lead you to um to making your challenge statement
+right so again you can ask yourself is this something that happens all the time and if so why does it happen all the time
+right so start developing questions and this is going to be a running theme but start developing questions
+okay especially if you're not really sure of what your challenge is yet then just ask more questions
+for example who does this impact this issue that i'm having who is it impacting
+is it my staff is it is it the students um so ask yourself that question
+okay and then also your challenge statement really needs to have some weight to it okay so
+for example this is the issue that i'm having and this is the impact of that issue okay
+so ask yourself what is the impact of this issue or this challenge that i'm having
+and how okay so um you see the example there right there okay so this is just an example of of an issue that a program might be
+having so program enrollment continues to decline at a higher rate than the national average and this
+impacts my program's funding okay that gives the challenge a little bit more weight instead of just saying uh our program
+enrollment is declining right okay so give it some weight give it some impact
+so now you can apply some data data i wish i could figure out which one to say i just looked over at wendy and she
+laughed okay so to round out the challenge statement and give it clarity okay so we've given it some weight and
+now we want to clarify it a little bit okay so figure out your data points that are related to this issue and make sure that you are actually
+providing real numbers when you are developing this challenge statement because if you're using real numbers
+then you can develop a targeted solution right i know all the time when we go into our lysis trainings i mentioned
+you know using the database the um the training database well this is not one of those examples where you want to use the training database you want to
+look at your actual numbers okay and once you have those numbers be clear and explicit with your challenge statement okay so there's
+another example there program enrollment continues to decline at a rate of seven percent per year which is higher than the national
+average of three percent okay so that's so that's given you the impact that we were
+talking about before you know that this impacts your program's funding and now you know kind of the mountain that you need
+to climb in order to try to solve this issue that you're having okay so these are just some of the ways
+that you can come up with your challenge statement okay um and again i know that's a lot uh and it
+seems kind of convoluted for such kind of a simple concept um so does anybody want to volunteer a
+challenge statement that that they might have
+yes
+[Music]
+anybody have a challenge statement or really just a challenge that they feel like they are having in their program right now it doesn't even have to be a full-blown
+uh challenge statement at this time that's a good question that you can ask
+when you're coming up with your challenge statement um how do you effectively know if your recruiting efforts are working in the
+middle of a pandemic ah here's a challenge statement right here esl
+level one and two msgs continue to be 20 below the national benchmark levels
+that's a really good one that's that is a really good start you can work with that right
+okay so once you've identified a challenge that you're having um once you have actually come up with your challenge statement you know what you
+get to do next you get to ask more questions so the next piece of this uh situation is
+actually more questions and and and you might be feeling like this guy um on the screen you're just like i i can't ask any more questions
+um but okay so even though this can start to feel really repetitive guiding questions can really help us to
+try and figure out what to do next when we actually start to think about our solutions that we want okay
+so the guiding questions are a little bit more broad level um they're broad but but they should be
+leading you to asking more data focused questions okay so before i get into data focused questions i'm just you know
+usually got some examples of some guiding questions here right so a big one a really simple broad level question
+why is this challenge happening why are my why are my msgs for level one level two
+20 below the national average right why are they that low okay what performance indicators are
+most affected who are the participants that are affected or what is causing the challenge
+right so these are just some examples of some broad level questions that should guide you
+hence the guiding questions to asking a little bit more focused questions
+okay so here we are talking about um those data those data
+focused questions okay and these should really help you identify what you need to review
+and how you should use the data to actually analyze the challenge that you're having okay so again these are a little bit
+more focused they're not quite as broad level as the guiding questions and and these are using actual numbers okay and again actual numbers they
+should be leading you to analyzing and ultimately finding that solution that you are so wanting to find for this challenge that
+you're having okay staff turnover and staff training that
+i bet you that is a challenge that a lot of programs are having jawla that's a really good one though and that is one that is one that can
+have a rippling effect across your entire program if you have a problem with staff turnover and staff training um that's you know we were talking about
+impact earlier on right that can have some major impact um on your program so that's a really good place to start
+okay so some questions that you want to ask yourself when we're talking about looking for data
+where can i find the data what reports do i need to be looking at in laces what searches do i need to be doing um
+what are some additional sources that i could possibly be you know be looking at outside of lasis
+you know there's a community survey there's the census
+[Music]
+uh there there's information there's a website called um discover arkansas that has a lot of information on it
+but there are some other resources outside of lysis that you could also be considering
+depending on your challenge okay and then these are just some examples of
+uh some data focused uh questions that we have here right so
+so is x lower or higher that's your data point for particular participants or programs and if so why
+um and again this is where you kind of want to shore up your data sources right you need to know not just what you're looking for but
+where to find it okay jump together okay uh does anybody have
+any um again i know this is kind of a quick little run through when we did this at the nrs training we
+um we had most of a day to try to figure this out to come up
+with our challenge statement and then to have a list of some guiding questions that we needed to come up with and then we needed to come up with some
+data focused questions for the most part a lot of us were jumping right to asking the data focused questions right so we were kind of skipping some
+steps without even really realizing it okay and so again it can kind of seem like a repetitive process but the main
+goal is to really get you to thinking about how you can ultimately solve
+this challenge that you're having okay and a lot of that is just going to come with asking questions that is literally
+the foundation of data analysis and really analysis of a lot of things is just asking questions
+okay okay so here's uh level one and two students
+have a pass rate of more than eighty percent however level four students are performing under thirty percent
+which will heavily impact reaching state required goals that is really good now for your overall challenge
+statement you might want to shorten that up a little bit but that that is actually really really good because
+you are giving some actual data and you were talking about the impact um so that that is
+uh again that is a really good place to start and from there you can start asking the questions why okay so why
+are my level one and two students doing so well whereas my level four students are not doing so well
+that could be one of those guiding questions that you're asking right that can lead you to hopefully ultimately finding the answer to that
+question okay
+so again that's that's just kind of one way um that you can go about asking questions
+and kind of analyzing your data when it comes to solving some issues that you might be having in your program but there's also a root
+cause analysis as well okay and that really involves identifying those trends and patterns that we were
+talking about early on in the training and yes it does involve asking questions again right
+[Music]
+but it's a little bit more focused okay so you want to uh so for example
+you might have a question here of i'm trying to move something out of the way real quick
+so you might have a question or a concern as it relates to attendance okay and a lot of the time with the root
+cause analysis a lot of the questions are going to revolve around the who what when where
+why and how okay so for example if you have a concern
+such as this one on screen if attendance hours are low or they've decreased what types of questions
+would you ask okay and there's just some examples here on the screen so we were talking about um
+class availability earlier i think somebody brought that up that that could be a main issue
+that could be causing your concern here okay but there's some other questions you can ask as well did the location change did our hours
+change based on what we were looking at um based on what the consensus was you know you might have decided this in a staff
+meeting or maybe it was something laces that you saw that caused this but you have a new location and your class hours changed you might
+not have thought about that that could affect attendance patterns of some other students who are also
+coming to those classes right um what's the rapport like and i i think that might be spelled wrong uh
+what is the rapport like with your instructor and um his or her students uh was everything going well at the
+beginning of the year but then as time kind of went on did things kind of start to drop off if so what happened
+did the students did they stop being engaged in the process what actually is happening in the classroom that caused those numbers to
+decrease um what's the content uh janna's not in here right now but that would be the big question that should be asking what's the content what are the
+instructional methods and is it engaging okay you might be seeing lower attendance numbers in certain
+demographic groups and those attendance numbers might be decreasing at a higher rate
+than in some other demographic groups if that's the case why okay
+um is there some other reason outside of your control as to why attendance might be decreasing because we know
+in adult education that could certainly be happening um it's not something you know it's not something that is going to be happening across the board
+and and we don't necessarily want to use that as a crutch but we do understand working in adult education that
+that sometimes our students have uh circumstances that are out of our control as to why they might not be able to attain class
+that's that's just the nature of the beast right okay so once you've done all this fun
+analysis you've asked all these questions um you're kind of on the right track to possibly solving these issues that you're having
+what is next okay so you have all these questions you have just a
+whiteboard full of questions or a big of notepad maybe it's some questions that you were working on in a staff meeting or whatnot make sure that these are always followed
+up with an action plan okay so you know what your challenge is the questions that you've asked are kind of leading you towards a possible
+solution now that you have a possible solution how are you going to act on it okay that needs to be your
+next step okay and then will it lead to more questions
+that's possible you hope not you hope it leads to solutions but it could actually lead to more questions right
+and we all know that especially in in you know adult education you have more than one challenge right
+we have more than one challenge among us i mean so the question then is going to be how are you prioritizing
+those challenges which is the most urgent one that you need to address right now
+okay right and like i said create goals and
+action plans um you know you want to have those broad level goals for the overall program but also what
+are some smaller goals that you want to have for your teachers and yourself right as a director
+uh what are some goals that you want to have okay uh what steps are you going to take
+to assist you in achieving those goals these are all the types of things that we talk about with our students or that i hope we talk about with our
+students either during orientation or when we are revisiting their goals that they set for themselves
+during intake these are the same types of questions that we are asking them that we also need to be asking ourselves
+as well right okay and then what are some potential roadblocks uh that could happen
+that could hinder the progress of that goal okay so be thinking about all of those things
+all right any questions um we went through that fairly quickly
+uh any questions i am the next part that i have uh is the hands-on piece um
+so before we move on to that i just want to make sure that you guys have a chance to ask any
+questions that you might have asking questions about the questions
+john this is john kelly hey john um when you guys went through this training did they have you demonstrate
+the um root cause analysis and could you share with us the scenario that they gave you so
+for the root cause analysis piece we didn't necessarily spend so much time on that we were we really spent most of our time
+um with the challenge statements and basically what we had to do which honestly i should have had you guys do
+uh was we had to come to the training with uh three pot you know three issues
+that we were having kind of as a state office and we kind of and we needed to really
+nail down one issue that we wanted to focus on and that was going to be our challenge statement
+from there we were working with other states we were working with other teams to then next
+really come up with some guiding questions and so we will come up with those guiding questions which again is kind of more of those broad level questions
+and when we were working with other states they would look at our challenge statement and our guiding questions
+and they would offer feedback uh which which i think would also be a really good idea
+um there's nothing saying that you guys as programs across the state
+could not do the same thing matter of fact um or you know just programs you know within the same region
+you know there's not anything saying that you guys cannot do that matter of fact if you have a regional training if you haven't already had one
+that could be something that would be really helpful is for you guys to come up with some challenge statements um come up with some questions that you
+all have regarding your challenge and then as a region you guys can kind
+of brainstorm on that um so that was really the majority of what we did um we came up with the guiding questions
+and then we kind of did the same thing we came up with some data focused questions as well i'm trying to remember the actual the
+challenge that we came up with as a state i want to say that it had to do with enrollment um the declining enrollment because that is
+a trend that's been happening as a state over the last three years overall enrollment has been in decline
+and so i believe that was our challenge statement but yeah but the majority of the exercise was really just us
+um working with other states and working in teams um you know to refine those questions uh
+you know and possibly come up with some solutions and again the point of that wasn't necessarily to come up with the solution right then
+and there because a broad level challenge like well as a state our enrollment is declining
+over the last two or three years that's kind of a difficult challenge to solve you know you know over the span
+of a couple days at a training so it wasn't necessarily about solving the challenge but more about just trying to guide
+ourselves towards towards some possible solutions and so that's really how the training went um
+for the most part describing that it sounds like it was good training it was yeah it was really helpful um it was
+like i said we we kept um when we were coming up with our guiding questions we kept jumping um to the data focus questions
+and they kept having to reel us back in and saying you guys are skipping steps and blah blah blah and so we were kind of impatient about it we kind of had to
+you know pause and um it was yeah it was kind of a long process
+but i think that this could be like i said if you guys wanted to um do something like this as a staff
+training or something as a regional meeting i think he's volunteering to lead the regional meeting or if you'd like to go on um
+i i was uh john i was asked by by your pa in the room if you wanted to
+um volunteer to lead the regional training or if you wanted to go in with becky hey do you remember those commercials where the guy said i do not recall
+he tries to confront him for what he did on his on his tv
+[Music]
+very good answer yeah yeah we'll table that for future discussions not a yeah that's that's a that's a good
+uh that was a challenge statement that you that you solved right then and there that was yeah good good job um yeah no but that's what i
+would encourage is either do this in a staff meeting or kind of as a larger meeting
+[Music]
+good deal okay uh well if there are no other questions um it is about 10 20.
+um
+[Music]
+let's see sorry i'm just kind of going through some of the chat real quick
+not meant to give you guys too much uh silence okay thanks to tammy for jumping in
+oh yes uh thank you tammy for uh jumping in on that
+that that is a very uh a very nice um facility to host a training okay
+so it is 10 20 so let me ask you guys this uh real quick so it's been uh 30 minutes
+um what i want to do is just give maybe five minutes
+okay so let's be back at 10 25 just to make sure everybody can log on to lasis um and so i can log on to lasis as well
+and so we can get started on that so let's get back at 10 25 and we will start with the hands-on piece um i will have some things that i do
+want to cover but a lot of it is also going to be guided by you guys and your questions okay
+so let's come back in five minutes and
+we'll start the hands-on
+all right everybody we are we're back um i am seeing a couple people putting their name
+and and the program that they're with uh in the chat and so this is just a reminder if you haven't already done so to go ahead and do that just so we can
+make sure that you uh get credit for attending okay so we are in the hands-on portion
+of lasis um i am in uh the ar oasis training uh
+database that's not saying that you have to be in the training database but i'm going to uh because
+at the state level honestly thank you at the state level we have
+read only permissions so i can't actually go in at the state level and enter data
+or edit anybody's data so it is helpful for me to be in the training database to do that
+okay so first and foremost um i just want to ask
+if so either from some previous license trainings that you have attended or uh if you just happen to have any
+questions that you came with uh first and foremost i want to ask if there are any questions that you guys have
+before i actually go into some of the things that i want to cover um and it's entirely possible that some
+of the questions you might have might hit some of the points that i want to cover so i want to ask that first and foremost
+especially for some of our newer folks who might still be new to lasis as far as just
+some basic navigation is concerned um anything as it relates to the view manager um i am a big proponent of the
+view manager i think it is super helpful um
+okay john has there been any discussion about tabe class e auto populating to
+laces my folks are saying it doesn't auto populate so we've been hand entering but i have not i have i do not have any
+updates on that um what i will say that that okay so that will kind of
+segue uh into something that i didn't want to show you guys um but i do not have any updates on tape class e
+um importing um and becky i will get to your question in just a second because that also
+touches on something that i want to show you guys um so what i do want to show you is something that i don't think has been
+mentioned in previous license trainings but if it has then it will be new so up here in the top right hand corner
+after you log into lysis uh you got the question mark and then um your little profile info up here so what
+i want to show you guys is the user news okay
+and i think all programs should have access to this
+if not just let me know because i feel like this is this is pretty helpful information to
+to have so there so there are just some faqs as it pertains to things like the laces tape integration
+as well as nrs table information um and then some laces updates as it pertains to um wioa so some updates that
+alexis had to implement um or that literacy pro i should say had to put into laces
+so it would be in line with wioa so i'm just going to click on these i'm not going to spend a whole lot of time
+in them i just want to make you aware but this is really good information to have as far as the tabe and the data
+integration with drc is concerned because i know that that caused mass confusion at the beginning of the
+year especially with some of the issues with assessments um not being valid or testing at a range
+and so on and so forth um so but this is this is just some information
+that that i would be aware of and that i would look at you got your general information uh information on why assessments
+might not be importing as well as tabe mapping um as far as the tape class e like i said that is something that i can check
+on i don't have an answer to that though at the moment but i will check on that okay
+um as far as uh i have my little thing here that i need
+to close there we go so some other very helpful information if you go to the nrs
+table information here this is going to give you any and all information as it pertains to the nrs tables
+that you could possibly want or need as well as information as it pertains to pops i know that periods of participation
+are something that i have gone on and on and on about um forever uh but this is also some
+helpful information that um hopefully you guys can take advantage of um here in laces
+okay and again gives you all kinds of information as it pertains to each table
+there and then we also have our laces updates you're going to have a lot of information on pops here as well
+here on the left i would just go through each one of these and i guarantee you you will probably learn something new
+that you didn't know okay because that's what happened with me i have i i email literacy pro all the time
+um when it comes to either questions that that just pop up from me or sometimes i don't have the answers to
+questions that you guys ask and so then i and end up asking them which is totally fine um but i
+literally learn something new every day as it pertains to laces okay um
+which is why i am actually showing you some of this stuff i wanted to show you guys um some of the new information and also
+kind of bring it in a context to where it is actually helpful for you guys as well i just didn't want to throw a whole bunch of information on you
+and then and not have any you know any uh relevancy or whatnot okay um so yes
+so the usernews um once again just there for you guys information that
+is not to say please do not stop asking questions we need you guys to ask questions because it keeps us on our toes and um
+um but again i just wanted to make you aware of that okay
+all right so i did have a question about um ietp and then ietp credential
+so i have a couple of things that i do want to say about that they're they are almost the same thing
+so ietp basically stands for iet program it's kind of mind-blowing right
+but iatp is basically any iet where
+there is just a certification or some kind of credential
+that is or it really doesn't even have to end in a nationally recognized credential
+to be a ietp okay if it i mean it could be something like osha it can be something like servsafe um it could be something
+that could lead to a nationally recognized credential but it doesn't have to be okay so in that instance it would be ietp
+whereas ietp credential that could lead towards a nationally
+recognized certification credential what have you okay so something like a cna iet
+um welding um emr uh hospitality
+um i'm trying to think of some other ones what was that janna cdl um stuff like that
+that is when you would want to use ietp credential okay so that is the
+that is the first part of my answer to that question uh the next part revolves around table three okay
+so if you have ever seen table three and just to kind of back up here to get
+to table three you have your blue searches here you want to click on that that's going to pop open this left hand pane
+and then underneath nrs that's what you want to click on to get the tables i'm sure most you've already knew that but there might be some who didn't
+so on table three if you click on that and then you open up um
+your current fiscal year i just opened up an old one because i'm in the training database you're going to see okay so under each of the main programs
+you know like adult basic education adult secondary education you see that iet
+is a subset of those main programs okay and so so i want to remind you guys this is a federal table and this is a table that
+we actually report to the feds so in order for a student
+to show up on this table that student during their class enrollment
+is going to need to be specified as either ietp or ietp credential okay and i'm going to show
+you how to do that real quick just in case you don't know okay so we can either do this
+from the student grid or from the class grid i'm just going to go ahead and do it from the student grid since i'm already there but i can do it from the class grid
+as well so in the training database i am going to open up a student record
+i'm going to go to enrollments and then i am going to click on my
+enroll drop down and i want to enroll into a class okay uh when i click on that that's going to give me
+all of these options for classes that i can choose from okay so we're going to choose a class
+and then actually you know what let me do this from the class grid
+and then go back to the student grid i actually want to go um i actually want to go backwards first i apologize for that um
+let me go to the class grid okay and really from the class grid
+is where i would encourage you to enroll students anyway especially if you already have a class
+that is set up in laces that you want to add students to okay so from the class grid
+i am going to select class and this is something that i cover in the data entry
+webinar um and it could depending on the crowd be something that i cover in laces 101 but it's not really something that's
+been covered in license for directors and i recently realized that it needs to be um so from the class grid we are going to
+open up a class we're gonna go to the enrollment tab
+and i'm gonna click on the enroll button okay so you might see where i'm about to
+go with this with what you see at the bottom of the screen here so you want to click on any of the students
+that you want to enroll into this particular class okay so in order for us to move on we need to
+have an enroll date okay but what you also need to pay attention to and what some people can miss because it's not a requirement to move on
+but what some people can miss is if this is an iet you need to click on this drop down
+and select either ietp or ietp credential this is what is gonna determine
+whether or not those students end up on table three okay um i recently
+i recently figured this out because we also have the option during um student intake to
+to assign the student under a iet program in the student intake
+and while that might be helpful for reporting purposes on your end that is not going to determine
+what lands that student on table three under an iet okay this is what is going to determine that
+is this piece must be filled out during class enrollment okay
+so i wanted to make sure to cover that does anybody have any questions about that
+john can you hear me can you can you please repeat uh the difference between ietp and ietp
+credential sure so the ietp slash credential those are going to be
+your iets that are actually going to um what's the word i'm looking for results
+um in um in a nationally recognized credential okay so your things like your cnas
+your weldings um a cdl an emr i think you said wendy um
+yeah so anything of that nature it is not going to be your broad level um
+certifications like an osha or or a serv safe or anything of that nature okay that doesn't
+it it has to specifically target a actual industry okay that is going to be the big difference there
+okay did that answer your question uh yes so if if we have
+a pre-apprenticeship program and their certification is more like osha or
+skills to launch or whatever that would be considered an ietp because yes okay yes
+okay all right thank you okay and we realized that this
+might have been an issue across programs because we were looking at table three a few weeks ago and we were just thinking that the that
+the numbers were a little bit lower than we thought they should especially under particular programs that we knew for a fact
+had an iet up and running um and so that was that was one of those situations where we're just like okay
+know you contact literacy pro you kind of figure out what's going on then then this is like okay so
+just want to make sure that everybody kind of knew that and kind of understood the context of um making sure that that information
+is uh recorded yes that is a good question josh um question was uh do both iatp
+and iatp credential populate on table three yes they do
+okay so yeah so i would recommend i don't think enrolling a student from the student grid side is going to present
+that option to you um so so in that case if it is an iet that
+you're setting up just make sure that you are um enrolling from the class grid side when you're
+doing that okay and i know that there are some really really new people in the training
+today um and if you are a little bit lost or overwhelmed um
+[Music]
+i apologize but you are not alone i promise uh that that happens um
+that does happen and and especially if you're new and this is your first uh laces training and you didn't have the benefit of being
+in a data entry in a lysis 101 you know it's kind of a building block uh situation
+um then i i completely understand um your lostness right now uh but we do
+have um we do have a lysis canvas course that can hopefully provide a little bit of context
+uh to some of this information that i'm covering um if you do not have access to that canvas course please let me know
+you can send me an email you can say so in the chat with your email address and we will make
+sure to get that information out to you and also going back to the canvas course we haven't done this yet
+but that is going to be updated with the most recent powerpoints um as well as recordings i know i have said that
+uh but we have not done that yet so i apologize for that i may have missed it but cindy asked if you can repeat which drop-down box needs to be selected
+yes yes yes okay so um from the class grid when you open up a class
+and when you are enrolling students you click on enroll and you are are adding students from this screen
+this is the drop down uh where it says iatp next to it you just need to select whichever one is
+relevant to the class either iatp or ietp credential okay good deal
+okay um while i am in well i'm actually in a class grid i need to be going to a student grid for
+my next thing okay um okay so i'm going back to the class
+grade because i also want to show you something that honestly should have been shown
+um to directors and or um and or those who spend the most time in lysis
+so when we're talking about credentials and certifications okay um so whether it is a credential or
+certification that the student earns um while they are still enrolled in your program
+or if it's a credential or certification that they earn within one year of exit
+those need to be recorded in a certain place in laces in order to be counted on our
+federal tables okay so i'm going to show you where exactly to put that information before this is something that we've covered
+again this is something that we've covered but it hasn't necessarily been talked about in this context and so i just want to make sure that programs are getting all the credit
+that they can possibly get when it comes to these certifications and credentials so
+we need to open up a student record
+okay and it's going to default to the enrollment tab because that's the one that i was last in
+but when we're talking about added certifications and credentials we need to go to the education tab
+okay and so within that education tab we have this a little pane right here or drop down or
+field or whatever you want to call it post-secondary education or training this is where you need to add that
+information okay this is going to ensure that you know especially if it's
+you know especially if it is um one of those naturally recognized you know uh credentials or if it's a
+certificate of uh proficiency um if it is anything of that nature it needs to go in here because if it
+goes in here it's going to end up on table 5. and then that way when it ends up on table 5 it can be
+counted among all the information that we also data match okay
+yes uh the question was um we need to put it here after they complete it yes and so whether this and again this could
+be something that they earn um while they're enrolled it can be something that they get within the program year or it can be a
+certificate that you are finding out about when you're doing a manual outcome okay
+if it is any one of those situations you need to add that here to the post-secondary education or
+training okay i know that there has probably been some confusion because of the diplomas and credentials
+pain right here i would mainly use this um
+[Music]
+for things such as a crc for example um you could add that into
+because a crc like a wage and a crc certificate that is that is not nrs reportable and so we can't count those
+on our tables but any type of credential that is that needs to be added under post-secondary education or training
+okay and this will also cut down i know you guys received that lovely email
+with the spreadsheet with the certification records that is another reason why we do that which we are hoping
+this year is going to be the last year that we have to do that we mainly do those certification records
+to uh to ensure that we are getting any and all certifications and credentials
+that we possibly can because again we want to make sure that you guys are getting credit for what you're doing um but if you guys are putting that
+information um in this post-secondary education or training that's going to take care of a lot of
+that okay
+[Music]
+john may i ask a question for the post-secondary education or training is that
+mainly for nationally recognized certificates and then when it comes to like safe service osha
+would that be under outcome uh yes um to your first question
+yes uh those nationally recognized uh certificates those would go under post-secondary education
+or training uh for something like osha or search save i would put that
+um i would use the credentials because i need see this is a double check moment now for melissa i need to double check
+that those are not going to be nrs reportable i don't believe they are but i would put those under diplomas uh
+slash credentials okay but i do want to hey janet king i don't have a pain with him right now
+can you make a note to follow up on that i appreciate it uh thank you um
+yeah i just want to make sure because of osha 10 and servsafe can be counted as nrs reportable
+then we could put those under the post-secondary education or training so i know that's a big question um so let me follow up with that melissa
+thank you and i might actually be able to have an
+answer to that after our next break because i think that is one of the things that i've actually asked before one of the
+mini emails that i've said to literacy pro okay so any questions about that before i do
+move on because again that was a big one that i also wanted to cover that i wanted to make sure um that i'm gonna have to continue to talk about
+um in future trainings for those people who are not on this one
+okay okay so this is a question about uh manual outcomes
+uh so do we do both when we are submitting a manual outcome do we also
+record the credential um i think i'm reading that right uh yes uh that is part of the manual outcome process
+so when you fill out that manual outcome form that information also needs to be put into laces
+and so if they do have that credential as part of their manual outcome that is where that information would need to go under that post-secondary
+um education or training
+okay good deal right
+okay um any questions
+about anything else before i move on to just some uh just a few more general things in lysis that that i wanted to make sure to
+cover can you explain more about manual outcomes yes okay so a manual outcome is not
+something that you that you have to do all the time and it is really related um to the data match process so as
+um uh as you know becky because we we just recently talked about this we are a data match state so we get
+most of our follow-up measures from data match however for those students who we are
+not able to data match um that is when we need to do a manual outcome and there's there are several reasons
+why a student might not data match um they might not have a social security number for one uh or it could have been put
+into the system incorrectly uh but the only but you're not you're not necessarily going to know if it was put into the system incorrectly
+unless you're just really on top of things uh but if it was missing um uh then that is one way that you can
+know that you need to follow up with these students with a manual outcome there are some other situations where a manual outcome
+would be needed like for example if a student is self-employed they might not get a w-2
+um and if that's the case we're not gonna be able to get any wage information uh from them um or any uh
+necessarily um employment information uh from them either
+there are let's see if a student achieves any of their goals like if they go to
+a post-secondary institution outside of arkansas we're not going to be able to date a match for that um
+if they get a if they get employment outside of arkansas or outside
+of any of the states surrounding arkansas we're not going to be able to data match that's actually kind of a new development
+we we can now actually data match um the surrounding states but only for employment and wages uh we're not able
+to do that for post um uh post secondary uh private institutions are those data matched
+um i think the only we we had a list of uh institutions that we weren't able to data match and i
+think there was only one on that list and it used to be nti and nick you might know better than me
+but that might not even be the case anymore so to answer your question becky yes
+but yeah it used to be nti i don't think that's the case anymore so we might not
+have any colleges now that we're not able to date a match um
+outcomes from the importance of her state of knowledge indicated that budget training this money yeah go towards your funding so
+you can't data match you want to make sure you submit those manual outcomes for the purpose of funding yeah no um i don't know if you guys could hear nicole but she made a really
+good point is also when you are completing those manual outcome forms make sure to not only send those in to
+the adult ed office but also enter that information into lysis because that is basically making up for
+those numbers that we would otherwise get through data match um and so that is information that is going to go
+towards your funding right and make sure you have somebody who's accountable yeah and and i keep getting ideas
+from uh from people in the room but this is also something that we've talked about in other programs as well we talk about having a data entry
+process but we also need to be talking about having a manual outcome process because becky i guarantee that you are
+not the only one who is lost about manual outcomes because honestly it's not something that we we haven't talked about manual outcomes
+enough so it would be important to make sure that you have a menu outcome process that
+includes a staff member or staff members who are going to be responsible for reaching out to those students
+ideally it would be somebody who might have already built up a rapport with that student that they're reaching out to
+or a career coach if you wanted to involve them in the process that could also be something that you could do
+as well but having a process um for manual outcomes will be really important
+uh moving forward because honestly we just don't get enough of them um not enough are submitted
+to us so that's why from the beginning of the school year we've you've probably heard us say
+manual outcomes ten thousand times uh but we're really trying to put some extra emphasis on them um so we can get better at doing them
+okay any other questions we're almost hitting
+11 o'clock so there are just a few other things that i wanted to show you they're a little bit more general things they're not quite as specific at some of
+those as a couple of those earlier ones but speaking of uh social security
+numbers and this because this is something that i wanted to show you guys um and this is something that i learned that i've learned within laces just
+over time sometimes or actually a lot of times there might be several ways that you could eventually
+get to the same answer that you're trying to find okay there might be certain step there
+a lot of times there are multiple variations or different types of steps that you can take
+to get to the same result and social security numbers is one of them okay i just wanted to put this out there
+because we recently included how to find missing social security numbers in those quarterly report instructions
+which i'm sure you guys have read from front to back that is such exciting material i know you're welcome
+but another way and it's really the same amount of clicks okay but another way that
+you could find social security numbers or find the ones that are missing
+is going to this blue searches button here okay so we're going back to that if you click
+on demographics right here and you click down you're going to see social security numbers entered
+and social security numbers not entered okay so basically this is going to give you
+the same results as those steps that we included in the quarterly report instructions it just depends on how you want to do it
+okay whether you want to go up to the social security number column and click on the filter icon and
+says has value doing that is going to be the exact same thing
+as clicking on social security numbers entered okay it's going to give you the
+same results and then the same thing with not entered okay um so i just wanted to make sure that
+you guys were aware of that additional way that you could find that information because again that's going to be very important
+in making sure that as best you can making sure that you have that information
+and once again we've said this in the past we understand with a good portion of our students we might not necessarily
+be able to get a social security number and that's fine we understand that um but in that case if at all possible
+we would want to try to get a manual outcome from those students if at all possible
+okay so i wanted to show you that
+okay sorry about that guys i just okay uh something else i wanted to show you
+um that i really haven't covered in a places trainings that i think you guys
+should be aware of oh this is a good question in the chat if social security numbers have an
+effect on the program receiving credits for geds no they do not um and that is because so
+while we don't require a ged here for our purposes in the adult education program um i believe
+that there needs to be one in their ged account on ged.com or some
+variation of a student id so no that does not affect a program
+receiving credit for the ged
+okay that is a good question though in the world happened here
+sorry guys my screen was doing some weird things okay all righty uh something else that i
+wanted to show you all um was this assessments area uh right here we're still under the blue searches
+but under assessments i just wanted to make you aware of a few of these options that you can click on
+assessment diagnostic search if you click on that and then you select a value
+for your fiscal year whichever fiscal year you're in you can see that that is going to provide you
+uh with some information that might be helpful um for you to know uh for example
+um you might have a situation you know so students never assessed in current fiscal year that could be something where you could
+click on that number and then if they've never been assessed which i'm going to do that right now if they have never been
+assessed then i can now go over to my current fiscal year instructional hours column
+and i can type in the number 12 and then i can use a filter icon for
+uh greater than or equal okay and so that's going to show me if i have any students
+in my program who have 12 hours or more and they haven't been assessed yet
+that's an issue okay that's just one thing that you could look at in that assessment diagnostic search
+okay we can go back to that search and just always remember you can go back to a search that you have open by clicking
+on the little pencil button up here in that search and we can look at uh some of this other information okay but you kind of get the
+idea because all these numbers just like the numbers on a table these numbers are interactive so you can click on them
+right and then that can lead you to asking questions we can go back to asking questions
+okay so why do i have students with 12 hours or more and they don't have an assessment on file that could be that's that's a very good question you might want to ask
+okay and i'm not gonna go through all of these but again i just kind of wanted to make you aware uh you can also do some
+searches you know uh more than x number of days uh since last assessment date or x number of hours
+since last assessment this is another way that you can click on never been assessed as well
+and this is an interesting one right here that i wanted to highlight post-test level lower than current level
+okay so we can click on that and this the training database so i don't have anybody to show up in my student grid
+but this is simply saying that a student was at was at a certain level and their most recent post-test
+and i believe it's going back to their entering level um efl they actually post-tested
+lower than what their current level is okay so it's kind of saying that there you know
+a little bit of regression there okay so that could be something that you can kind of play around with
+as well um that also leads me to something that i
+wanted to show you guys that i didn't and that's really important okay so speaking of assessments so there is
+sometimes in laces there is an issue where um the correct assessment
+or the lowest subject area is not assigned as the students entering efl okay
+for the longest time i thought that that was just an error that sometimes occurred in lysis
+turns out that the default setting in lasis is
+to take uh okay so for example if you test students
+on multiple days if you are pre-testing students on multiple days the default in lasis is it is going to use the earliest
+assessment to set the subject area despite the fact that in our assessment policy
+that states that the entry in efl has to be the student's lowest subject area okay so lasis
+defaults that i wasn't aware of that until not too long ago so if you have uh more than
+one assessment on the same on the same date so let's say that you have a student who
+comes in they do intake they take an assessment they take math as their first uh
+pretest on that day okay but they're tired they've had a long day they want to come back and they want to take the other two
+subject areas regardless of if reading or language is going to be
+their lowest score lysis is going to use math as their entering efl because that was the
+earliest assessment okay um so one of the ways that you could
+kind of change that is you know the only um
+the only way that that doesn't happen is if um assessments are taken on the same day
+right so in that case if assessments are taken on the same day then lasis is going to take the lowest
+score okay so if you come across a situation like that and you're just like okay this is not
+the correct entry in efl this is what you can do i'm going to close out my searches real quick
+so you can go into a student group or into a student record
+you can go to the assessments tab and you just need to locate the assessment
+that that is the wrong entering efl okay and this is just an example we're in the training database
+but what you want to do is you want to scroll all the way over to the right okay just keep on scrolling until you see this
+move uh forward button okay it looks kind of like a forward button so you click on that and this is not a
+good option um let me see this might not have been a good student grid or a good
+student to click on okay so once you click on that button
+you should have this option right here that says use as subject area for pop one okay if you click on that
+and then click save the entering subject area should change to that
+subject okay did that make sense
+because i know that we came across that at uh one of the trainings or um one of the programs that we've had a training with and i have seen that issue
+honestly uh pop up over the last few years and i just thought
+that it was kind of a an error that occurred in lasis at times but that is not the case that that is
+that's just what the default so once you go into a student record i'm just going to go over it uh
+one more time for the assessment that you need to be the entering
+assessment for that student you need to click on yeah
+um just select the assessment whichever assessment it is scroll all the way
+to the right all the way to the right you're gonna see this little forward button right here it's in the middle there
+okay you're gonna click on that button another box is gonna pop up and then this
+use as uh subject area for pop one that is what you need to select to change
+that subject area to the correct one okay
+oh it's honestly cindy i don't have a better answer other than it's the training database and the data is just kind of wonky
+um i'm in i'm in an old uh fiscal year um but that is a good question though
+um because that student has to be in a pot okay in order for this to actually be
+able to work that student has to be in a um in a period of participation
+okay good job john yes um have you seen in here with the when
+the external import says yes it lysis appears to not allow us to do the
+select subject but it's it doesn't impact the table 4 report nothing changes but it
+that that's the only new aspect of lysis that i've noticed is that i'm repeating myself if external import
+is selected to yes from that auto population feature then it doesn't allow us to have the select subject feature kind of it kind of treats it
+as like an uneditable like when you open up microsoft word and says you can't edit this form like
+that's kind of how it how it reacts to it um although it is creating us it's no big deal it's just we're starting to see no pop gains there's no yes no's in the pop game
+column with the auto populated tape scores not a big deal just throwing it out there okay so like so
+okay so the step that i was just going through for those for some of the assessments
+that are auto imported it's not giving you that option is what you're saying or just the external or just uh
+i just wanted to make sure because that is actually something that i can um that i can follow up on sorry i couldn't find my cursor it was on three different
+screens here um that's exactly right the nicest seems to be treating it differently okay it's an auto important
+but comparatively i ran the table for with the person there without the person there and that we were getting credit for their
+uh msg but it wouldn't allow us to do that select subject feature which is kind of you know that overriding of
+with which is that efl that we're trying to handpick gotcha okay that's still something that um
+i want to follow up on because i don't i don't know if that should be happening or not okay but yeah no but thank you for making me aware of that
+in the chat i'll send you our guys id number that i made a comment on and noted as far as what was happening take me just a minute though
+okay all right yes i definitely wanted to
+make you guys aware of that um because it is um it can have an effect
+on certain things in lysis
+[Music]
+i mean even if it it's not going to affect whether or not that student gets efl gains because the student can get an efl gain
+in any subject area that's not the problem but for certain
+for certain indicators that that are triggered by that lowest score if it's not the correct score then
+it could have an impact on certain um on certain things at least so i wanted to make sure that that was covered as well
+and that's something that again if you have questions about any of this uh always always
+email your program advisor email me um yeah we we yeah just email those
+questions okay does anybody have any other questions
+what about what about uh running a table four
+on um classes within your program and for those who are brand new um
+table four is essentially our performance table that is where you will see a record of
+your msgs whether it's an efl gain or whether it is a high school diploma
+equivalent so so running just a table four just by itself that's gonna be for your
+entire program uh but does anybody have any questions about running a table four either on a specific staff member or on
+a specific class because that could also be something that you can take advantage of
+okay this is a good question uh what is the difference between running a table four by teacher versus
+running a um versus uh running by class if you select all classes
+um a teacher is assigned to okay so yeah so basically um
+running a table four by class it is uh and i'm going to cover that just real quick
+so when we are in the searches uh pane here we just need to scroll down and go to enrollments okay
+and we can click on enrollments and then we have these options here which you might be asking about we have class all students so that is basically
+saying any and all students who are in a class whether they are still active or not
+okay so they can have an overall status of left they can have an overall status of
+completing the program whatever it may be they are going to show up in that search
+we also have class enrolled students which in contrast
+that is going to have those students who are still active just those students who are active is not going to include those other ones who might have a status of
+left or whatnot okay um and so if you uh yes doctor who i will
+uh if uh so if you do that by staff we understand that a lot of our
+programs teachers will sometimes um share students and so doing it by staff
+you might get some different numbers if you do it by by a staff member
+if you would you know if you did it by the staff members class okay
+so for example if i just want to do class i could do all students or enrolled students it just kind of depends on what you're looking for
+i'll do enrolled students if you click on that a new box is going to pop up and it is going to show you
+any and all classes that have been entered into lysis okay um and so what i would always do
+in the training database is so weird um but what i would do is filter for the
+classes for the term that you are looking for because that's going to reduce the amount of classes that you have to choose from
+so you have your term over here and you can click on the filter button okay
+and all i would do is just in this first box like for example if you're just looking for classes uh
+for 2020-2021 i would type that in click on filter and that is only going to show you those
+classes okay so we can choose i'm going to choose this class
+where nicole gray is the instructor and she's teaching abe english so i'm going to select that there might
+not be any students enrolled in this class i'm not sure yet it's the training database there's one student enrolled in that
+class so once you select your class and you click apply your student grade is going to be
+updated with just those students so once you have that information in your student grid now you can run a table four okay
+and the table four is going to be representative of just those students in the table in the student grid
+okay so we can now add a table 4 we want to select the relevant fiscal year
+and that's going to produce the results that we're looking for again don't really mind
+the numbers too much here because it's you know it's a training database but that is how
+you can run a table for either on a class or or or a staff member the staff
+search works exactly the same way um i'm going to close out this class search
+and that's just a general reminder overall is if you have a search open that you no longer need to use make sure to close it out
+before you move on to a new search because you could get into a situation where you're accidentally stacking searches
+that you don't mean to and that could skew your results so if you want to move on to an entirely new search just always
+close out the search that you have open and like i said the same thing applies if you want to do a staff search you go
+to enrollments you click on staff and a new box of staff members is going to pop up
+for your program and you can select the relevant staff um that you want to choose click apply
+and any students who are assigned who are under that teacher that's who is going to show up
+in the student grid and then from there we do just like we always um like we did last time
+uh run a table four and there you have it i want to choose an actual
+there we go i had to choose a different fiscal year to actually show some data here um but that is how you would do that
+okay any questions about that
+okay the very last thing that i want to highlight before i turn it over to janna um is this
+uh is more right over here okay uh in the in the light green
+bar near the top you have more i want you guys to really just
+take advantage of that information uh just kind of play around with this a little bit because i don't think we use this enough um and this could uh this could
+be some really uh you know this could help you with some really important information like for example if you want to see
+scaled scores and this was a question that came up from a director so this was like an actual um scenario she was asking me
+if is there a table that that is going to show me each subject area that a student has
+tested in along with their scaled scores along with their current fiscal year hours and so i
+had to do a little research and the answer is yes if you go to more and then you go to all assessments
+that is going to do as the name implies that is going to show you all assessments so since it's based on the assessment and not the student
+you're going to see a whole bunch of duplicates when it comes to the student because it's displaying every assessment that they've taken
+okay now depending on the information that you want to see you're going to have to edit your view manager
+which just a quick little crash course here is right up here in the corner where it says view
+you can click on that go down to open view manager and in this director's case
+i'm going to click on my view well i'll just uh create a new one
+for training purposes to do this you need to select one of the shared views which is a student assessment list in this case
+click on copy and then just rename it to whatever you want to okay so student assessment list i'm just going to say 2
+i'm going to hit save and now these available fields are ready for me to add to my selected
+fields okay so you can see in your selected fields i already have
+i got the name of my student i got the date assessed i got all the information about the assessment that they took the instrument the form
+the level um i got the scale score the thing that i would remove here is
+raw score i would remove that because that's not information that we have and then also the spl and the gle
+we used to have that information
+[Music]
+but uh we don't we don't actually go by that any longer um that just auto populates so we can
+remove that but anyways so so we have our scaled score here and in the case of this question that the director
+was asking me she also wanted to see the current uh fiscal years okay or the current uh fiscal year hours i
+should say so in our available fields we have a lot of search options but you can you can really shorten the amount of
+options that you have here by simply typing in so i want some current fiscal years i'm just going to hit the letter c
+and it's going to show me all my options c i'm going to select my current fiscal year instructional hours
+add that and i have that information now so i can click save and
+my student or my grid is now going to be updated with this new field
+for current fiscal year instructional hours so wanted to make sure to show that to you because that was an actual scenario that
+popped up some of the other ones that i want you to focus on um all hours is another good one one that
+has been really helpful for me is the all pops summary
+okay this is really helpful because whereas the student grid you know it's based on the student
+so it's only going to show a student one time the all pops
+that is that is going to show you as the name implies all pops okay so it's not so you might
+see a situation where a student is in here more than once that means that that student has more than one pop
+okay and so this could be something that you can also work with
+and look at and as far as me actually running data match this has been very helpful for me because when it comes to data match we
+have to um we have to basically do do a follow up for for each pop
+okay because there's an exit date within each pop so uh that's kind of an aside that's
+off the beaten track but um just to say these are very helpful and i just kind
+of wanted to show you guys uh some of these additional things that you might or might not have already been aware of
+okay any questions
+because my throat's dry i've covered everything i wanted to uh so do do you guys have any questions
+questions comments complaints if you have any complaints please don't put them on the survey that i still need to create
+they want you to clarify the ietp okay um so we have two different things
+in lysis or two different classifications of an iet in license we have ietp
+and ietp credential the big difference here the big big big difference here
+is ietp the that is going to be your
+pretty much any iet that does not lead to a nationally recognized credential
+okay so things like your oshas your serve safes um melissa mentioned one earlier that i
+can't remember right now but anything that does not lead to a nationally recognized
+industry recognized credential okay if it is an iet
+that leads to a nationally recognized credential like a cna like a welding
+like a cdl things of that nature that is when it's going to be classified as an ietp
+credential okay but they they all
+fall under the bigger umbrella of iet okay whichever one you have you have an iet
+okay so that's the that's that's the main difference between the two
+how to enter outcomes um do you mean work history uh
+uh yes becky oh a manual outcome okay um so
+let's see yes i'm just gonna go through this really quickly i know um i know it's almost lunch time um and janna i think
+uh janna does want to um
+[Music]
+do an activity really quickly before we go to lunch so let me open up a student record just real quick
+the main uh when you are entering a manual outcome
+[Music]
+there are two uh main tabs that you want to focus on okay and it really depends on the outcome itself
+if it is employment when you are within a student record you need to go to the history tab
+okay if it's work history go to the history tab once you are in the history tab
+you have to go down a little ways and you will see the work history pane right here if you click on that
+you can see that this person in the database has already had a lot of work history
+yeah but once you click on the work history pane you see this ad a new record right here and that's where you would add that
+employment information that you have collected um from the manual outcome
+the important thing to note here is for the earnings okay and this is a rule
+we don't have this rule at the state level this is this is beyond us um in order for
+employment to count on table five when you're entering this information we have to have earnings
+okay we know that that's a sensitive subject for some people you might not be able to get the earnings information however
+if you simply just put a dollar put a dollar put two dollars it doesn't even matter uh if you just put a dollar in that
+amount employment is is going to show up okay but we have to have something in the earnings
+um for that to trigger on the table okay that is for your work history that's for your employment
+on that menu outcome for your education uh just like i was talking about earlier you're going to go to your education tab
+and then it's gonna be in that uh post-secondary education or training and you're gonna click on
+add a new record and then you're just gonna go through that information okay
+uh the more information the better but you will see that the only one that's required is just the postsecondary
+institution type okay uh but will also
+be very very important is to give us the enroll date the exit date as well as the credential
+attained okay and then the date earned obviously so these aren't required fields but we
+really need this information um as much as possible
+okay all right thank you for that
+okay all righty um well if you guys don't have any more questions
+um that is pretty much uh for me for my portion of this training
+um that is pretty much all i got um so again i want to thank you guys
+especially for the participation um with the challenge statements that was uh that was very good you guys had a lot of really good feedback
+um john can i ask one question
+[Music]
+when it comes to osha and safe serve i understand that's an ietp
+but will there be a drop down in like the outcomes area like the crc and the wage to choose osha
+or safe serve for future purposes you mean like when we're
+well i'm just wondering do we need to put anything else you know anywhere else
+uh besides just stating that they're an ietp do we need to be showing specific
+credentials or certifications that they've earned that's not nationally that's not nationally recognized
+yeah um i would just put the name of the certification because that will populate in the record
+when you include that information um it's not anything that's going to show up on a table necessarily
+you know like on a federal table but that is information that will be in the student's record and then as you said as long as you're classifying that their
+iatp or ietp credential during their enrollment then that's going to take care of that um
+but yeah no you wouldn't um there wouldn't be anything that else that you would need to do to classify it as an iet
+okay so there's we don't need to keep any records within laces showing
+what extra certificates they've earned well i would still do that um
+where would you do it would it be under outcome so any other certificates it would be so
+in that education tab um uh there's the diploma slash credential okay yeah
+yeah and that's where i would put that information yeah sorry i i remember telling me that okay no
+no you're getting a quick question john on the manual outcomes um we still feel that paperwork out the manual
+outcome in their also their income form yes and send it in to you guys still yes
+on top of entering in license okay who do we send that to you need to send that to
+the adult ed email address um and then that way yeah
+yeah send it to the adult ed email address and then more than likely that will that would just be forwarded to me
+um okay because i wasn't sure last at the end of last year when i sent it who to send it to and if it got to who
+it needed to and i may have sent it to you i don't know right okay all right thank you yeah no problem
+okay all righty well thank you guys um
+like i said like i said i am uh if there are and again if you do have any questions that just happen to pop up after you leave today
+or um what have you feel free to email us okay uh this is an information that we're gonna be gatekeeping i promise
+uh we'll be talking about it more um and if you have any questions we'll uh we'll do the best of our ability to
+answer those okay
+i'm gonna stop sharing my screen i'm gonna mute myself and i am gonna turn it over to
+jana hello everyone um i'm going to keep you for no more than
+10 minutes for a second and then we're going to go to lunch and then we'll come back and get into some more things but um i really wanted to go through this
+activity before you left because i think a lot of our questions keep coming from one particular foundation
+okay um so it's an understanding piece so if you have a piece of paper near you any piece of paper
+if you could just quickly uh number that paper one through twelve i'm about to take you through an activity that would be wonderful
+for you to take your entire staff through just to give them some understanding okay um my part is about making
+connections a few years ago i realized that you know we we have a lot of information that comes at you um and it's more so
+at that state level but it's hard for people to really understand at the program level what all this means
+how to connect all of these dots so that's why we wrote this training um i wanted everybody to understand that
+pretty much every single thing you do in your program leads to um your money that's pretty much every
+single thing that we ask for all the documentation it goes back to that student performance and making sure
+you're meeting compliance okay those teacher competencies planning with data teacher pd's teacher evaluations
+classroom engagement course offerings your customer service those things lead to that student performance which
+the federal government is asking us to make sure that we get each student to make at least one educational gain
+in order to be in compliance with the law okay so this is what i'm going to take you through um like i said if you have a quick piece
+of paper just uh number your paper 1 through 12.
+and you're going to meet one of our students her name is cindy loper if you're older like me you'll know cindy um and i'm just giving you a little
+background on cindy okay cindy is a high school she has a high school diploma
+uh cindy works at walmart right before she came into our adult air program she made ten dollars at walmart okay now
+please for you all out there who really understand how much wages are just go with me on the wages thing okay
+um during our time with cindy when when cindy came into our program and this is chinchilla community college
+adult ed education program because i have two chinchillas and i just name everything chinchillas go with it though
+so during our program um we learned that cindy wanted to go through a cna program so we put her in a cna program
+in our adult ed program okay she did well in her math skills but her english skills were kind of lacking
+um she entered the program july 25th and so that was first quarter for us her exit date was october 18th
+second quarter she pre-tested in reading with a score of 550 which meant she was on the m level that's why i gave you the reading
+scores on the side she post-tested at a reading level of 615 which was a d
+and you'll see on the side how close she was to the next level not going to say that yet after
+cindy exited our program cindy got a job working at allied healthcare making 12.50
+so she ended up making more money okay by fourth quarter cindy ended up working at a private nursing home for 14 whole
+dollars okay so this is what we know about cindy now cindy can be any one of you all student okay um so i just put all of this
+information here for our activity so you know if you need to go back to the next screen um you can okay
+so these are the things that we know about cindy let me go to my next thing so this is what we're gonna do on for that one through twelve i want you to
+put a check next to the number if this applies to cindy okay so john talked about measures of accountability so
+in plain english what does this mean so for cindy were we able to move one level
+up for cindy okay remember cindy started on an m and went to a d so if we were able to move her up
+put a check by number one if we weren't able to move her up don't put anything you could put an x if you want to if you
+just want to put something okay number two did cindy get a ged
+in our program well no she had already came in with a high school diploma so we weren't able to get her a ged
+which is okay so on number two we would put an x okay or leave it blank for number three
+did i say she attended a post-secondary college or technical school did she obtain
+a post-secondary diploma put a check yes or put a x note okay
+number four does the student have a job after exit second quarter
+so remember did she have a job after second quarter uh for number five does a student have a job after
+exit fourth quarter put a check yes or x no did she
+obtain any credentials i remember she went through our cna program she was successful we did a
+great job with cindy did she obtain instructional hours check yes x no
+did she obtain a credential at a college check yes x no
+wages was she able to get a better job and a higher wage did her wages go up
+check yes x no number 10 did she obtain a ged
+and attend a post-secondary through us check yes x no
+did she obtain a ged and then get a job check yes or exit no x no and last
+number 12 did she go through a post-secondary and get a credential check yes
+or x no okay so and i know i went through that pretty fast but let's go over the answers right
+now because really this is what you want to make sure all of you all of your students kind of go through you you're checking to see
+where you're getting all of your accountability are you getting all of your outcomes for each student
+okay so your answer key so number one yes the program did move her up one level game so we should have had a
+check for number one okay however we did kind of miss another msg because
+she was only two points away from a level a if you notice that her original score was 615 on um in a d
+but uh it was she was only like two points away from a level a so if we were really watching her scores then we could have moved her
+up another level game and remember um compliance is just one level game but you can also get
+multiple level gains as a state for your funding so you don't want to miss those opportunities um
+we didn't test her in language and math so those were two more opportunities we could have had three checks so far
+for this one because her highest score was in math so why didn't we go back and test her in math
+and now i know many times in our programs we have students who just want to get in and out but they don't really know what they're
+in for when they walk into your program and so if you might sell it correctly maybe sell it in a way that
+helps your program get the most gains from that student you really want to make sure you do that
+okay the program overall just for number one missed three msgs because they didn't test during language they didn't test her in math
+and they didn't look at those scores to see how close she was from moving from a d to a a okay number two
+did the student get a ged no we couldn't do it because she already had a ged so number two that was an x for us we
+couldn't do that did she attain a post-secondary college or technical school diploma well
+the program missed the opportunity to to connect cindy with the community college counselors to talk to her about stackable
+credentials so we had her in a cna program but we never brought in our our partners
+and said hey cindy let's the next thing you can do is maybe get a lpn or rn some programs can be as short as
+seven to 24 months and if you really think about it we're actually tracking a student once they exit our program
+for at least one year so after that student leaves our program we have many opportunities within that
+next year to get um credit for the things they do and she wasn't enrolled we didn't um
+enroll her or help her get into a college so she could get those lpn credentials or start working on any other
+credentials let's see we also missed a recruitment opportunity
+for your lea now some schools have um some schools are you're with colleges already so this is
+passive recruitment when you have a cna iet on your program and you're you're trying to move them along
+into that college and university so you want to make sure you're not missing those opportunities because your lea is looking for students all the time
+if you're a school district and you um you build a partnership with a community college that also helps them as well if you're
+helping them they can help you and you're creating mutually beneficial partnerships so you don't want to miss those opportunities
+so in this one through three just in accountability measures we missed a couple opportunities
+the next one outcomes why won't you go let's see i'm sorry okay
+follow up for our follow-up does the student have a job after exit two absolutely she had a job at ally health
+so she had a job that's second quarter after exit so we should have had a check for that um so your program gets credit for that
+did the pro did the student have a job after that fourth credit quarter yes so we had a check for that she was working in a nursing home for
+more money so your program um got a check uh got credit for those outcomes for that did she
+obtain credentials yes because she passed the cna test and earned a credential so your program now just got credit for that
+so so far we're doing great with these outcomes instructional hours cindy created completed 87 hours
+while attending that cna program so your program now just got credit for that eight
+she obtained a credential at a college cindy didn't obtain a credential from college or a technical school because we forgot to connect her so we
+didn't get credit for that um for nine did we get credit for um helping cindy get a better job and a
+higher wage absolutely because remember before our program she was working at walmart she made she was making ten dollars an
+hour so she was working 40 hours a week so she was probably bringing home four hundred dollars weekly sixteen hundred dollars a month
+but then after our program um she got her cna license and she first had a job at allied health making 12.50
+that 12.50 weekly came out to be 500 weekly and 2 thousand dollars monthly but then cindy found even
+a better job at 14 an hour at a nursing home a private nursing home and she was able to make five hundred and sixty dollars a week at two thousand
+two hundred and forty dollars monthly so our program now just got more credit because cindy got a better job with
+higher wages and remember that's the entire point of wioa 10 did we get credit for that let's see
+ged and attended a post-secondary uh nope we didn't get that because cindy came in with the ged already so
+unfortunately we don't get credit for that we also don't get credit for number 11 ged with the job because once again she
+already had her high school diploma and then 12 post secondary and a credential once again we missed that opportunity
+because we did not connect her to a college um so i just wanted to help you all understand that
+for each and every one of your students there are 12 ways that you're getting accountability measures checked for your program and
+outcomes and this is what you almost need to do with almost all of your students um
+sit down with your team and help them understand this is how your program gets
+funding it's as simple as this this is what all of this means this is what john went through with the very beginning
+um this is how we get our funding and you don't want to miss opportunities because we're overlooking
+little things and i see a lot of our programs overlooking little things especially your ged students look at that
+look at the fact that there are at least three opportunities that you can get outcomes for your program
+because a student is getting a ged so don't allow a student just to come in and get a ged and then we're done with them make sure we're connecting them to
+that post secondary or we're helping them get a better job or um that ged with a credential we're
+connecting them to an iet program that is the most important thing you can do you guys are working extremely extremely
+hard and sometimes it doesn't reflect in laces and in your numbers but that's because we're really not
+analyzing our data okay i really wanted to do that before lunch because at the end of the day i know
+you're tired and this is a long training we're going to take lunch and then we're going to come back and i'm going to talk about some more stuff
+um that kind of goes along with uh all of this information okay it is
+11 57 um i really want to be done by 2 30 and so
+can we come back at one o'clock on the dot so i can finish up okay and if you have any questions between
+uh the lunch time please put them in the chat and i will try to answer them when i come back okay
+all right bye bye have a good lunch
+i'm gonna make sure they're trying to be
+[Music]
+hello everyone this is nicole thank you for joining us today if you have not signed in please go ahead and do so at this time
+put your name in the chat box and the program that you're with and we're going to start
+in approximately two minutes
+okay we're back i hope lunch was wonderful for you um let's see
+let me get myself together hopefully everybody is back
+so in this session you know basically we're gonna be talking about all of the connection pieces what does it look like
+in your program and that's why i started off with that activity and just to review a little what i'm trying to show you
+when you go back to screen is that pretty much for every single student that you
+have you should be getting these credits this credit helps your program
+with funding okay and you don't want to miss funding opportunities yes wendy
+okay there was like music in the background
+there were me there was music in the background
+okay
+can you hear me now but carol did you have something to say
+were you speaking about shannon yeah
+um but carol i still can't hear anything
+tell me in the chat can you hear me because i can't i can't hear you okay now i can hear you with carol okay go for it there was this music that was
+playing in the background and the whole time i thought it was the lunch music and it was a some video that was playing on my own computer so sorry it's
+all me okay okay well
+so as this pertains to let's pretend for a second of follow-up measures because a lot of you all had
+an issue or had con questions about those manual outcomes so those manual outcomes are directly
+related to number four and number five because at the end of the day if your student couldn't be tracked their their job status
+for the second quarter and fourth quarter could not be tracked um through data match with their social security then you're going to just fill out a
+little worksheet and send it in to get that credit that's why that manual outcome form is so important and so if you are a border uh city
+if you're in um west memphis or kathleen i know she's near oklahoma it's extremely important for you all to make sure that
+if your students don't have a social security number that can be tracked for data match then you are making sure that you're
+writing that out and following up with that because the there are 12 credits your program could possibly get and it's actually
+more because remember those msgs you could get multiple msgs so just this screen alone is just the federal measures
+you can still get more credit okay so that's why understanding this is important that's why
+as a director i would sit down with all my staff and just do this simple worksheet take one of your own students
+and go through this checklist and see did we get this student at msg did we get this student um or a ged because they either get a
+ged or msg or you know hey if they take tape as well and make a gain on that and do the ged that's that's
+extra checks you get for your program are you making sure that you are talking to the universities and colleges near
+you or technical schools and making sure those students go to the next level that's all credit for your program
+if your staff does not understand how you're getting that funding it's harder for them when they're sitting in
+staff meetings with you and you're saying all this stuff about msgs and post secondary and it's all going over their head because they're like yeah yeah how does that apply to me what
+applies to you because a lot of this is in our control you know maybe that teacher still is connected with
+that student and at the end of the day you know you don't have the correct phone number in your system but that teacher knows that student
+because they go to church with them or they saw it saw them at walmart and they started talking to them and they were like yeah i got a new job and yeah i'm making more
+money those are outcomes you could possibly be losing because we're all not on the same page okay so
+that's why this is very important um you all have this powerpoint but like i said i first did this
+at a program in northwest arkansas we took a student and we looked at their scores we looked at the student
+and how much credit that student got for the program and it was just some missing opportunities you know and of course you're not going to be able to get
+credit for every all these 12 things for every student but try to get as much as you can okay um it's important to look at this
+data because this data is telling you so much information and i know john at one point said yeah make sure you have at least one person in your program
+who is looking at that data i say train them all i went to one of the best teacher schools in illinois
+i had people from all over the country coming to our school to find teachers to work across the united states when i
+graduated i was a special ed teacher and i could have had a job in louisiana texas everywhere and what was so funny is i
+thought i was so ready to go as a teacher but it's funny how i think about eight or nine years ago it wasn't until
+probably my 10th or 11th year of teaching where i learned how to plan with data because i had a principal who set us down
+and made us look at data and made us move that data from wall to wall and talk about the data and discuss it and that's when i was able to start
+moving my students so listen to it because it's telling you which demographics are succeeding maybe
+in your program you have 25 african-american students in your program but only two have made a game
+why what is going on in the program why aren't they not making a game but you have 25 um hispanic males
+who maybe at least 20 of them have made the game so what is going on you have to dig you have to
+look at that retention your retention efforts your recruitment efforts your hours those gains post-test levels um you have to make
+sure you're building partnerships guys oh my goodness there are so many resources out there that are
+um there are federal contracts wioa is basically giving programs an opportunity to help students
+get get jobs and they're already doing the groundwork it's a matter of you seeking out the resources in your community
+because they're already already have cna programs set up and um and things like that where you could just partner with them
+and still get credit for iet they already do the groundwork and they get credit you could get credit so just make sure
+you're you're tapping into your community resources i'm gonna talk about ene in plain english because this still baffles me we
+have a lot of our staff who don't understand what e e means so according to adult education policy programs must
+meet at ene at 48 percent for the 2020 2020 1 program year so what does that mean okay
+let's pretend for a second a program is meeting performance at 43 eme this means your program has made
+43 of your program has made a game a game this means that 43
+of your program grew academically if your program had 100 students 43
+moved up one level game or obtained a high school equivalency this is just showing the government that yes the government gave us
+funding to make sure our students move up a level we must show we must justify
+that funding that's all it means so you know i know sometimes it feels hard for our programs to show
+that we're meeting this e and e at 48 percent it's not 70 percent which is a normal rate of
+progress so make sure your teachers understand what that e and e means i just created this because it kind of
+gives you a where are we now perspective so if you're coming out of your first quarter from
+july to what the end of september where should you be as far as your e e if you're not above 15 then
+you might have to start really really digging into data and your program and say what's going on why are we why aren't at least
+15 of our students making a game second quarter is 25 that's a good range so if you're at 25 by the end of
+december okay you're right on track if you're above it great if you're below it we need to really focus and and dig into
+this data call us if you need us third quarter 35 you want to make sure that you're on
+the road to that 48 because by the end of june you have to be at 48
+so this is just a checkpoint okay kovit i wanted to talk about kovit because i know it's the end
+be all of this year because on one side we're like oh my god our programs are shrinking but on the flip side what are we
+supposed to be focused on i need you to focus on if you usually have 500 students in your program and right
+now you only have 100 focus on those 100 focus and make sure they make at least one educational game that's all you can
+do right now you also need to create plans alternative plans because yes this has been our reality
+for a year and a half almost so instead of talking to our pas and saying hey well you know
+kovit it's hey yeah covet hit so it's hurting our program but this is our plan
+so this is alternative plan this is how we're getting our students in or this is how we're getting them tested so that means that yes we are focused on
+tape testing online we are giving that tab classy online because our students can't get there we
+cannot continue to allow our programs to bleed our students and not have an alternative means of a plan
+okay so look at your program and say how are you serving your students during covic what are you doing right what are you doing wrong
+okay because this is hard tap into other programs you all are your best resources i hear you all i truly listen to what
+your programs do and then i share it with other programs because that's all i can do um adopt a case management system if you
+need to if you have 50 students in the program and you have maybe five teachers divide those 50 students up
+and give them the teachers and say you're in charge of calling these students following up with them sending them remind 101s to say hey can't wait to see
+you this week um connecting them with the career coach looking at those uh their their test scores to see how
+close they are to the next level making sure that if you can test a student in all three subjects you try if you can't because it's going
+to exhaust your student don't every student you must take by case by case okay look at each student in your
+program determine what your student needs to make those gains focus on those msgs those outcomes and those outcomes
+take your students through that chart any questions so far because i know i'm going fast i'm passionate about this
+we felt like this was important information to connect because we want to make sure you're connecting all of your dots okay um
+so wendy is going to tell me if i get any questions in there or if you all have zoned out and you started making a christmas list already let me know say the only
+question has been is this presentation part of the original presentation that was shared in the chat yes yes absolutely yes
+and like i said this is a presentation that we um created and it's just kind of morphed so every time you if you've been here to
+this before it's changed a little bit and we're going to continue to change and grow okay as we see the needs in the in in the field so
+as a program advisor i've been here for four years and the one thing i notice while talking to directors i see three major overall umbrella problems
+either i see policy and procedure issues where sometimes your staff is unaware of the policies they're uh they're unaware of
+the policies and they you don't have procedures in place in your program that align with our policies
+i've seen programs trying to test students who just want to come in for ged and they won't let them test take that
+practice test unless they do this and this and that and some of that goes against our policy so making sure that you just did not
+give your staff a booklet and say here read this stuff going through it and making sure they understand it um the one way we know
+our fellow pas know stuff is through conversation it really is we don't sit there and just grill each other when you all come to us with a problem
+we talk it out and we listen to one another and in that conversation we realize if our own co-workers are growing
+so i suggest you do that with your staff talk about some of your policies and procedures and how they're aligned or
+how they can be barriers because sometimes i've seen programs create barriers within their own program so try to go through those and talk
+those out another problem i see is data input problems you don't have enough eyes on that data i had one problem i
+programmed lose out on about 18 geds my first year here and it was nothing we could do about it because they were so
+late in putting in the information they were trying to put in geds and i think july and or august and for the previous year
+we can't do that because according to our policy you know we can't they input data after after august first so it's things like that
+and that that um data person didn't know the policy or they were unaware or they got behind so just making sure that your data input
+has enough eyes checking and rechecking you know we're humans we make mistakes it's okay to make the mistakes but just have
+checkpoints in place um have checks and balances regarding data input i cannot stress that stress that enough and that data input
+is also those manual outcomes i think me and nicole were talking about did you find out how many esl students we have
+okay i'm gonna come back to to nicole because one of the things that i hear is that we
+have a bunch of esl students on our roster and of course they don't have some of them don't have social security numbers
+so of course they're not going to be data matched but how many data points are we losing out on them because we're not even um
+tracking them to complete those manual outcome forms it's amazing like i know she's gonna give me that number in a
+minute i'll come back to that point next the last one the biggest one because we are adult education and like nick said i feel like
+sometimes in education we put a lot of band-aids on things we try to ignore classroom concerns because we love our teachers yes we absolutely
+do love our teachers teachers are the hardest working people one of the hardest working professions i've ever seen in my life
+okay let me get back to the classroom issues nicole said we have 2719
+esl students and how many manual outcome forms did you say we got last year 26. 26
+manual outcome forms so you mean to sell me 2 700 students didn't have a job after second quarter or
+fourth quarter really that's a lot of a lot of outcomes we're missing out on because
+of policy we don't have a policy in place in our programs there's tracking that data so please
+make sure you have that in place if you don't take anything from this training if you take home one thing take that
+with you please so going back to those classroom concerns our teachers work hard they love our
+students but sometimes it's the little things that are keeping us back from making gains because we're not
+we're just trusting it's going to be okay well this teacher has taught for 30 years so they know what they're doing
+i made rice for 30 years and it took my 16 year old to tell me one day while she was looking at me that i was doing it wrong
+so you just can't trust that everything is going to work out you have to bring your teachers
+together you have to create professional learning opportunities for them you have to continually to develop
+your teachers every teacher in your program should understand those standards every teacher in your program should be held accountable
+for understanding how to plan with that data how to look at a student's tabe score and align those tabe uh areas of growth
+with what they're asking for on tape um every teacher in your program
+should be trying to engage each student they have everything doesn't have to be a dog in a pony show i understand that
+however engagement leads to learning okay so real quick we're going to quickly go through something and see where are your
+areas of issues in your program in the chat be honest this is a safe space
+okay where do you think just at the top of your head do you feel like your biggest area of
+growth is and your strength start with your strength say hey you know what we're doing data input very well but we might need to focus on
+classroom concerns or we might need to focus on that policy and procedures because yeah i did give my people a book so in the chat real quick give me a
+s in strength and uh uh a for area of growth because i hate to say weakness cause it's you know hey we're gonna grow
+everybody's gonna grow be honest
+john kelly thank you classroom concerns are your area growth data input is one point good job hit the self on the back
+data is her strength
+i got sad faces on here ok
+procedures for teachers to analyze data is an area of growth okay because here's the thing you can't solve a problem until you know the problem
+and you know let's see strain good i'm getting a lot of strengths our
+policies and procedures that's awesome amazing teachers who are willing to go beyond yes i love that and we do when i tell
+you adult i've been to probably about 20 programs i haven't got all 36 and when i tell you these teachers are
+amazing they want to be here they love their jobs and so i definitely see it but they also do seek some growth and
+that's what i love about teachers we are not escaped we're not scared to grow we're always wanting to learn emmanuel outcomes
+so that manual outcomes is a data input issue you have to track your data that is a part of data um strengths customer service good
+customer service is definitely an engagement piece it's a retention piece um i'm gonna say it again but i'm gonna
+call it out miss kim her program she told me she said i have a student who drives an
+hour their family drives an hour to my program and they bring food great food too by the way
+and i looked at kim and i said wow i said they passed at least three adult air programs that they could be going to but because your customer service is so
+good that says a lot about your program so don't ever ever throw that customer service away i
+have walked into programs and i wanted to walk completely out just i walked in and i was like and walked out i walked out because of
+the um the parking lot it just didn't look safe it was it was broken up um i walked in the pro program it looked depressing
+i was like i could be depressed at home it was cold um i've seen dead roaches in the corner i've seen some stuff that i'm like you know what
+i i could do this at home so make sure that you're focusing on your program and you're looking at everything because it's the little things that make people leave
+okay thank you all so much for participating in that let me move on before i get super behind and i keep you too long so quickly
+a little test for you um
+[Laughter]
+no i don't have roaches i have i don't invite roaches to my house but i'm just saying in programs i've had which it was concerning um
+so this is scenarios i'm giving you four scenarios and you kind of tell me in the chat real quick and nicole's gonna call him out what type of issue is it is it a policy issue a data entry
+issue or instructional issue okay so number one we have 500 people who have walked into your program for the 2020 2020 program year
+only 215 made it to your table four what is the issue where did 291 people go
+is it a policy issue a data entry issue or instructional issue which one do you think is the biggest overall issue
+because it could be a lot but where instruction most people say instruction yes i would definitely take a look at
+instruction first definitely it might be our onboarding process our orientation it could be data entry
+but the first thing i would look for is our instruction then i would look at the data entry okay so start where is the problem start
+and where could it possibly be okay good job number two wendy is enrolled in the program for four months she has a total of 19.6 hours
+what is the issue why does she only have an average of five hours a month what's going on with wendy have we not reached out to wendy did
+wendy um not like her teacher do we know what's going on data entry or instruction maybe wendy
+has been there every single day but data entry got behind because we don't have a policy in place or maybe we're just not checking on
+wendy so yes definitely get looking at that structure or data entry or did we have a policy in place for our
+students who only make five hours per month what do we do what as far as a teacher goes or who's checking up on her what's our policy for
+that so it could be any one of those all right number three it's august 23rd and 39 students have post-tested so
+you know the quarter just started it's been about two months um 27 of these students made gains that didn't register in laces
+so what are we missing what is the issue data entry
+data data data so we're going to make sure we're going to look back at that data entry and we're not going to wait to the end of the year and you know
+we're checking that constantly we have eyes on that we want to make sure we're in this data every single day all right last one john
+has obtained 56 instructional hours however his teacher does not feel like he is ready to take the reading table 11 12 assessment therefore the program waited until john
+had 88 hours to assess him john still did not make a game what is the issue this is a trick question
+policy what do you think is the answer
+[Music]
+i'ma start first with policy because i need to understand why my teachers decided to wait 88 hours we could have
+tested him twice by now remember if the student doesn't make a gain it's not hurting your numbers at that time i mean we want them to make a gain but
+you want to take every opportunity you can because you've wasted an opportunity to test him twice instead of once that's number one
+okay then yes we're gonna look at that instruction we're gonna make sure that we've aligned john's areas of need with what the tape
+is actually asking okay so definitely making sure we're looking at each student thank you all thank you for participating great job
+all right so the autopsy let's dig into this data let's dissect it first we have to identify the problem and that's why i went over those
+major three problems so is policy an issue program policies should be aligned with adult education policies
+it's as simple as that it's imperative that everyone in your program understand the following policies you have the
+adult education policy the assessment policy the drc table 11 12 testing guidelines
+esl specific testing guidelines ged guidelines everybody in your program needs to understand these guidelines
+listen you don't have to memorize them i keep booklets by my desk they're all annotated they're highlighted when you all call me and ask me a question i'd grab the book because i don't like
+to be wrong um we grab the book and we ask each other because nobody knows all our information offhand we kind of have a feeling so
+make sure your staff has that feeling they know the information and not just one person in your program two is it a data entry
+process issue data entry data entry check it recheck it check it again check it again check it again i don't
+know what else to tell you because this leads to your funding we're looking in laces to make sure that we give you
+proper credit for your funding okay so make sure you're rechecking it instruction is it an instructional issue
+an instructional challenge is a difficulty or an obstacle that hinders students as they attempt to achieve specific learning outcomes
+instructional challenges the student can have motivational issues cognitive issues and
+logistical in nature just i mean for the most part you're not gonna be able to move every student but
+what attempts are you all making as a program to move this student because yes students get excited they come in they're like yes
+i'm gonna get my ged and then they get in the program and they start to lose that motivation or they never had the cognitive function to be there in the first place
+a lot of our students have disabilities guys they did not make they didn't do 1k through 12. so making sure that we're checking for
+disabilities making sure that we keep them motivated you know that's why i said maybe a case management system or having that career coach checking in on them or what
+policies you have in place to keep that motivation up adults need motivation too that's why i am still fat
+because i need motivation i do okay don't judge me don't judge me
+classroom issues so a challenge or a difficulty or obstacle to hinder students as they attempt to achieve specific learning outcomes
+classroom challenges it could be our resources maybe our resources are not that great or conducive for our particular students
+um lesson approaches i don't know about you but this zoom is very difficult for most of us learners okay and i don't do well with
+sitting gets if you're gonna sit up there and just preach to me and talk to me i'm gonna shut down unless you're extremely funny or engaging so
+maybe trying something as problem solution or project based or contextualized instruction can maybe help your learners better
+because if it's relevant to them then they're apt to be there longer and by the way today we have a teaching skills that
+matter at three o'clock and we're gonna be talking about project based and then in a month we're gonna be talking about problem solutions so
+make sure those teachers are on there and that's a conversation in your program um using guides course outlines um
+listen guys if students come into your program i know the first thing they're gonna say is well how long does it take me to get my ged and you can't really logically give them
+a real actual date it's not gonna happen because you don't know where they are their level of learning is but there should be some format of a
+plan that can be written that you you're saying hey okay after looking at your scores you're going to take this class and this class
+and this class people do better if they understand where their finish line could be okay kind of like you going to college
+you know in college they didn't just whimsically say oh yeah you're going to take about 15 to 20 different classes they gave you
+plans based off what you were learning and so and that's what helped keep you on track because you're like you know what i only got two more classes i could do this so i only got
+four more hours or 16 more hours in this i could do this so giving people a view of a possible finish line
+definitely can help understanding students prior learning experiences this is extremely extremely important some of us have been traumatized in
+education traumatized so letting a student talk to you about how they learn is extremely important
+i'm constantly preaching that around here because if we're if we're training something and training something and people still have
+questions and the same questions i'm like hey we got to change up our approach because apparently we're not doing it correctly
+so let's refocus on maybe our learners are this way or maybe our learners need that face to face or
+this training can be on zone but it only could be for an hour because our people can't gauge that much information so understanding people's learning
+experience is extremely important engagement is important if i could sing and tap dance and give you this powerpoint right now just to keep you engaged i would because
+at the end of the day i want you to walk away with more than two things i really i lied earlier i said i'll be happy with one but if you walk away with like five things
+and give us beautiful evaluations i would be happy relationships guys your adult students come to the adult
+air program for you i don't know how clear i can be with that i told you i'm fat i found a workout that i
+absolutely love i love the community we built face to face i love that community i love going there every tuesday and thursday
+my trainer would work us out to the point where i wanted to cry and die okay and i loved it when we went to kovic
+and we had to do this online i i set up and watched my trainer and i ate oreos and i watched her do all of this
+wonderful stuff and i'm like yeah i could do that whoo but this oreo is good i can't i i didn't have a motivation because i lost my coach
+i lost my one-on-one coach who would say hey get up put the oreo down come back here let's go keep on moving you got this that's extremely important so making
+sure you build relationships with your students are going to be the thing to keep them coming that's why we have a family coming
+all the way to kim's driving an hour to come to kim's program because they love that relationship consistency
+is extremely important it should not be whimsical schedules shouldn't be whimsical um testing time shouldn't be whimsical
+being consistent making sure they can find your information that's extremely important to people that can make people walk away from you
+all forever and give you a bad rep in your community easy-ass access to online information is
+also important these are things that we can control some stuff we can't control but these things on this list are things that are all in our control
+okay so the first step towards devising a teaching strategy or implementing a learning technology that can help students overcome
+instructional challenges must be identified so ask yourself how's it going sit down with your staff
+and go through this list of things house classroom instruction let them be honest let them feel safe let them feel like they can talk to you
+all okay zoom instruction how is that going be honest with one another online courses engagement post-testing student interest
+differentiation um how am i meeting my level ones versus my level fours in one class
+teacher execution distance learning esl instruction go through this and say how's it going staff
+so next we're going to we're going to look at our problem and analyze it okay so that's step two what is the real problem remember i said
+we had three umbrella problems but what is it in our actual problem which topic do we need to dig into deeper now i always tell people
+never ever ever in the history of ever when you go through your strengths and weaknesses only pick three at a time because you don't want to overwhelm yourself you pick the ones that are the
+biggest issue so what i've learned about tabe is that tabe got hard if you were here
+with nine and ten you understand tabe nine and ten was kind of like being in the third grade versus table eleven twelve it feels like
+you are a twelfth grader or eleventh grader it is hard it's the depth of knowledge is ridiculously
+different so what i noticed about instruction was that we were still kind of surface level teaching
+the who what's when's where and how instead of how does this affect this so getting into that depth of knowledge
+maybe yes we're covering a standard but we're not digging deep into that standard we're not covering it to the point we just covered it with the definition
+but we didn't cover it with how to use this concept okay um looking at your instruction your materials the depth of knowledge lack of
+content knowledge some of our teachers just because we're a teacher doesn't mean we could teach every single thing listen you don't want me to teach math i
+have many many many principles make me all of a sudden teach math i am not a math teacher you don't want that for me and your students so make sure
+you understand what your teachers lack and content knowledge don't put your uncomfortable teacher in
+math if that's not them or if they're not a online teacher or if they're not a distance learning teacher don't do it or if you have to
+develop them give them the training they need okay um dissecting reports which reports should we analyze so this
+is a biggie um we have so many reports and laces that we can look at we can look at performance tables table four
+table four column g and h table four b current pre and post test tables level gains reported drc student
+reports drc blueprints and table 11 12 practice tests yes more work i know it's fun we're going to look at
+one right now okay so this is where i need you to put down the sandwich and and stop making your christmas list or your bikini list for the summer
+and come with me okay so these are our performance levels for each level okay so level one students we want to make sure
+that 53 of all of our students in this state are making a gain at just 53
+level 2 48 level 3 47 level 4 48 level 5 52 so you can read and see this okay
+i'm not gonna forget my esl levels are at the bottom okay so this is an actual table for from somebody's program
+okay so in the green right here those are actual percentages that that program is in right now
+and then the yellow are the percentages that they should be by the end of the year so looking at this as a staff and
+sitting down i don't know if it's weekly bi-weekly once a month maybe once a quarter and saying okay our
+program abe level 1 is at 23 we should be at 44 percent oh wait a minute let me go back is that
+right it should be 53 no that no no no okay so let me go back for a second this was an old one from last year the
+benchmarks have changed drastically okay so this year is 44 so now in what what this month is this
+we're in march third quarter okay so would we get be concerned as a program if our
+level one students are at 23 and we need them at 44 in march third quarter what are we going to do
+what is the plan tell me should we be concerned or it's like eh it'll be all right tell me in that chat would you be
+concerned what would you do yes
+everybody's concerned good job let's be concerned together okay that level a b e two and wait let me go backwards for a second level one
+is hard this is a low level so this is special reading instruction and this is harder because we're in covet and half of our instruction is
+taking place online and online you have to what read so we have to get crafty we have to take those 12 students and we
+have to dissect who they are and we gotta figure out how to make more games because we've only had three
+make a game you see that there is one that actually got a ged wow that's amazing for a level one
+student still in in g we haven't had anybody leave but in h we still have eight students
+sitting in our program who have not made a game so we need to take these students apart see what classes they're in see what
+instruction we're giving them let's identify the resources that we're using with their stu these students we're going to look at their scale scores and see how
+far away they are from making the next level game and you know what we're going to do too we're going to see
+if okay we're these all did we just test these 12 students in reading because maybe they're stronger in math and maybe we're going to go for that
+math msg right now and then take our time working on that reading or that language okay level two
+level two they're 45 percent right now we only needed to meet 43 so are we concerned or are we going to maintain
+what would be the plan for your program what would you do are you going to maintain or are you going to still stay concerned because hey
+you don't want anything to happen or are you going to plan for them as well tell me what you would do in that chat
+yes concerned numbers could get better based on total number absolutely absolutely plan
+for them as well yes be consistent absolutely
+don't let your guard down we have seen programs and i'm scary one year we were at 45 e e
+um that was the goal for for the end of june and the the director got 45
+they were excited they were like hey into june we got 45 they went in in the middle of july and finished putting in data for the
+previous year and it fell to 43 they didn't make any so you have to make sure data is input
+you're constantly watching things because one student on here can make your your percentage go down okay so you see how this works so
+as of tomorrow what i would do is i would print out a table four and i would look at these these stamp these performance measures
+and i would write this down on the side and put okay ours right now are at a level 23 percent we need to be at 44
+what's the plan okay absolutely i would definitely be more
+concerned with other levels but i'm just saying don't just because you're here right now in march don't let it go um make sure you're
+still planning um level three yes i would definitely be concerned he said i would be more concerned with level three than any other level based on your chart
+yeah because that's a higher number and that level four as well because you're trying to meet 55 but at the end of the day it's easier to
+move a level three in a level four student than that level one okay so because of time i'm not gonna go through the whole thing but this is how you look at this
+table okay also you look at the table columns for g and h now i'm gonna go
+back first oh for this g and h right here so g says numbers separated before achieving measurable skill gains you know what
+that means that means people who left without making a game so you're going to look at that and you're going to say wait a minute how can we
+get these students back why have these students not made a game and how do we plan instruction for them okay they have
+already left your program so you have to get on the phone you have to might you might have to uh do phone calls you might have to go visit them track this student down
+because they've made it on your table and you see some of them there are 34 people who walked out your door without making a game 37 that didn't make a game
+nine that didn't make the game what down here is 85 that's too many people uh uh we got to get these people back h
+means that these are people still sitting in our program who have not made a game so that means they're still in instruction they're still
+here so we definitely gotta reach out to them and both of them whether they're g or h we might have to do gift cards we might
+have to figure out celebrations to keep these people motivated we have to figure out how to keep going
+because these students have already made it on our table okay so um these are just some questions that i
+would have done with that activity if we had more time or we were face to face so which levels met the performance benchmarks what levels were not made
+meeting the performance benchmarks what do you notice about the hours for each level those hours are important um i have looked at some of my programs let's see
+the hours so in abe level 1 those 12 students have received 396
+hours can somebody divide that for me that's how many that's the average hour of i'm sorry i would have had this together let's see 396 3 33.
+so that's an average of 33 hours per student for that level one is that good is that bad how do you feel about that
+okay so looking at those hours that's imperative um those 80 students for level 2 have had 3
+405 hours so what is that average sitting down with your staff and making them go through this can make a world of difference because
+here's the bottom line if we're knowledgeable about something we can do better it's when we don't know about it that's where we can't fix the problem
+which levels are obtaining geds which levels aren't um are my esl levels meeting their performance benchmarks
+what do you notice about column g that's retention issues because we didn't retain those students what do you notice about column h that's instructional issues
+what is the plan for each level having a plan for level one two three four um figuring out which teachers are better with level one students
+versus my um esl students something like that you have to plan so using these questions with your staff
+this is the best way to go about it this is a current year pre and post-test assessment report that's out of uh
+laces now it's not as colorful i like to download this in excel and then color code everything so
+my blue is for math my light pinkish is for language and my yellow is for reading okay so i do it like this because i am not good in excel
+and i can't um change it up like that so you all are probably much better okay and then on the side level games are in red
+and green so if they did make a game they got a green if they didn't make a game it's a red and then
+my regression students who went below their um they lost points on the um the tape
+that's where i put in hot pink so just creating this color-coded version makes a world of difference uh we had a director uh
+our pa did a report like this last year and then they did a report like this for this year and she showed the difference
+because on one side those level games it was all red and it was like three or four greens and then this year it was mostly greens and only a few reds
+but look at this look i mean if you really had to look at this how would you feel about the progress in
+your program so we've given all of these tests and we have only two people who've made a
+game that doesn't look good you know um so taking this activity and doing this uh what is the red represent what does
+the green represent what does the pink represent what do you notice about the orange what do you notice about the the yellow so i did that with this after
+looking at this data how would you go about planning for those students when i started first looking at this i sent this to all my programs i color
+coded it and sent it out and i said oh my god what are you going to do about it because i started breaking it down like this for math if you look at the bottom there
+were 22 math tests given out of 22 three people have made a gain in math 16 didn't make a game three regressed
+um most of these people took the test they were on a level d 16 students were on a level d um i'm sorry that moved over so that was probably a level m
+six were on the level m and we didn't have any on a level e so this tells me that i really need to go back and look at my math instruction
+i definitely need to go look at those level m and ds to see where should i start with instruction and where we're trying to go
+with instruction same thing we're reading look at reading 21 reading tests were given out of that four made a game 11 didn't
+make a game six regressed what regression going backwards so doing this type of stuff can your
+data can tell you everything you don't have to argue with anybody data talks you know you can't you don't have to argue with teachers you'll feel like well we're doing everything we can
+and you know it's not us okay i understand that well let's find out the problem let's look at our data let's let our data talk to us
+language wow what i noticed about this when i pulled this for the state i noticed that we're not giving language tests at all
+at all we used to give a lot of language tests but we don't now but i'm gonna tell you something i'm gonna show you that later language is directly correlated with the
+reading test if you're doing language i mean reading instruction you need to be doing language instruction same time because language is your writing writing
+is your highest highest form of rigor so that language test is extremely hard they have to understand reading standards in order to pass that
+language so these are some things you could sit down with your programs and do last activity is the level gains
+report so with this one you know it gives you the student three times and it shows you which test they've taken and which ones they've
+made again and not made again or not been tested at all so like mickey alexander he was tested in math but we don't he
+hasn't been tested in language and reading those are two opportunities where we're missing that we could possibly get a gain and get that funding for our students
+uh beneath um beyonce apple same thing she has she's taken the language test taking a math test we made the game yay
+maybe we need to take that opportunity and get that reading in so it's things like that and then having your staff ask questions
+like what do you notice about the blue what do you notice about the yellow the color coding however you color code it how many games have there been
+how should this program move forward so constantly asking that question how do you plan
+next have all your program teachers taking table 1112 and the ged test if they haven't it's important to understand how the questions are
+arranged you you can't help students if you have not taken a test it's extremely hard because you don't
+know how these questions are being asked the way they ask questions on table 11 12 is so very different on how they ask questions on ged
+it's very different so if you get an opportunity no matter listen make everybody feel comfortable it's no judgment zone i say i went to jolla's program and
+melissa was sweet enough and kind enough to sit with me while i took the test i came in i took that test i was like yeah i'll take all three tests melissa looked at me and she was like really and i'm
+like yeah i can do it i'm an adult i can do it i have two or three degrees i can get this done i'm gonna tell you something i got through the locator and i was done i was
+tired i was exhausted i wanted to cry i wanted to quit absolutely because that was foolishness and so she looked at me and she said
+well you want to take a test and i was like yeah i'll just probably just take the reading test because i can't i can't handle it um
+the locators i did very well i i got an a in reading i got a a level a for math i got a level d
+and i was excited about that because i was i just knew i was going to be on the e so creating a safe space this
+is just about helping your students make sure they are fully aware of how that those test questions are asked because it's tricks
+to it like this for instance so i'm gonna tell you truth there were three of us with a total of probably about six degrees
+between all of us all of us have a bachelor's degree a master's degree we're not bragging we just sat in a room one day and we went through this question
+this is a level d language question if you look at it it is written
+as if it's a reading question you have to understand how to write an introductory paragraph it says the
+passage lacks an introductory per introductory paragraph the writer has made a list of possible introductions which two sentence would
+best introduce this passage we sat there for about what 20 minutes guys 20 minutes discussing i let them discuss
+this i let them go back and forth i mean baffled all of us okay um i let them provide tax evidence well
+i feel like this is b and because of this or this is e because of this and i mean we had a great conversation
+it was wrong it was wrong because of that word best and this is a language test and if you're not teaching your students
+how to write they're not going to be able to understand what an introductory paragraph to this means if they don't know main idea if they
+don't understand text evidence they're not going to be able to get through this question there is no easy out for language you can no longer do worksheets with
+isolated skills with capitals and periods and grammar it's not happening to make a gain on that language test
+um in that test how many skills that this level d tabe ask for they asked for the following stan they asked for main idea
+evidence writing introduction structure and best answers those were all the things i would have to teach in order to get through that
+one question these are the standards taken from the blueprint from a level d blueprint um determine
+the central idea of a text and how it's conveyed through particular details analyze how particular stat a sentence chapter
+all these are standards but guess what these are actual standards from reading level d i did not say level d
+language tape blueprint i said reading level d blueprint so they have to understand
+reading standards in order to get through that language tape so what you want to do this is on the drc
+um uh website you need to use both reading and language blueprints when teaching these subjects writing is your highest
+form of rigor again so the language test pulls standards from the reading blueprint and what you want to do is if you have a student who comes in on a level
+m you have to teach level d standards so you're going to start with level m standards kind of teaching them the um
+prior knowledge of it review but you can't stay on a level m because remember you're trying to move them up a level
+so you're gonna use you're gonna pre pre post test level games plan use drc blueprints these blueprints are
+they'll tell you the level at the very top it tells you the big um ideas of what the test is over it
+emphasizes the most important standards to focus on this is aligned with the students drc report as well
+you have to take the student's drc printout and go through it and say okay what standards are do my students need
+to really focus on these are high level standards or this is a low level standard this is another resource that's on drc um
+you can use this crosswalk to break down specific skills needed to make a gain as well so it kind of gives you an old skill description then a new skill
+description then the standard and the standard description so listen standards are boring i'm not going to lie but it's a lot of good information in
+there and what i want to point out to you as a director is that depth of knowledge in the standard description over here it says cite several pieces of text
+evidence to support analysis what the text says explicitly and well as inferences drawn from the text there are at least
+four different action pieces in there that's what i mean by depth of knowledge you can't just cite the pieces of evidence you need to understand
+what they are you need to under be able to align them with the main idea you need to be able to have that main
+idea that evidence and then inference in it so pull it apart and see read between the lines there are a lot of different skills so
+you have to dig dig dig okay um once again using if you have a student who's a level m making sure you're using
+m to review but d to teach using that depth of knowledge depth of knowledge is this webb's depth of knowledge
+so level one is that who what when where is that recall okay because you're absolutely right i cannot extend my thinking
+and tell you the impact of something if i don't know what it is so yes sometimes we have to start at the level one but we can't
+stay there so making sure that our our the teaching in your programs
+show basic application skills and concepts along with strategic thinking and then extended thinking
+making sure that you're asking students what is the cause of this what is the effect of this what is the reason for this what is the influence what is the
+relationship what if this happens what else can happen and you can truly do that in small ways you don't have to have big long projects
+i mean you know simple things that are going on in the world right now problem-based um approaches to things like
+okay we have a program what would we do if covet continues for the next year how could a program handle that and you
+could have students respond to that or if the world continues on with kovic for three more years what poss what can it affect in the
+future have them writing this using introductions using main idea and evidence and assertions and commentary so
+things like that that's food for thought also making sure your programs are have managed enrollment classes and discussing how they're organized i have
+an eye in there i did not change i need to change that sorry um does your course have a written course outline and this is what i'm saying that plan of action for
+students so they know where the stopping point is like when do i where can i possibly be done with this course did the course outline
+detail the standards you're teaching because sometimes when students are not making gains at least you can go back if you've identified the standards you wanted to teach in the class
+and they have not um made that game you can go back and trace where you need to restart what does drc report say
+uh did the teacher look for the drc blueprints did the teachers cover high frequency standards within the level remember managed
+enrollment requirements have to have a subject a time frame standards and student expectations that's it that's the only
+thing that makes it a managed enrollment course now i know a lot of you all are still doing open enrollment right now which is fine but if you want to organize things just
+make sure that you cover it you're saying okay this is the english math class the time frame is four to six weeks um here are the math standards and english standards
+we're covering and our expectations if a student enrolls in this class they must be in here for all six weeks or because it's the english class they um
+can come in a week late it's fine but they have to do this homework or they have to do this canvas course as well it's about structure that's all here
+are just some some phrases that you as teacher leaders can use in your program to analyze for
+analysis in your meetings so let's look at this question why does student get it wrong why did the student need to be able to do what did the student need to be able to
+do to get this question right what's so interesting um about this question so having conversations about those tabe test
+questions and i know last year i think it was last year two years ago um marsha bought everybody a
+paper based tape for your program so you all can go through those questions so you can see and practice those questions yourself
+so now what teachers should review individual assessments on entering students to confirm standardized findings and acknowledge individual needs so what does that mean
+look at the drc report and just kind of figure out where the students weaknesses are
+look at your learning plans and historical data this data gives classroom educators deep understanding of their student personalities and abilities and
+it helps with the depth of knowledge so you know where to go with it step three we are planning
+implementation do i have questions up there i'm sorry i can't see the blink are you all still with me you
+disconnected okay just making sure if you if you're making a christmas list i do like spas so if you just want to
+include me in there that's fine um plan of implementation so we're planning stage now i know i talk fast so you can always
+tell me to slow down so what's the plan what's the end goal here okay low e e is not the problem i know we got a bunch
+of our letters out in the in the past couple weeks and it said that you know if you didn't make ene for last year you need to come up with a plan and then we got a bunch of plans back
+that did not address e and e they talked about making phone calls and they talked about what were some other things they talked about
+they talked about things that didn't really couldn't really affect e and e when we talk about e and e we're talking about instruction how are we going to move our students
+how are we going to go back to table g because those are the students who left but made it on our table but they didn't make a game how are we going to get them
+back into the program so yes we did we do want to start with a phone call with them and maybe some bribery if we need to and get them back in our program
+and set them up with a career coach or something
+[Music]
+you're absolutely right i'm sorry i forgot where i was
+summer planning uh if you want to go somewhere let me know because i want to go to i just got to get out of this office
+um but ene is about that instructional piece so like i said looking at that table i mean your column g
+and your column h to make sure those students are going to make a game not exactly recruiting i don't want you trying to recruit right now
+it's about i got 100 people in my program i'm gonna make sure they make a game okay we're gonna take this apart we're gonna make sure they made a game okay
+that is the plan for e and e um so you're looking at your instruction your materials depth of knowledge your lack of content knowledge lack of
+engagement and adequate planning not meeting the needs of certain levels produce procedures monitoring you're looking at all that you're looking at your iet's
+you're looking at your snap students you're like oh i got a snap student or a tennis student and they got barriers i'm gonna make sure that that student is definitely
+here because i could connect um tanf and snap with title one programs and get things paid for so you're just trying to make sure you
+have a plan so in planning the value of the self-study oh goodness every single year people every single year for program reviews
+and site visits this is this is the thing that seems to be the hardest thing in the world for our programs
+so i'm gonna tell you how i'm gonna teach you how to keep it simple because i know some of you all have doctor's degrees and you're definitely much smarter than i
+however don't overthink this it's just a plan it's just saying okay i've walked into a room
+the room has 10 or 15 screaming kids the room is kind of dirty it has books all over the floor it has paper on the floor it has clothes on the floor
+okay where do i start where do i start i'm going to stand at the door i'm going to look at it for a moment and then i'm going to my plan of action
+that's pretty much a self-study you're taking your program you're looking at it and you're saying what are we going to focus on
+first to make the biggest impact because the value of the self-study is problem solving it produces findings and recommendations the program should
+address it explicitly addresses strengths and weaknesses to promote a focus or on needed changes and it focuses on
+improving teaching and instruction sometimes we're focusing on the wrong thing i know you know this i know you've been somewhere in life
+whether it's home or work where you're looking at stuff and you're like why are you people focusing on this when the problem is this and that's
+where i see a lot of people over complicating things okay so you want to make sure you're focusing on the major things that can make have the
+most impact so how do you do this how do you do this let me see this when i tell you i'm terrible when
+it comes to zoom and all these things that are on my screen okay so this is a cookbook recipe i'm gonna give you my quick recipe first you're
+gonna analyze the data what does that data tell you that shouldn't say date it should say data i thought i got all of this so please forgive me don't take it out on john john worked
+hard i can't i i'm terrible when it comes to grammar so if you know me you know me okay list out three strengths
+list three things your program does well brag on yourself and it's a laundry list in here that i'm gonna show you in the next minute okay then i want you to
+focus on three weaknesses or areas of growth you list them three things just three okay three opportunities three threads or
+challenges yes you're gonna swat it or you're gonna squawk it okay you're gonna create goals and you're going to address your target
+group your who your rationale your why um your action plan so that's your what and i cannot see the bottom of my screen
+so i'm gonna go to the next one because i know it's the the where is that what it say oh the follow-up the house the house so what you're gonna do is
+you're gonna look at these little questions i have here and i did this with a program john mccall and i went to a program two programs and we did this
+we did this with their entire staff we said hey guys what are your strengths what are the positive aspects of your program what are the key areas of expertise what
+qualities separate your program for the program down the street what are your internal resources um what is your reputation in the
+community what is your program most proud of we do it well like you all said earlier hey we do customer service well
+and we do data analysis well okay then we have them look at their weaknesses what are the things your program lacks what are the program what are other
+programs doing better than you what are your resource limitations what are unclear or unique concerns your program has what
+are some um what is your reputation in the community that's not good so because that is a big thing
+i hear all the time opportunities what are some key areas of untapped potential so who are the underserved demographics we have a
+bunch of students um who are esl and maybe they are you know and they want a job in
+healthcare but we're not serving them we could go for them you know what are the needs in your area what are some media opportunities remember
+remember remember it's two things i want to tell you don't let me forget number one always make your lea look good provide opportunities for them to get in
+the camera and smile okay if you do something well brag try to get a newspaper try to get on tv and get them
+involved because that helps your program because they're most likely to let you do things and partner with you i didn't say that next what external or
+future opportunities exist for your program and how can we create more value for the program then you have to look at your threats
+and challenges now listen before i go into that i need you to understand barriers and excuses please don't get mad i'm just saying
+that yes we have some actual barriers that we might be able to overcome or we might not and then we have actual excuses that
+we can overcome them we just don't want to so when you all get together and start talking start identifying and put it out
+there and say listen guys we're going to look at all our stuff we're going to lay it out on the table and we're going to decipher what is a real barrier or is this an excuse you want to make
+sure you acknowledge that because we all do it we all do it we all do it all of us all of us it's really we don't want to do it because it seems hard
+but if we don't acknowledge it then once again we're not going to get anywhere we're going to spin our wheels so looking at emerging partnerships
+changing customer attitudes um what are others doing that we are not doing what is the future challenges that might
+affect our program and what external or future challenges or threats does the program face so really sitting down with your staff and doing this can be helpful
+so we did this like i said with two programs i had them write it out on big pieces of paper and then i told the director hey type this up and then voila
+that is your self-study and throw in your um evidence that you have analyzed your data
+that's it that's all we're asking you to show proof that you looked at your data and you made decisions
+that is it and then the second thing i wanted to tell you is in adult education
+you don't get in trouble for failure i know i know you're like what uh no that's not you
+you you're not in compliance if you don't try
+i want you to think about that all we're asking you to do is try document it document your efforts show us you have exhausted all
+means of trying you went out and you tried to build partnerships with 17 people you could show us the emails
+you can show us your visits you can show that you tried and all 17 said no get out my face
+okay you decided to put a weekend program together where students came on saturday and sunday you had a teacher
+there you advertised you advertised in on facebook you advertised at the laundromat you did paper advertisement you did online
+advertisement you advertised with your partners you were out in the community shaking a sign saying hey come to our program
+and nobody shows up for six weeks you try you document it that's what you need to do
+that's it that's how you meet compliance um i promise you i promise you that's all we we're constantly talking
+about show us how you try okay so remember after you do all of that then you write
+goals you take your three just three three strengths or actually you take your three areas of growth your three
+weaknesses and then you write measurable goals you you talk about your rationale your why
+your target your who your timelines your win your plan of action is your what your follow-up measures is your how watch this so this is an example this is
+what nicole john wendy and i are looking for when we come out to your program we're looking for our target is african-american males um
+our rationale demographics have the lowest percentage of msgs in our program and you could even say from you know june to july of 2019 20 i don't
+know your goal by the end of the second quarter because that's my timeline the program will increase msgs of
+african-american males by 20 that 20 makes it measurable if i take off that 20 percent my goal is
+not measurable and then your pa has to sit down with you and have a conference about a measurable goal that's all we're looking for we're
+looking for that action plan so what are you going to do to meet this goal you are going your staff will survey your uh african-american males to
+determine their learning needs staff will examine learning um or instruction staff will look at pre and post tests to determine areas of growth
+and align needs with drc printouts um staff will follow a case management model so these are all the things that your staff are
+planning to do to meet this particular goal that's we're looking for and then we're looking for that follow-up so in this follow up we might
+be saying uh staff will monitor um and report out to staff meetings each week or each month just to follow a
+plan because sometimes we write goals and we never come back to them so they just become toilet paper for us basically here's some more goals
+recruitment and retention goals um for my recruitment goal i'm just recruiting everybody just any students rationale program growth because we went
+from 500 students to 75 students so our goal by the end of the first quarter the u of a adult air program will
+increase enrollment by 10 percent make sure it's measurable number one make sure you can actually get there don't overdo
+something you can't get done okay action plan the program will increase social media presence on facebook and snapchat weekly weekly the program will set up a
+table to sell water and advertise at college football games every friday from august to november follow up the intake person will track
+new students and report weekly during staff meetings it's as simple as that you could write goals for each quarter each quarter this is stuff that i kind
+of took from my special ed days this is how we used to write our goals we just had to write measurable goals we had to have a plan
+um retention goals so i wanted to make sure my 16 and 17 year olds stay so rational students leaving after 15
+hours or more the program had 19 out of 32 students leave the program without making a gain or obtaining a ged
+so our goal by the end of the fourth quarter the u of a adult education program will increase retention of 16 to 17 year olds by 50
+i gave you action plan i gave you a follow-up is that hard i'ma need you to put down your summer planning and
+tell me in the chat is that something that you and your staff cannot do
+let me know be honest if it's something that you don't think your staff
+can do or you might need help let me know you feel like this is something easy in account and and something that you can obtain
+see they doing they stay doing their summer planning again they where y'all going on vacation then tell me that
+[Laughter]
+don't check that on me we got it ken thank you kim you got it
+yes these are things you can do with staff meetings these are things you could do at your um what are those meetings you have to have every quarter
+with your partners i can't think of that advisory committee these are things you can do at your advisory committee these because i know sometimes you all
+are like what do we do at our advisory committee right goals write your goals check your strengths and weaknesses follow up on your goals
+i'll come to london i sure listen we we all would love to come we will come and we will help you all with this listen this is one of our favorite
+things to do and plus we like to eat because once again i'm telling you i'm fat so low no you know where i need to eat with carol you know where i need to eat
+you can do this um like i said if you need our guidance we would trust me we would be happy to help you
+okay because this is all we're requiring this is it for those program reviews and site visits for those self-studies
+don't over think it make sure it's things that you can obtain maybe in a quarter so write them for each quarter or write them for the year
+that's it pick three three and three that's all i want to see because i don't want to read that much all right so i'm gonna keep it moving it's 219.
+i promise you we'd be off at 2 30. so your follow up follow up with visual data you know visual data helps you
+like i showed you that pream the current pre and post test uh report and i sent that out to all of my programs and they almost had a fit
+uh visual data helps because it makes you see things very quickly wall data i told you my old principal had a war room
+i love the war room because when we went in there we talked about the business we talked about that data we looked at data we plan
+with that data um it helps to monitor student progress and see improvements both academically and behaviorally
+it's about accountability it holds us accountable think about it if something is in your face all the time you're more apt to remember it and so you're asked to get it done goal setting
+specifically setting smart goals and helping students monitor their own progress if you are held accountable and it's in your face you're going to create things
+in your classroom to keep it in their face as well and i'ma show you a couple things like that um as a teacher it helps me see where a
+student needs assistance and where i can focus my attention so um i love visiting your programs i'm constantly taking pictures i'm
+constantly bragging on you a while and i'm constantly trying to find good teachers to present because you all know more than i do this is one
+of my programs um i love this in their classroom because it helps that student see that they only
+got one more test to take and then they'll be done with gd you see that um the other one is visual data
+for the teachers so this is in one of the teachers room it doesn't give any confidentiality away um and it just kind of tells each teacher that hey
+james has been working on aztec um he's homebound um he needs to probably take a tape test um
+and wage let's see he needs scores so this is how the teachers communicate it with one another so i just love things like that
+because once again it's about that accountability so creating visual data is a best practice you can use current pre-test post-test
+reports level gains anything um it can help you you can organize this information via the wall if you can
+um just make sure you're not giving away on confidential information or computer sites you know create something where your staff is accountable at looking at this data
+drill down from your nrs tables like we've shown you and follow up make sure that every staff meeting
+or if you have um professional learning communities where your teachers sit down as at a specific time each week or every two weeks
+set up procedures for following up with this data so maybe everybody reports out their data first um i know barbara hamilton was telling
+me about something one day she said i inadvertently started started a whole bragging contest which led to my enem going up
+10 points um 10 percentage points in a week because she said i sent out an email saying to my teachers hey
+congratulate this site because they had six people make a game and congratulate these students blah
+blah blah blah blah blah she said i was just putting it out there just to just to say congratulations and she said do you know
+every single day i had a new teacher saying congratulate us because we got this game and we got this and this student did this
+and it became a contest and nobody wanted to be left out and everybody wanted to make games and and celebrate something as simple as that she said her en
+e went up um in one week she said it was amazing and so doing stuff like that can definitely help but
+it's that follow-up that holds you accountable include focus groups interviews student surveys teachers and community
+listen nobody nobody likes negative feedback but here's the bottom line it helps us grow that's the end of it it helps us grow so
+getting students to come back and say why did you leave our program they might say i just didn't like this teacher or i didn't like
+the way you all handled my paperwork or you know it's too cold here or i just don't like this program
+whatever it is allow people to be honest and grow from there because you know certain things are under our control create a
+accountability team within your program and i can't say and stress this enough as a director
+make sure your program is a safe zone when you
+can't be honest with your higher ups it makes it difficult for change i don't know what else to say i
+i i can't stress that enough if i can't be honest and i know it's a way to be honest
+you know no it shouldn't be a whole which session where you're just griping but maybe you might have to have an honest
+conversation say i'ma teach everybody how we're going to communicate our our our areas of growth we're going to talk about a strength and then we're going to talk about
+area growth maybe you have to do that yes even with adults because everybody doesn't have the same employability skills but if you don't create a safe space so
+people can say hey look you think our customer service is good but it's really not in our community we're known as this
+program because we don't follow up with our students or you know we don't greet our students or something like that
+you're never going to be able to make progress and it truly is what it is um so basically let's make sure we put on our
+thick skin as a pa i have to do it for four years i've been criticized and at the end of the day i'm like i'm
+just trying to help so i never do anything with malicious intent i'm kind of goofy if i do it i do
+apologize but nothing for me is ever done with malicious intent so i always try to make sure everybody understands that if you don't like
+something i've done trust me i do apologize it's not with malicious intent i really want to help and i think that's something that needs to be put
+out there for everybody because like i said we can't grow if we don't know okay so
+anything we're missing if i didn't cover anything if i offended or unnerved anybody i once again do apologize i have created all of this stuff
+just to help you all out because at the end of the day i see the struggle out there and i see the love
+out there for adult education and i wish i would have knew it adult education before four years ago i wish i could have taught in it myself
+because you all have some awesome things going on but you need to get together with your fellow directors and
+fellow programs and and just and and and get some good tips out there because you all are great resources
+so john nicole wendy and i are here to help you um if you ever need anything let us know don't be afraid to ask no
+question is stupid um we we understand because sometimes this information is hard
+to comprehend and put it in your context because every single one of you all have a very different program than your next door neighbor all of your
+programs are extremely different so it is very hard for you all to sometimes well you know we're like hey
+you need to do this iat and you have this this and that and you you're feeling beat up because you don't even know how to go about it
+so sit down talk to us help us help you okay um that is all i have
+i do appreciate you all for listening to me babble for about two hours i appreciate it um and just let us know john has put the survey out there for you all
+and um teaching skills that matter is up it's three o'clock like i said we're doing project based
+learning today it's going to be about 90 minutes it's going to be through our pilot teachers and then in a month we'll have project based learn i mean problem
+solution learning and then contextualize learning and so you all have to tell us what you need if you need things a little deeper
+all you can always put it in email and say hey i need you all to come out and do this with my staff or work with us or like i said if we don't know we can't
+help you okay so please please fill out that survey because our evaluations are coming up soon
+and we use that yeah but i will get off john all right bye-bye no no i just wanted to say
+i mean this it's just really weird to hear my voice janet turn the volume down
+um no but yeah uh please do fill out the survey and i mean it directly ties into what we
+talk about and what i was talking about earlier um when we are asking you guys to use data for program improvement
+we use the data from these surveys for training improvement and that's not even a lot that's i feel like everybody says that but that's exactly what we do
+so please do fill that out the link for the canvas course is also in the chat i'm i am also going to email this information out to everybody as
+well uh so if you miss it in the chat you'll get it in the email um and as jana said just email us
+call us ask us questions um we we are that's that's what we do we are here to help you guys
+feel free to put in the email how wonderful this is to our boss if you need to no i'm just playing i'm just saying but it can't help
+i'm just saying and don't take my grammar out on me i know i know i'm a terrible i'm terrible so it's my fault
+no but uh thank you guys uh seriously though um i know we were talking about it earlier we i know that you guys are tired of zoom
+we're tired of zoom as well um as good as we try to make these trainings in zoom there's only so much to do
+so we we are looking forward to them being face to face as well they will be much better um especially for things like the
+challenge statements and the guiding questions and whatnot that can be almost a half day activity in and of itself so we look forward to
+that day but in the meantime please hang in there with us and if you have any questions again
+just contact us we are there for you guys uh but if you don't have any questions comments or whatnot um have a great rest of your thursday the weekend's almost here so have a
+great weekend guys and appreciate it
+hey guys and i just wanted to make sure um because ben put a message out there and uh becky i know that most everybody left now so
+i apologize for this but but for whoever is still on if you do have any procedures for manual outcomes please
+share that with your fellow directors
+you

@@ -2,9 +2,10 @@
 
 ## Content Entries
 
-| Title | Speaker | Video Link | Summary | Transcript |
-|-------|---------|------------|---------|------------|
+| Title | Speaker | Source Link | Notes | Raw Source |
+|-------|---------|-------------|-------|------------|
 | Laces for Directors | Rob Pollan | [YouTube](https://www.youtube.com/watch?v=-_rDSml0uqs) | [Summary](./rob-pollan-laces-for-directors/summary.md) | [Transcript](../data/rob-pollan-laces-for-directors/transcript.txt) |
+| Laces Solutions Website | Genius Learning | [geniuslearning.com](https://geniuslearning.com/laces-solutions/) | [Notes](./laces-solutions/notes.md) | [Source](../data/laces-solutions/source.html) |
 
 ---
 
